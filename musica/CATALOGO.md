@@ -45,3 +45,10 @@ Regla: no repetir la misma canción en dos piezas seguidas.
 - 2026-11-28 Reto del sábado #2: ¿cuándo vence? → yourtunes-inspiring-energetic-and-uplifting-sports
 - 2026-11-27 Viernes, 4:59 p. m. → bluelike_u-3-switch-up-anime-instrumental-theme-song-free
 - 2026-11-29 La lista mental del domingo → the_mountain-lofi-lofi-music
+- 2026-11-30 TikTok Objeción ep. 2 «¿Sirve para SAMAI?» (carrusel) → yourtunes-digital-corporate-technology
+- 2026-12-01 TikTok Sin novedad, doctor ep. 2 (carrusel) → velariomusic-lofi-calm
+- 2026-12-02 TikTok 4 frases de diciembre (carrusel) → zephiramusic-lofi-christmas
+- 2026-12-03 TikTok 4 cosas además del reporte (carrusel) → amadozapana-corporate-pop-inspiration
+- 2026-12-04 TikTok JustiBot en vacancia: sí y no (carrusel) → artur_aravidi_music-a-quiet-courtyard-lofi
+- 2026-12-05 TikTok Este o ese, versión diciembre (carrusel) → bluelike_u-4-magic-keys-cute-bgm
+- 2026-12-06 TikTok La semana del puente (carrusel) → alex-morgan-lofi-restaurant
