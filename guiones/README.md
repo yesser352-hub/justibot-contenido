@@ -17,6 +17,7 @@
 | 08 | La casación que terminó en una investigación al abogado | AP5793-2026 | En producción: código en la rama `videos/short-08-la-casacion-que-termino-en-disciplina` (20-nov); falta correr `producir-video.sh 08` en el PC |
 | 09 | La ley más dura no va hacia atrás | Corte Suprema, casación (inhabilidad 48 → 4 meses) | En producción: código en la rama `videos/short-09-la-ley-mas-dura-no-va-hacia-atras` (20-nov); falta correr `producir-video.sh 09` en el PC |
 | 10 | El cuidado también es del papá | T-363 de 2026 | En producción: código en la rama `videos/short-10-el-cuidado-tambien-es-del-papa` (27-nov); falta correr `producir-video.sh 10` en el PC |
+| 11 | La fuente que nadie verificó | SP598-2026 (Corte Suprema, Sala de Casación Penal) | En producción: código en la rama `videos/short-11-la-fuente-que-nadie-verifico` (30-nov); falta correr `producir-video.sh 11` en el PC |
 
 JUSTIBOT AL DÍA (`aldia/`): AD02 juez mexicano y extradición · AD03 emergencia por el terremoto (C-366 de 2026) ·
 AD04 medida más dura que la pedida. Guiones por aprobar (17-nov).
