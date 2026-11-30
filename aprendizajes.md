@@ -6,6 +6,25 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-11-30 · Meta de diciembre, punto de partida (Metricool, evolución): seguidores TikTok 39, Instagram 55, YouTube 18
+  (17 el 29-nov), Facebook 1. En noviembre (1 al 29) el alcance sumado de las 4 redes fue 24.513 (IG 3.193 cuentas por día
+  IGEV06 · TT 9.015 vistas TKPO07 · FB 8.639 FBEV49 · YT 3.666 YTEV02) y los seguidores nuevos, +29 (TT +15, YT +13,
+  IG +1, FB 0). Web y suscripciones: pendiente de conectar Google Analytics. → La parte de alcance de la meta de 1.000 se
+  cumple sola en pocos días; lo que hay que mover son seguidores, visitas a la web y suscripciones. Ritmo: 33 personas
+  y 1 suscripción por día.
+- 2026-11-30 · Del 26 al 29-nov (Metricool, por publicación): robot 08 (AP5793, casación) 500 vistas en TikTok y 130 en
+  Instagram; robot 09 (favorabilidad, sábado 6:30 p. m.) 196 y 70. Las 4 piezas de humor y el reto: 67-76 en TikTok y 4-11 en
+  Instagram. En noviembre, 9 robots promediaron 649 vistas en TikTok (357 sin el robot 01) frente a 127 de las otras 25
+  piezas. → Sigue siendo 3 a 5 veces más. La semana 30-nov a 6-dic no tiene ningún robot programado: renderizar el 10 y el 11.
+- 2026-11-30 · Comentarios: 0 en las 6 piezas del 26 al 29-nov, en las 4 redes, aunque los robots cerraban con «responde con una
+  palabra» (Metricool TKPO09, IGRE12). En todo noviembre, 6 en TikTok (5 del robot 05). → Cambiar la pregunta no basta:
+  falta que alguien de JustiBot comente primero en cada robot (fijar un comentario con la pregunta) y responda el mismo día.
+- 2026-11-30 · Reto del sábado #2 (28-nov): 238 vistas en Facebook, igual que el resto de piezas de esos días (210-253); el #1
+  tuvo 667. Con 2 datos, el reto con fecha no es lo que mueve Facebook. → Mantenerlo solo si hay fecha clave (8-dic), no fijo.
+- 2026-11-30 · Carrusel «Diciembre en 4 fechas» (26-nov, 12:15 p. m.): 322 vistas en TikTok, la pieza que no es robot más vista
+  desde el 4-nov (Metricool TKPO07). Un dato: pista. → Las piezas guardables con fechas del calendario judicial van primero
+  entre las de marca en diciembre.
+
 - 2026-11-26 · Cierre de noviembre, 1 al 25-nov (Metricool, por publicación): los 7 robots promediaron 704 vistas en TikTok
   (325 sin contar el robot 01, que llegó a 2.978) y 273 en Instagram; los otros 21 videos de TikTok, 124, y los otros
   18 reels de Instagram, unas 25. Es el cuarto corte seguido con la misma diferencia. → El robot es el formato que mueve
