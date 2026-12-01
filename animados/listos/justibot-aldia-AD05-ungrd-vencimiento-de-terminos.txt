@@ -1,0 +1,14 @@
+JUSTIBOT AL DÍA 05 | UNGRD: la Corte negó la libertad por vencimiento de términos
+Video vertical 1080x1920, 76,3 s, voces es-CO (Salomé, Gonzalo y JustiBot), subtítulos incrustados, -14 LUFS. Abre con gancho.
+
+DE QUÉ CASO TRATA
+Auto del 18-nov-2026, Sala de Primera Instancia de la Corte Suprema: niega la libertad por vencimiento de términos a Wadith
+Manzur y Karen Manrique (caso UNGRD). Están acusados, detenidos desde el 12-mar-2026, juicio sin empezar; se presumen inocentes.
+Defensa: acusación en firme el 12-may. Corte: ejecutoria el 26-may, sin ejecutorias parciales; plazo de 12 meses por un testigo
+en Nicaragua (Ley 600 de 2000, art. 365 num. 5), hasta el 26-may-2027.
+Guion y fuentes (2 por dato): guiones/aldia/AD05-libertad-por-vencimiento-de-terminos.md
+Ventana de 15 días: vale hasta el 3-dic-2026.
+
+ARCHIVOS
+Proyecto: repositorio Justibot, rama videos/aldia (episodio AD05). Render en el PC de Carol el 1-dic-2026 con la plantilla
+mejorada (subtítulos de 2 renglones en la franja del escritorio, zócalo arriba, cinta más grande, paneles sin texto cortado).
