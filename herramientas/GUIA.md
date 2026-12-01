@@ -35,6 +35,9 @@ cd /home/claude/justibot-contenido/herramientas && npm install --silent
 - Crea todo con `draft: true` (Carol revisa y aprueba). Horarios que funcionan: 12:15 y 18:30; 7:00 para piezas de "mañana".
 - 4 a 8 hashtags: #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot + 1 o 2 del tema.
 
+## JUSTIBOT AL DÍA
+- Va en las 4 redes: Instagram (REEL normal, en el feed), TikTok, Facebook (REEL) y Short de YouTube. Decisión de Carol del 1-dic-2026: Instagram en todos los episodios, aunque un guion viejo diga «sin Instagram».
+
 ## YouTube Shorts (canal conectado en Metricool)
 - Cada Reel de la semana va también como Short: publicación aparte solo YouTube (provider "youtube"), el mismo video, a las 6:00 p. m. (domingos 6:30 p. m.), un Short por día.
 - youtubeData: {"title": "<título corto> #Shorts" (máx. 100 caracteres), "type": "short", "privacy": "public", "madeForKids": false, "category": "EDUCATION" (humor: "COMEDY"), "tags": [4 o 5 palabras clave]}. Sin videoThumbnailUrl.
