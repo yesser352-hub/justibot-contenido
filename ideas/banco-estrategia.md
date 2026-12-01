@@ -61,3 +61,5 @@ Antes de usar una idea sobre el producto, revisa `marca.md` (por ejemplo, el rep
   Usted sabe a quién (22-nov) · Objeción «La Rama es gratis» (23-nov) · Traductor ep. 1 «Al despacho» (24-nov) ·
   Sin novedad, doctor ep. 1 (25-nov). Propuestas el 23-nov: Sin novedad ep. 2 «El día que sí hubo novedad» ·
   Objeción ep. 2 «¿Sirve para SAMAI?» · Traductor ep. 2 · Cuál es cuál (carrusel).
+  Propuestas el 30-nov: Traductor ep. 2 (Fijación en estado, Constancia secretarial, Agréguese) · Sin novedad «El parte
+  después del festivo» · Objeción ep. 3 «Eso ya existe» · carrusel «La vacancia no suspende todo».
