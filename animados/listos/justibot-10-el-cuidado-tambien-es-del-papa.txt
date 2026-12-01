@@ -1,0 +1,18 @@
+JustiBot 10 | El cuidado también es del papá (T-363 de 2026)
+Video vertical 1080x1920, 62,0 s, voz es-CO (Gonzalo), subtítulos incrustados, -14 LUFS.
+
+DE QUÉ CASO TRATA
+Sentencia T-363 de 2026, Corte Constitucional (Sala de Revisión), publicada el 13-nov-2026. Un padre que trabaja en
+Colpensiones pidió teletrabajo; se lo negaron porque la regla interna hablaba de madres. La Corte amparó sus derechos
+(igualdad y corresponsabilidad parental) y ordenó a Colpensiones autorizar el teletrabajo en 48 horas.
+- Es una tutela: protege a este trabajador; no es una orden general para todos los empleadores. Sin nombres ni datos del hijo.
+
+FUENTES
+- Corte Constitucional, relatoría: https://www.corteconstitucional.gov.co/relatoria/2026/T-363-26.htm
+- Boletín Constitucional n.º 42 (Juan Manuel Charry, 14-nov-2026): https://jcharry.substack.com/p/boletin-constitucional-no-42-2026
+
+ARCHIVOS
+- justibot-10-el-cuidado-tambien-es-del-papa.mp4  (video final)
+- justibot-10-el-cuidado-tambien-es-del-papa.jpg  (portada vertical, sin subtítulos)
+Proyecto: repositorio Justibot, rama videos/short-10-el-cuidado-tambien-es-del-papa, carpeta videos/ (composición CuidadoShort).
+Render en el PC de Carol el 1-dic-2026.
