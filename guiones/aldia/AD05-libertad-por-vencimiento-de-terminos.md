@@ -17,8 +17,9 @@ Episodio para el productor: `guiones/aldia/AD05-libertad-por-vencimiento-de-term
 
 ## Guion
 
-1. **CAROL:** Buenas noches. Esto es JustiBot al día: historias reales y debates sin filtros. Soy Carol Rodríguez.
-2. **YESSER:** Y yo soy Yesser Palacios. Hoy: seis meses sin juicio. ¿Hay libertad? La Corte dijo que no… todavía.
+1. **YESSER (gancho, antes de la cortinilla):** Seis meses detenidos y sin juicio. ¿Hay libertad? La Corte Suprema dijo que no… todavía.  
+   _Pantalla (gancho):_ Seis meses sin juicio: ¿hay libertad?
+2. **CAROL:** Soy Carol Rodríguez, con Yesser Palacios. Esto es JustiBot al día: historias reales y debates sin filtros.
 3. **CAROL:** La Corte Suprema les negó la libertad por vencimiento de términos a Wadith Manzur y Karen Manrique, en el caso UNGRD.  
    _Pantalla (caso):_ Bogotá · Corte Suprema, Sala de Primera Instancia · 18 de noviembre de 2026 · «Corte niega libertad por vencimiento de términos a Manzur y Manrique» · Noticias RCN · Semana · El País  
    _Zócalo:_ CASO UNGRD: LA CORTE NIEGA LA LIBERTAD POR VENCIMIENTO DE TÉRMINOS
