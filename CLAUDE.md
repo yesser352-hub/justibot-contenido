@@ -24,7 +24,7 @@ tarea programada o agente que trabaje en contenido de JustiBot empieza leyendo e
 |---|---|---|---|---|
 | Investigador | Lunes 7:41 a. m. (después del analista) | `aprendizajes.md`, `publicado/`, `ideas/banco-estrategia.md` | `ideas/AAAA-MM-DD.md` | `agentes/investigador.md` |
 | Guionista y verificador | Martes 7:23 a. m. (ideas elegidas) | `ideas/`, `marca.md` | `guiones/` | `agentes/guionista.md` |
-| Productor de video | Viernes 8:27 a. m.: prepara el código; Carol corre el comando en su PC | `guiones/` aprobados | `animados/listos/` | `agentes/productor-video.md` |
+| Productor de video | Viernes 9:30 a. m.: prepara el código y lo renderiza en el PC de Carol (tarea con «Requerir esta computadora») | `guiones/` aprobados | `animados/listos/` | `agentes/productor-video.md` |
 | Diseñador | Jueves 7:17 a. m. (y el domingo si faltan piezas) | `guiones/`, `marca.md`, `herramientas/` | `AAAA-MM/`, `piezas/` | `agentes/disenador.md` |
 | Community manager | Domingo 8:35 a. m. + revisión diaria 8:43 a. m. | `piezas/`, `animados/listos/` | Metricool (borradores), `publicado/` | `agentes/community-manager.md` |
 | Analista | Lunes 7:41 a. m. y día 26 de cada mes 7:53 a. m. | Metricool | `aprendizajes.md`, `planes/` | `agentes/analista.md` |

@@ -38,6 +38,11 @@
 
 ## Cómo se ejecuta desde una sesión de Claude
 
+- Desde el 1-dic-2026 la tarea del viernes (9:30 a. m.) tiene activado «Requerir esta computadora» con la carpeta
+  C:\Users\carol\Justibot: el productor renderiza él mismo en el PC, repite siempre la unión con ffmpeg (el script a veces
+  falla con «Bad address» y deja el video viejo), revisa el video, lo sube a `animados/listos/` y lo deja en Metricool como
+  borrador (Instagram incluido también en AL DÍA). Carol solo aprueba.
+
 - Con el PC conectado (herramientas `device_*`): corre el comando en el PC con `device_bash` (en segundo plano con
   `nohup ... > log 2>&1 &`, porque cada llamada corta a los 45 s, y revisa el log), lee resultados con
   `device_stage_files` y sube los aprobados a GitHub desde la nube (el PC no puede hacer push desde la sesión).
