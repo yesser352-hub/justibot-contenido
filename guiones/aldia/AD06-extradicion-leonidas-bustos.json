@@ -1,0 +1,111 @@
+{
+  "id": "AD06",
+  "numero": 6,
+  "titulo": "Leonidas Bustos: condenado en firme y en Canadá, ¿quién mueve la extradición?",
+  "ticker": [
+    "CORTE SUPREMA PIDE INFORME SOBRE LA EXTRADICIÓN DE LEONIDAS BUSTOS",
+    "LEONIDAS BUSTOS ESTÁ CONDENADO EN FIRME: 123 MESES Y UN DÍA",
+    "JUSTIBOT AL DÍA · HISTORIAS REALES, DEBATES SIN FILTROS"
+  ],
+  "lineas": [
+    {
+      "quien": "el",
+      "texto": "Condenado en firme hace más de mes y medio. Sigue en Canadá. ¿Qué falta?",
+      "gesto": "explica",
+      "cara": "duda"
+    },
+    {
+      "quien": "ella",
+      "texto": "Soy Carol Rodríguez, con Yesser Palacios. Esto es JustiBot al día: historias reales y debates sin filtros.",
+      "gesto": "abierta",
+      "cara": "sonrisa"
+    },
+    {
+      "quien": "ella",
+      "texto": "El veintiséis de noviembre, la Corte Suprema le pidió al Ministerio de Justicia informar cómo va la extradición del exmagistrado José Leonidas Bustos.",
+      "gesto": "senala",
+      "lado": -1,
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "caso",
+        "lugar": "Bogotá · Corte Suprema",
+        "fecha": "26 de noviembre de 2026",
+        "titular": "Corte pide a MinJusticia informe sobre extradición de Leonidas Bustos",
+        "fuente": "El Tiempo · Semana · Infobae"
+      },
+      "zocalo": "LA CORTE SUPREMA PIDE INFORME SOBRE LA EXTRADICIÓN DE LEONIDAS BUSTOS"
+    },
+    {
+      "quien": "ella",
+      "texto": "Ojo con la etapa: condenado en firme por cohecho propio y concierto para delinquir. Ciento veintitrés meses y un día de prisión.",
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "estado",
+        "etapa": "condenado",
+        "nota": "En firme · 123 meses y un día"
+      }
+    },
+    {
+      "quien": "el",
+      "texto": "La Sala Especial de Primera Instancia lo condenó en febrero. La defensa apeló y cuestionó los testimonios. En octubre, la Sala de Casación Penal confirmó.",
+      "gesto": "explica"
+    },
+    {
+      "quien": "robot",
+      "texto": "¿Quién mueve la extradición? En la Ley seiscientos, que rige este caso, el artículo quinientos treinta y uno: el juez pide al Ministerio de Justicia que la solicite.",
+      "pantalla": {
+        "tipo": "norma",
+        "norma": "Artículo 531 · Ley 600 de 2000",
+        "titulo": "Extradición solicitada por Colombia",
+        "texto": "«…pedirá al Ministerio de Justicia… que se solicite la extradición…»"
+      },
+      "toma": "pantalla"
+    },
+    {
+      "quien": "robot",
+      "texto": "El Ministerio revisa los documentos y los pasa a la Cancillería, que gestiona ante el otro país."
+    },
+    {
+      "quien": "el",
+      "texto": "Bustos vive en Canadá desde dos mil diecinueve. No hay tratado de extradición; la Corte propone la reciprocidad.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "el",
+      "texto": "El Ministerio recibió la primera solicitud el veintitrés de octubre y dijo que el trámite ya estaba activado.",
+      "gesto": "explica"
+    },
+    {
+      "quien": "robot",
+      "texto": "Aún no se conoce respuesta pública del Ministerio a la nueva carta."
+    },
+    {
+      "quien": "ella",
+      "texto": "Y ahora les preguntamos a ustedes, abogados: la extradición, ¿tarea de la Corte o del Gobierno?",
+      "gesto": "abierta",
+      "cara": "sonrisa",
+      "pantalla": {
+        "tipo": "pregunta",
+        "texto": "¿Extradición: tarea de la Corte o del Gobierno?"
+      }
+    }
+  ],
+  "pregunta": "¿Extradición: tarea de la Corte o del Gobierno?",
+  "fuentes": [
+    "Carta del 26-nov-2026 de la Sala de Casación Penal de la Corte Suprema (firmada por el magistrado ponente Gerson Chaverra) al Ministerio de Justicia: pide información sobre el estado del trámite de extradición de José Leonidas Bustos y medidas eficaces: El Tiempo, 27-nov-2026: https://www.eltiempo.com/justicia/corte-suprema-pide-al-minjusticia-detalles-sobre-la-extradicion-del-exmagistrado-leonidas-bustos-3604762 · Semana, 26/27-nov-2026: https://www.semana.com/nacion/articulo/corte-suprema-solicita-informacion-al-ministro-cancino-sobre-la-extradicion-de-leonidas-bustos/202630/ · Infobae, 27-nov-2026 (sin fecha exacta de la carta): https://www.infobae.com/colombia/2026/11/27/la-corte-suprema-pide-cuentas-al-ministro-ivan-cancino-por-extradicion-de-jose-leonidas-bustos-condenado-por-el-cartel-de-la-toga/",
+    "Condenado por cohecho propio y concierto para delinquir (cartel de la toga): Corte Suprema, comunicado del 16-oct-2026: https://cortesuprema.gov.co/la-sala-de-casacion-penal-confirmo-la-condena-contra-el-exmagistrado-jose-leonidas-bustos-y-pidio-activar-mecanismos-de-cooperacion-judicial-con-canada/ · El Tiempo · Semana · Infobae",
+    "Pena de 123 meses y un día de prisión: Corte Suprema, comunicados del 20-feb-2026 (https://cortesuprema.gov.co/?p=95217) y del 16-oct-2026 · El Tiempo (cuerpo de la nota) · Minuto60, 16-oct-2026: https://www.minuto60.com/judicial/leonidas-bustos-condenado-firme-10-anos-extradicion-canada/17247",
+    "Condena en firme (16-oct-2026, la Sala de Casación Penal confirmó y no proceden más recursos): Vanguardia, 16-oct-2026 («dejó en firme la condena»): https://www.vanguardia.com/politica/2026/10/16/exmagistrado-leonidas-bustos-condenado-a-10-anos-de-prision-por-el-cartel-de-la-toga-buscan-traerlo-de-canada/ · Minuto60, 16-oct-2026 · Infobae (el 16 de octubre la Sala de Casación Penal dejó vigente la condena) · El Tiempo (confirmó el 16 de octubre)",
+    "Primera instancia: Sala Especial de Primera Instancia de la Corte Suprema, febrero de 2026 (20-feb): Corte Suprema, comunicado del 20-feb-2026: https://cortesuprema.gov.co/?p=95217 · El Tiempo · Minuto60",
+    "Defensa: apeló y cuestionó la credibilidad de los testimonios (Infobae: también las pruebas y la competencia de la Sala Especial; Minuto60: declaraciones de Gustavo Moreno «genéricas, evasivas e incoherentes» y «juicio paralelo»); la Corte confirmó la condena: Infobae · Minuto60",
+    "El proceso se tramitó por la Ley 600 de 2000: sentencia SEP 013-2026 de la Sala Especial de Primera Instancia (encabezado «Ley 600 de 2000»): https://archivodigitalapi.cortesuprema.gov.co/share/2026/2/Sentencias/00518SEP01320260220.pdf",
+    "Ley 600 de 2000, art. 531 (requisitos para solicitar la extradición: el funcionario de primera o única instancia «pedirá al Ministerio de Justicia … que se solicite la extradición»), art. 532 (el Ministerio examina la documentación) y art. 533 (el Ministerio de Justicia la remite a Relaciones Exteriores, que hace las gestiones diplomáticas): Normograma de la Cancillería: https://cancilleria.gov.co/sites/default/files/Normograma/docs/ley_0600_2000_pr012.htm · copia SUIN-Juriscol: https://www.unidadvictimas.gov.co/wp-content/uploads/Documentos/ley/Ley_600_2000.pdf · Guía práctica sobre la extradición, Cancillería: https://www.cancilleria.gov.co/sites/default/files/guia-practica-sobre-la-extradicion.pdf (equivalente en la Ley 906 de 2004: arts. 512 a 514)",
+    "No hay tratado de extradición entre Colombia y Canadá; la Corte plantea la reciprocidad: Blu Radio, 26-oct-2026: https://www.bluradio.com/judicial/sin-tratado-de-extradicion-con-canada-hay-vias-para-traer-a-leonidas-bustos-corte-suprema-rg10 · Noticias RCN, 26-oct-2026: https://www.noticiasrcn.com/colombia/corte-suprema-insiste-en-avanzar-con-los-documentos-para-la-extradicion-del-exmagistrado-leonidas-bustos-1075326 · El País, 26-oct-2026: https://www.elpais.com.co/judicial/buscan-que-leonidas-bustos-regrese-a-colombia-para-cumplir-su-condena-por-el-cartel-de-la-toga-2647.html",
+    "Colombia ha estudiado pedidos de extradición de Canadá (base de la reciprocidad): Corte Suprema, comunicado del 16-oct-2026 · Blu Radio, 26-oct-2026",
+    "Vive en Canadá desde 2019: Blu Radio, 26-oct-2026 · Vanguardia, 16-oct-2026 · El País, 26-oct-2026",
+    "La Corte envió la solicitud el 21-oct-2026 y el Ministerio la recibió el 23-oct: El Tiempo · Semana («dos días después»)",
+    "El 23-oct el Ministerio de Justicia dijo que el trámite ya se había activado: El Tiempo («ya se activaron») · Infobae (el 23-oct el ministro dijo que el procedimiento ya estaba activado)",
+    "Sin respuesta pública del Ministerio a la carta del 26-nov (al 1-dic-2026): El Tiempo · Semana · Infobae (ninguna reporta respuesta); búsqueda del 1-dic sin novedades"
+  ],
+  "gancho": "Condenado en firme. Sigue en Canadá."
+}
