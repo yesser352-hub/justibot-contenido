@@ -1,0 +1,18 @@
+JustiBot 11 | La fuente que nadie verificó (SP598-2026)
+Video vertical 1080x1920, 66,1 s, voz es-CO (Gonzalo), subtítulos incrustados, -14 LUFS.
+
+DE QUÉ CASO TRATA
+Sentencia SP598-2026, Corte Suprema, Sala de Casación Penal (comunicado del 17-nov-2026). En 2019 una fiscal antinarcóticos de
+Pereira ordenó interceptar dos líneas con información de una «fuente humana no formal»; eran de dos fiscales y ella lo sabía.
+No corroboró la información. El Tribunal Superior de Pereira la había absuelto; la Corte la condenó por prevaricato por acción
+y violación ilícita de comunicaciones y le negó la suspensión condicional y la prisión domiciliaria.
+- No está en firme: es su primera condena y procede la impugnación especial. Sin nombres. La pena no se dice (fuentes no coinciden).
+
+FUENTES
+- Corte Suprema, comunicado 17-nov-2026: https://cortesuprema.gov.co/fiscal-que-ordeno-interceptar-ilegalmente-a-dos-colegas-fue-condenada-por-la-sala-de-casacion-penal/
+- LaFM, 17-nov-2026: https://www.lafm.com.co/orden-publico/corte-suprema-condena-fiscal-por-interceptar-ilegalmente-a-dos-colegas-en-pereira-417455
+- Risaraldahoy, 18-nov-2026: https://risaraldahoy.com/corte-suprema-condena-a-exfiscal-de-pereira-por-interceptar-ilegalmente-a-dos-companeros-de-la-fiscalia/
+
+ARCHIVOS
+Proyecto: repositorio Justibot, rama videos/short-11-la-fuente-que-nadie-verifico, carpeta videos/ (composición FuenteShort).
+Render en el PC de Carol el 1-dic-2026.
