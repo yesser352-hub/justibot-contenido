@@ -52,3 +52,8 @@ Regla: no repetir la misma canción en dos piezas seguidas.
 - 2026-12-04 TikTok JustiBot en vacancia: sí y no (carrusel) → artur_aravidi_music-a-quiet-courtyard-lofi
 - 2026-12-05 TikTok Este o ese, versión diciembre (carrusel) → bluelike_u-4-magic-keys-cute-bgm
 - 2026-12-06 TikTok La semana del puente (carrusel) → alex-morgan-lofi-restaurant
+- 2026-12-07 TikTok Cuál es cuál: CPNU, SAMAI, SIUGJ y TYBA (carrusel) → yourtunes-minimal-corporate
+- 2026-12-08 TikTok Objeción ep. 3 «Eso ya lo hace otra herramienta» (carrusel) → yourtunes-the-corporate-motivation
+- 2026-12-09 TikTok Sin novedad, doctor ep. 3 (carrusel) → prettyjohn1-lofi-lofi-music
+- 2026-12-10 Traductor de la Rama ep. 2 (reel) → bluelike_u-7-sunshine-pop-rock-instrumental
+- 2026-12-12 Reto del sábado #3: ¿cuándo vence? (reel) → mickeyscat-adrenaline

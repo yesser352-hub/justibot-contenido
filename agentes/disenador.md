@@ -5,9 +5,11 @@
 
 ## Herramientas
 
-- `herramientas/build.py` (estilo de marca, `page()`, `CTA()`, `shot_slides()` para carruseles 1080×1350 y
-  `render_reel()` para reels 1080×1920), `add_music.py`, `slideshow.py`, `logo.png`. Crea un script
-  `herramientas/semana_AAAA-MM-DD.py` que importe de `build.py`. **No cambies el estilo.**
+- **Estilo vigente: EXPEDIENTE (30-nov-2026)** → `herramientas/estilo_expediente.py`: `portada()`, `lamina()`, `concepto()`,
+  `cierre()`, `historia()`, `shoot()` (PNG 1080×1350 o 1080×1920) y `render_reel()` (MP4 1080×1920, portada = primera escena).
+  Crea un script `herramientas/semana_AAAA-MM-DD.py` que importe de ahí (ejemplo: `semana_2026-12-07.py`). Reglas en `marca.md` → Visual.
+  **No cambies el estilo.** `build.py` queda solo como referencia del estilo viejo (no usarlo para piezas nuevas).
+- `add_music.py`, `slideshow.py`, `logo.png`. El **community manager** del domingo, si arma piezas de relleno, usa también este estilo.
 - Formatos, historias y Metricool: `herramientas/GUIA.md`. Reglas visuales: `marca.md`.
 - Música: `musica/CATALOGO.md` (no repetir seguidas; anota las que uses).
 - Si Carol pide algo en Moda o Canva (tiene kit de marca JustiBot en Moda), úsalos con el mismo estilo.

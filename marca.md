@@ -27,16 +27,25 @@ contenido (https://claude.ai/artifact/BLsHp1mWeXRPufN5z6p1VW), plan SEO de 90 d�
 
 ## Visual
 
-- Fondo azul marino **#0a1525** con brillo azul suave desde una esquina; acento **#3b82f6**. Nunca fondo blanco en el feed.
-- Letra Inter gruesa (el sistema de diseño usa Archivo 800 para títulos e IBM Plex Mono para etiquetas). No mezclar con serifas.
-- Una sola palabra o cifra clave en el color de acento. Etiqueta superior en mono mayúsculas.
-- **Sin emojis dentro de imágenes o videos** (en los textos de las publicaciones sí).
-- **Portada:** todo reel empieza con un fotograma con título, nunca fondo vacío.
-- **Cierre:** logo + "Pruébalo gratis · www.justibot.com.co", siempre con www. Logo blanco sobre oscuro, mínimo 220 px de ancho en 1080 px.
-- Formatos: post y carrusel 1080×1350; reels e historias 1080×1920 con zona segura de 250 px arriba y abajo
+**Estilo vigente: EXPEDIENTE** (decisión de Carol del 30-nov-2026; los diseños de antes eran muy básicos). Va en TODOS los
+carruseles, posts, portadas de reels de marca e historias. Código: `herramientas/estilo_expediente.py`
+(`portada()`, `lamina()`, `concepto()`, `cierre()`, `historia()`, `shoot()`, `render_reel()`). Ejemplo: `herramientas/semana_2026-12-07.py`.
+
+- **Escritorio:** fondo azul marino **#0a1525** con brillo azul arriba a la izquierda.
+- **Hoja de papel** crema **#f6f1e4** girada -1,2°, franja azul **#3b82f6** arriba, renglones muy suaves y sombra fuerte. Texto en tinta #0a1525.
+- **Títulos** Inter Display 900, grandes (84-110 px), con la frase clave resaltada en amarillo **#fde047** (subrayado grueso de marcador, no fondo completo).
+- **Etiqueta superior** en IBM Plex Mono mayúsculas («EXPEDIENTE · SERIE» en la portada, «FOLIO N · TEMA» en las demás) y pie «FOLIO N DE M».
+- **Palabra o sigla protagonista** enorme (≈200 px) en azul **#1d4ed8** en las láminas de concepto. **Notas adhesivas** amarillas giradas para datos curiosos o advertencias.
+- **Sello rojo #dc2626** girado: «DESLIZA →» en la portada y «REVISADO ✓» u otro corto en el cierre. Nunca tapa texto ni el botón.
+- **Clip** gris en la portada.
+- **Cierre:** logo (en papel claro: `filter: invert(1) brightness(.2)`, mínimo 220 px de ancho), frase con resaltador y botón azul
+  #1d4ed8 «Pruébalo gratis · www.justibot.com.co» en una sola línea, siempre con www. Puede llevar una captura pixelada de `herramientas/capturas/` pegada como hoja.
+- **Sin emojis dentro de imágenes o videos** (en los textos de las publicaciones sí). Nada de stock sonriente ni imágenes generadas con IA.
+- **Portada:** todo reel empieza con un fotograma con título, nunca fondo vacío (`render_reel()` ya lo hace).
+- Formatos: post y carrusel 1080×1350; reels, portadas de reel e historias 1080×1920 con papel más alto y zona segura de 250 px arriba y abajo
   (historias: 400 px libres abajo para el sticker).
-- Fotos: nada de stock sonriente ni imágenes generadas con IA.
 - En TikTok **todo lleva música**, carruseles incluidos (como video). Música de `musica/`, sin repetir seguidas.
+- Los videos del robot y JUSTIBOT AL DÍA tienen su propio estilo (no cambian).
 
 ## Publicaciones
 

@@ -1,0 +1,11 @@
+# Objeción ep. 3: «Eso ya lo hace otra herramienta»
+- Estado: diseñada (estilo Expediente) · el community manager la lleva a Metricool como borrador el domingo 6-dic
+- Formato: Carrusel · 4 láminas (IG y FB) + video de 16 s para TikTok · Short el domingo 13 a las 6:30 p. m.
+- Día y hora propuestos: Martes 8-dic (festivo), 12:15 p. m. · Redes: IG, FB, TikTok, YouTube
+- Archivos: 2026-12/objecion-ep3/objecion_ep3_1.png … _4.png · TikTok y Short: 2026-12/objecion-ep3/objecion_ep3_tiktok.mp4
+- Música: yourtunes-the-corporate-motivation
+- Script: herramientas/semana_2026-12-07.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/2026-12-08-objecion-ep3-eso-ya-existe.md
+- Nota: El precio va como en marca.md: «50 radicados por $19.900», sin «al mes» (sigue pendiente que Carol lo confirme).
+- Caption IG/TikTok: Objeción #3: «Eso ya lo hace otra herramienta». Puede ser. Pero en JustiBot pagas por plan, no por radicado: el plan Municipal vigila hasta 50 radicados por $19.900, y el reporte llega a tu correo todos los días, haya o no novedades. ¿Hoy pagas por radicado o por plan? 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #abogados
+- Caption Facebook: Objeción #3: «Eso ya lo hace otra herramienta». Puede ser. Pero en JustiBot pagas por plan, no por radicado: el plan Municipal vigila hasta 50 radicados por $19.900, y el reporte llega a tu correo todos los días, haya o no novedades. ¿Hoy pagas por radicado o por plan? 👇 Pruébalo gratis 👉 https://www.justibot.com.co/ #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #abogados
+- Título YouTube: “Eso ya lo hace otra herramienta”: ¿te cobra por radicado? #Shorts

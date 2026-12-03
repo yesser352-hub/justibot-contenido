@@ -1,0 +1,11 @@
+# Reto del sábado #3: ¿cuándo vence si te notifican el 16-dic?
+- Estado: diseñada (estilo Expediente) · el community manager la lleva a Metricool como borrador el domingo 6-dic
+- Formato: Reel ligero · 22 s + Short el lunes 14 a las 6:00 p. m.
+- Día y hora propuestos: Sábado 12-dic, 11:00 a. m. · Redes: IG, TikTok, FB, YouTube Shorts
+- Archivos: 2026-12/reto-cuando-vence-3/reto_cuando_vence_3.mp4 (portada: reto_cuando_vence_3_portada.png)
+- Música: mickeyscat-adrenaline
+- Script: herramientas/semana_2026-12-07.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/2026-12-12-reto-cuando-vence-vacancia.md
+- Nota: Conteo en pantalla igual al guion: jue 17 día 1 · vie 18 día 2 · vacancia 20-dic a 10-ene · lun 11 festivo de Reyes · vence mar 12-ene-2027 (con 5 días: jue 14-ene). Sin narración (el guion no la trae); cuenta regresiva 3-2-1 en pantalla. FB: añadir «Cuenta del CGP» y https://www.justibot.com.co/vacancia-judicial/.
+- Caption IG/TikTok: Reto del sábado: te notifican por estado el miércoles 16 de diciembre y tienes 3 días. ¿Cuándo vence? Respuesta: martes 12 de enero de 2027. Jueves 17 y viernes 18 cuentan; del 20 de diciembre al 10 de enero es vacancia y el lunes 11 es festivo de Reyes. ¿Acertaste? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #vacanciajudicial
+- Caption Facebook: Reto del sábado: te notifican por estado el miércoles 16 de diciembre y tienes 3 días. ¿Cuándo vence? Respuesta: martes 12 de enero de 2027. Jueves 17 y viernes 18 cuentan; del 20 de diciembre al 10 de enero es vacancia y el lunes 11 es festivo de Reyes. Cuenta del CGP. Más sobre la vacancia: https://www.justibot.com.co/vacancia-judicial/ ¿Acertaste? Sí o no 👇 Pruébalo gratis 👉 https://www.justibot.com.co/ #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #vacanciajudicial
+- Título YouTube: ¿Cuándo vence un término de 3 días si te notifican el 16 de diciembre? #Shorts

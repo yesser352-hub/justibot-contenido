@@ -1,0 +1,11 @@
+# Traductor de la Rama ep. 2
+- Estado: diseñada (estilo Expediente) · el community manager la lleva a Metricool como borrador el domingo 6-dic
+- Formato: Reel de humor · 22 s + Short el viernes 11 a las 6:00 p. m.
+- Día y hora propuestos: Jueves 10-dic, 12:15 p. m. · Redes: IG, TikTok, FB, YouTube Shorts
+- Archivos: 2026-12/traductor-rama-ep2/traductor_rama_ep2.mp4 (portada: traductor_rama_ep2_portada.png)
+- Música: bluelike_u-7-sunshine-pop-rock-instrumental
+- Script: herramientas/semana_2026-12-07.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/2026-12-10-traductor-de-la-rama-ep2.md
+- Nota: Sin narración: el guion aprobado no la trae. Va con música y texto que entra por partes.
+- Caption IG/TikTok: Traductor de la Rama, episodio 2. «Agréguese al expediente», «póngase en conocimiento» y «estese a lo resuelto»: lo que dice el auto y lo que entiende el litigante. ¿Qué frase de la Rama traducimos en el próximo? Escríbela 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #humorjuridico
+- Caption Facebook: Traductor de la Rama, episodio 2. «Agréguese al expediente», «póngase en conocimiento» y «estese a lo resuelto»: lo que dice el auto y lo que entiende el litigante. ¿Qué frase de la Rama traducimos en el próximo? Escríbela 👇 Pruébalo gratis 👉 https://www.justibot.com.co/ #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #humorjuridico
+- Título YouTube: Traductor de la Rama ep. 2: “estese a lo resuelto” y otras frases #Shorts

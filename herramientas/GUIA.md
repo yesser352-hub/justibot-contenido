@@ -1,5 +1,9 @@
 # Guía de la tarea semanal de contenido JustiBot
 
+> **Estilo vigente: expediente (30-nov-2026).** Carruseles, posts, portadas de reels de marca e historias se hacen con
+> `estilo_expediente.py` (papel crema sobre escritorio azul, resaltador amarillo, sellos). Reglas en `marca.md` → Visual.
+> Donde abajo dice «estilo de marca» o `build.py`, para piezas nuevas manda el estilo expediente.
+
 Esta guía la sigue la tarea automática de los domingos. Todo lo necesario está en este repositorio.
 
 ## Preparar el entorno (cada vez)
