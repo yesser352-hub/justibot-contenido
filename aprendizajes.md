@@ -6,6 +6,20 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-03 · Avance de la meta (Metricool, datos del 1 y 2-dic): alcance 1.025 (IG 47 cuentas IGEV06 · TT 479 vistas TKPO07 de los
+  4 videos de diciembre · FB 499 FBEV49 · YT sin dato todavía), seguidores +2 (TT 39 → 40, IG 55 → 56, YT 18, FB 1), web pendiente
+  de conectar (Metricool web marca 0) → **1.027 personas** frente a ~67-100 que debería llevar. Suscripciones: sin dato (debería 2-3).
+  → En el papel la meta de 1.000 ya se pasó por el alcance; la señal real es seguidores (+2 en 2 días) y suscripciones (sin medir).
+- 2026-12-03 · El primer JUSTIBOT AL DÍA (05, UNGRD, mié 2-dic 6:30 p. m.) fue la pieza más vista de la semana en TikTok (167 vistas,
+  9 me gusta, 11 compartidos en menos de un día) y en Facebook (257); el robot 10 (T-363, mar 6:30 p. m.) llegó a 110 y 215, y las
+  piezas de marca y humor a 86-102 en TikTok (Metricool TKPO07, FBRE10). Un solo episodio: pista fuerte, no regla. Los compartidos
+  son lo que más pesa para llegar a abogados. → Mantener 2 AL DÍA por semana y medir el AD06.
+- 2026-12-03 · Robot 10 por debajo de lo normal: 110 vistas en TikTok y 31 en Instagram a ~40 horas, frente a 196/70 del robot 09 a ~2 días
+  (corte del 30-nov) y 649 de promedio de los robots de noviembre en TikTok (Metricool). Tema: tutela laboral y de familia. Un dato: no se cambia la línea de robots,
+  pero el robot 11 (SP598, fiscal condenada por interceptar a colegas) dirá si el tema de abogados/penal rinde más.
+- 2026-12-03 · Comentarios: 0 en las 8 piezas del 29-nov al 2-dic, en las 4 redes, también en el AL DÍA aunque tuvo 11 compartidos
+  (Metricool TKPO09, IGRE07). → El primer comentario fijado con la pregunta sigue sin hacerse: es el paso más barato que falta.
+
 - 2026-11-30 · Meta de diciembre, punto de partida (Metricool, evolución): seguidores TikTok 39, Instagram 55, YouTube 18
   (17 el 29-nov), Facebook 1. En noviembre (1 al 29) el alcance sumado de las 4 redes fue 24.513 (IG 3.193 cuentas por día
   IGEV06 · TT 9.015 vistas TKPO07 · FB 8.639 FBEV49 · YT 3.666 YTEV02) y los seguidores nuevos, +29 (TT +15, YT +13,
