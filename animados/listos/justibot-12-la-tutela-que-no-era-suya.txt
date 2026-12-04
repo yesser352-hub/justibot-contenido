@@ -1,0 +1,16 @@
+JustiBot 12 | La tutela que no era suya (agencia oficiosa)
+Video vertical 1080x1920, 66,0 s, voz es-CO (Gonzalo), subtítulos incrustados, -14,1 LUFS.
+
+DE QUÉ CASO TRATA
+Un tercero (ni ella ni su defensa) presentó una tutela para que a Daneidy Barrera («Epa Colombia»), condenada en firme por los hechos
+de 2019 en TransMilenio, le cambiaran la prisión por servicios de utilidad pública. La Corte Suprema, en segunda instancia, confirmó que
+era improcedente: no se acreditó la agencia oficiosa (Decreto 2591 de 1991, art. 10) y estar presa no le impide acudir a la tutela.
+No estudió el fondo; el expediente va a la Corte Constitucional para eventual revisión. Sin el nombre del tercero ni datos de su familia.
+
+FUENTES
+Guion verificado: guiones/videos/12-la-tutela-que-no-era-suya.md (Noticias RCN, El Colombiano, El Universal, Semana, IFM, Publimetro,
+Infobae, El Tiempo; Decreto 2591 en el normograma de la Cancillería y T-531 de 2002).
+
+ARCHIVOS
+Proyecto: repositorio Justibot, rama videos/short-12-la-tutela-que-no-era-suya (código preparado el 4-dic; src/tutela, voice12, audio12).
+Render en el PC de Carol el 4-dic-2026. Aprobado por Carol en el chat el 4-dic.

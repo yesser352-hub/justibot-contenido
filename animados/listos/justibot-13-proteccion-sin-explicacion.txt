@@ -1,0 +1,15 @@
+JustiBot 13 | Protección sin explicación (T-347 de 2026)
+Video vertical 1080x1920, 65,7 s, voz es-CO (Gonzalo), subtítulos incrustados, -14,1 LUFS.
+
+DE QUÉ CASO TRATA
+En 2025 la UNP redujo el esquema de protección de un periodista de un medio independiente, con riesgo extraordinario, sin justificar por
+qué las medidas restantes bastaban. La Corte Constitucional (T-347 de 2026) dejó sin efecto las resoluciones, ordenó restablecer el
+esquema de forma transitoria mientras la UNP hace un nuevo estudio y le dio seis meses para actualizar cómo mide el riesgo de periodistas.
+No fijó el esquema definitivo. Sin nombre, medio ni región del periodista (la sentencia los anonimiza).
+
+FUENTES
+Guion verificado: guiones/videos/13-proteccion-sin-explicacion.md (sentencia T-347-26 en la relatoría, Infobae, IFM Noticias, La Libertad).
+
+ARCHIVOS
+Proyecto: repositorio Justibot, rama videos/short-13-proteccion-sin-explicacion (código preparado el 4-dic; src/proteccion, voice13, audio13).
+Render en el PC de Carol el 4-dic-2026. Aprobado por Carol en el chat el 4-dic.
