@@ -12,7 +12,10 @@ y cuestionan para abrir debate. La diferencia: tono formal y noticias jurídicas
    el escritorio), para que se parezcan más a ellos.
 
 ## Lo que se toma de la referencia (versión formal)
-- Fondo: ciudad al atardecer, cálida y desenfocada, sin luces que se muevan.
+- Fondo: **se queda el tablero** (la pantalla grande de atrás con el titular, la etapa del proceso y la pregunta). Decisión de
+  Carol del 4-dic: se ve bien y es lo que da el aire de noticiero. Nada de ciudad de fondo.
+- Lo que distrae y se quita: las rayitas de luz blanca y azul del frente del escritorio y los focos brillantes del set.
+  El escritorio pasa a un color sólido (azul oscuro o madera oscura), sin luces.
 - Escritorio limpio, con una placa de logo al frente (JustiBot AL DÍA) y quizá tazas con el logo.
 - Presentadores de traje, cercanos a cámara, expresivos (reaccionan al otro).
 - Se mantiene: robot, subtítulos, zócalos, cita de la norma, pregunta final.
