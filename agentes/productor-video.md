@@ -43,9 +43,15 @@
   falla con «Bad address» y deja el video viejo), revisa el video, lo sube a `animados/listos/` y lo deja en Metricool como
   borrador (Instagram incluido también en AL DÍA). Carol solo aprueba.
 
-- Con el PC conectado (herramientas `device_*`): corre el comando en el PC con `device_bash` (en segundo plano con
-  `nohup ... > log 2>&1 &`, porque cada llamada corta a los 45 s, y revisa el log), lee resultados con
-  `device_stage_files` y sube los aprobados a GitHub desde la nube (el PC no puede hacer push desde la sesión).
-- Si el PC no está conectado: deja el código del video en su rama y pídele a Carol que corra en Git Bash:
+- **Desde el 4-dic-2026, render con .bat y doble clic.** `device_bash` NO es el Git Bash de Windows: es un Linux aparte
+  que ve la carpeta (`$HOME/mnt/Justibot`) pero no llega al servicio de voz de Microsoft (`speech.platform.bing.com`
+  bloqueado), no puede borrar archivos y deja git trabado. Ahí solo se escriben archivos, se leen logs y se usa ffprobe.
+  El productor escribe `videos/out/render-NN.bat` (CRLF) que llama a `C:\Program Files\Git\bin\bash.exe -lc "..."` con
+  git, `producir-video.sh` y la unión final, deja `render-NN.log` y `render-NN.estado` (LISTO/FALLO), y lo abre con
+  computer use: Explorador de archivos (solo clics) → Inicio → «listos» → «out» en la barra de ruta → doble clic al
+  .bat. Puede abrirse en el monitor «LS24D300G». Probado el 4-dic con `out/prueba-voz/probar-voz.bat` (voz de Gonzalo OK).
+  Al terminar, `computer_release_lock`. Los resultados se leen con `device_stage_files` y se suben a GitHub desde la nube.
+- Si el PC no está conectado o nadie aprueba el acceso a la pantalla: deja el código en su rama y el .bat escrito, y
+  pídele a Carol que dé doble clic a `videos\out\render-NN.bat`; si no hay .bat, que corra en Git Bash:
   `cd ~/Justibot && git fetch && git checkout videos/short-NN-slug && cd videos && bash producir-video.sh NN`.
 - Nada de render en la nube ni en GitHub Actions (decisión de Carol).
