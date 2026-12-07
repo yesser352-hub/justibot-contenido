@@ -1,0 +1,17 @@
+JUSTIBOT AL DÍA 06 | Leonidas Bustos: condenado en firme y en Canadá, ¿quién mueve la extradición?
+Video vertical 1080x1920, 77,3 s, voces es-CO (Salomé, Gonzalo y JustiBot), subtítulos incrustados, -14 LUFS. Abre con gancho.
+
+DE QUÉ CASO TRATA
+Carta del 26-nov-2026 de la Sala de Casación Penal de la Corte Suprema al Ministerio de Justicia: pide informar cómo va la
+extradición desde Canadá del exmagistrado José Leonidas Bustos, condenado en firme (16-oct-2026) por cohecho propio y concierto
+para delinquir: 123 meses y un día. Ley 600 de 2000, arts. 531-533 (el juez pide, el Ministerio revisa, la Cancillería gestiona).
+Sin tratado con Canadá: la Corte propone la reciprocidad.
+Guion y fuentes (2 por dato): guiones/aldia/AD06-extradicion-leonidas-bustos.md
+Ventana de 15 días: vale hasta el 11-dic-2026.
+Pendiente al 7-dic: Blu Radio (30-nov) publicó que el Ministerio respondió que ya remitió la solicitud a la Cancillería el 26-oct.
+Solo una fuente: no se incluyó en el video.
+
+ARCHIVOS
+Proyecto: repositorio Justibot, rama videos/aldia (episodio AD06). Render en el PC de Carol el 7-dic-2026 con el estudio nuevo
+(escritorio liso con placa, presentadores más humanos con manos y micro-movimientos, robot con su set y señalando el tablero).
+Aprobado por Carol en el chat el 7-dic-2026.
