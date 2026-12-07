@@ -8,8 +8,11 @@ para delinquir: 123 meses y un día. Ley 600 de 2000, arts. 531-533 (el juez pid
 Sin tratado con Canadá: la Corte propone la reciprocidad.
 Guion y fuentes (2 por dato): guiones/aldia/AD06-extradicion-leonidas-bustos.md
 Ventana de 15 días: vale hasta el 11-dic-2026.
-Pendiente al 7-dic: Blu Radio (30-nov) publicó que el Ministerio respondió que ya remitió la solicitud a la Cancillería el 26-oct.
-Solo una fuente: no se incluyó en el video.
+Revisión del 7-dic: el Ministerio sí respondió (27-nov) y el 1-dic la Embajada en Canadá entregó la solicitud formal de detención
+preventiva y extradición (Semana, Infobae, La Silla Vacía, Asuntos Legales, El Colombiano). El video no lo dice (la línea «aún no se
+conoce respuesta» se quitó el 4-dic, así que nada en el video quedó desactualizado); la actualización va en los textos de las publicaciones.
+METRICOOL (7-dic): IG+TT REEL 18:30 borrador uuid -3816026028287310254 · FB REEL 18:30 borrador uuid 4140217607121620038 ·
+YouTube Short 19:30 programado uuid -4948586883648109626.
 
 ARCHIVOS
 Proyecto: repositorio Justibot, rama videos/aldia (episodio AD06). Render en el PC de Carol el 7-dic-2026 con el estudio nuevo
