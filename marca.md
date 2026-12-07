@@ -70,7 +70,7 @@ carruseles, posts, portadas de reels de marca e historias. Código: `herramienta
   Supersalud, Superfinanciera, Contraloría, Fiscalía y Policía. Compara con la consulta anterior y detecta cambios.
 - Reporte por correo todos los días. Calculadora de términos en días hábiles con festivos y vacancia,
   pantalla "Tu día", importar procesos desde Excel, filtros y etiquetas.
-- No cobra por radicado. Planes: Starter (1 mes gratis, 5 radicados), Municipal $19.900 (50), Circuito $39.900 (200),
+- No cobra por radicado. Precios mensuales («al mes», confirmado por Carol el 7-dic-2026). Planes: Starter (1 mes gratis, 5 radicados), Municipal $19.900 (50), Circuito $39.900 (200),
   Distrito $64.900 (400), Tribunal. Complemento de superintendencias $29.900.
 - Los procesos con reserva legal no se pueden vigilar.
 - JustiBot lleva 2 años en el mercado; lo fundaron dos amigos (no abogados); el hermano de uno fue asistente jurídico.

@@ -55,7 +55,7 @@ OBJECION = [
  lamina("Folio 2 · Respuesta", '<div class="h" style="font-size:120px;margin-top:60px">Puede ser. Pero <span class="hl">¿te cobra por radicado?</span></div>', folio=(2, M)),
  lamina("Folio 3 · Cómo se paga", '<div class="h" style="font-size:84px">En JustiBot pagas <span class="hl">por plan,</span> no por radicado.</div>'
         '<div class="lbl" style="margin-top:56px">Plan Municipal</div><div class="big" style="margin-top:10px">50</div>'
-        '<div class="p" style="margin-top:20px;font-size:52px;font-weight:800">radicados por $19.900.</div>', folio=(3, M)),
+        '<div class="p" style="margin-top:20px;font-size:52px;font-weight:800">radicados por $19.900 al mes.</div>', folio=(3, M)),
  cierre("Folio 4 · Cierre", 'Y el reporte llega <span class="hl">todos los días,</span> haya o no novedades.',
         sub='<b style="font-weight:900;color:#1d4ed8">¿Hoy pagas por radicado o por plan?</b>', folio=(M, M), frase_size=70),
 ]
