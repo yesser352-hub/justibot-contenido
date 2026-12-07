@@ -6,6 +6,22 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-07 · Avance de la meta (Metricool, datos del 1 al 6-dic): alcance 3.085 (IG 113 cuentas IGEV06 · TT 1.485 vistas TKPO07 de
+  los 9 videos de diciembre · FB 758 FBEV49 · YT 729 YTEV02 del 1 al 4-dic), seguidores +7 (TT 39 → 44, IG 55 → 56, YT 18 → 19, FB 1),
+  web pendiente de conectar (Metricool web marca 0) → **3.092 personas** frente a ~194 que debería llevar. Suscripciones: sin dato
+  (debería ~6). → El alcance va 16 veces por encima del ritmo; los seguidores van +7 en 6 días (en noviembre fueron +29 en el mes):
+  al mismo ritmo cerraríamos diciembre con unos +36. Lo que falta medir de verdad son la web y las suscripciones.
+- 2026-12-07 · Robots y AL DÍA, del 1 al 6-dic en TikTok: 297 vistas promedio (AL DÍA 05: 428 · robot 10: 334 · robot 11: 128 a 2,5 días)
+  frente a 99 de las 6 piezas de marca y humor (58-167) (Metricool TKPO07). En Facebook, los 3 entre 215 y 267 (FBRE10). Es el
+  quinto corte seguido con la misma diferencia (unas 3 veces). El robot 10 se recuperó: de 110 vistas a ~40 horas a 334 a 5 días.
+  → Los videos de casos tardan 3-5 días en llegar a su techo: no juzgar un robot antes del lunes o jueves siguiente.
+- 2026-12-07 · Seguidores TikTok: 40 (2-dic) → 42 (3-dic) → 43 (4-dic) → 44 (5-dic), justo después del AL DÍA 05 (mié 6:30 p. m.,
+  11 compartidos) y del robot 11. Instagram, quieto en 56 desde el 2-dic aunque salieron 9 piezas (Metricool TKEV07, IGEV01).
+  → Instagram es la red que no crece: ahí va la pauta.
+- 2026-12-07 · Comentarios: 1 en las 12 piezas del 1 al 6-dic (AL DÍA 05 en TikTok; Metricool TKPO09). Las publicaciones ya
+  programadas en Metricool para esta semana (AL DÍA 06, robots 12 y 13) tienen el «primer comentario» vacío (firstCommentText). → Llenarlo con la
+  pregunta antes de que salgan; es gratis y es lo único que no se ha probado.
+
 - 2026-12-03 · Avance de la meta (Metricool, datos del 1 y 2-dic): alcance 1.025 (IG 47 cuentas IGEV06 · TT 479 vistas TKPO07 de los
   4 videos de diciembre · FB 499 FBEV49 · YT sin dato todavía), seguidores +2 (TT 39 → 40, IG 55 → 56, YT 18, FB 1), web pendiente
   de conectar (Metricool web marca 0) → **1.027 personas** frente a ~67-100 que debería llevar. Suscripciones: sin dato (debería 2-3).
