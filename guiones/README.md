@@ -20,7 +20,10 @@
 | 11 | La fuente que nadie verificó | SP598-2026 (Corte Suprema, Sala de Casación Penal) | En producción: código en la rama `videos/short-11-la-fuente-que-nadie-verifico` (30-nov); falta correr `producir-video.sh 11` en el PC |
 | 12 | La tutela que no era suya | Corte Suprema, tutela de 2.ª instancia («Epa Colombia», agencia oficiosa) | Guion por aprobar (1-dic) · propuesto mar 8-dic |
 | 13 | Protección sin explicación | T-347 de 2026 (UNP y periodistas) | Guion por aprobar (1-dic) · propuesto vie 11-dic |
-| 14 | (Forex: absuelto, condenado y en firme) | — | NO VA: una sola fuente de la decisión de la Corte (1-dic). Número libre si no aparece la 2.ª |
+| 14 | (Forex: absuelto, condenado y en firme) | — | NO VA: una sola fuente de la decisión de la Corte (1-dic). Se deja reservado (los nuevos siguen en el 15) |
+| 15 | Demandar tarde ya no borra la moratoria | SL913-2026 (Corte Suprema, Sala Laboral) | Guion por aprobar (8-dic) · propuesto mar 15-dic |
+| 16 | Fórmula sin medicamento | T-286 de 2026 (Corte Constitucional) | Guion por aprobar (8-dic) · propuesto vie 18-dic |
+| 17 | Casi cumplir no es cumplir | Consejo de Estado, Sección Quinta (rector de la UPC) | Guion por aprobar (8-dic) · propuesto mar 22-dic |
 
 JUSTIBOT AL DÍA (`aldia/`): AD02 juez mexicano y extradición · AD03 emergencia por el terremoto (C-366 de 2026) ·
 AD04 medida más dura que la pedida. Guiones por aprobar (17-nov).
@@ -30,3 +33,6 @@ Diciembre en 4 fechas · Reto del sábado #2.
 
 Semana del 7 al 13-dic (1-dic, por aprobar): AD06 extradición de Leonidas Bustos · Objeción ep. 3 · Sin novedad ep. 3 (después del festivo) ·
 Traductor ep. 2 · Reto #3 (16-dic). En espera de la circular: «La vacancia no suspende todo». No va: AD07 (fiscal del Proceso 8.000).
+
+Semana del 14 al 24-dic (8-dic, por aprobar): AD08 salario mínimo 2027 (completar la línea 5 el 11-dic) · AD09 carbón a Israel ·
+Carrusel de vencimientos 14-18 dic · Traductor ep. 3 · Vacaciones con el portátil · Referidos (faltan 2 datos de Carol) · Sin novedad ep. 4 (vacancia).

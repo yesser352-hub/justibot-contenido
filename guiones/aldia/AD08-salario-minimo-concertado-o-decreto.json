@@ -1,0 +1,101 @@
+{
+  "id": "AD08",
+  "numero": 8,
+  "titulo": "Salario mínimo 2027: ¿concertado o por decreto?",
+  "ticker": [
+    "SALARIO MÍNIMO 2027: EL 15 DE DICIEMBRE VENCE EL PRIMER PLAZO",
+    "SI NO HAY CONSENSO, EL GOBIERNO DECRETA A MÁS TARDAR EL 30 DE DICIEMBRE",
+    "JUSTIBOT AL DÍA · HISTORIAS REALES, DEBATES SIN FILTROS"
+  ],
+  "lineas": [
+    {
+      "quien": "el",
+      "texto": "Si no hay acuerdo el quince de diciembre, ¿quién fija el salario mínimo?",
+      "gesto": "explica",
+      "cara": "duda"
+    },
+    {
+      "quien": "ella",
+      "texto": "Soy Carol Rodríguez, con Yesser Palacios. Esto es JustiBot al día: historias reales y debates sin filtros.",
+      "gesto": "abierta",
+      "cara": "sonrisa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Esta semana se juega el salario mínimo de dos mil veintisiete. La mesa de concertación se instaló el veintisiete de noviembre y el diez de diciembre llegaron las propuestas.",
+      "gesto": "senala",
+      "lado": -1,
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "caso",
+        "lugar": "Bogotá · Mesa de concertación",
+        "fecha": "Diciembre de 2026",
+        "titular": "Salario mínimo 2027: el 15 de diciembre vence el primer plazo",
+        "fuente": "El Tiempo · Infobae · IFM Noticias"
+      },
+      "zocalo": "SALARIO MÍNIMO 2027: EL 15 DE DICIEMBRE VENCE EL PRIMER PLAZO"
+    },
+    {
+      "quien": "el",
+      "texto": "Hoy el mínimo es de un millón setecientos cincuenta mil novecientos cinco pesos. Para dos mil veintiséis subió veintitrés por ciento, por decreto.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "el",
+      "texto": "La CUT habla de treinta y ocho coma cinco por ciento. [ACTUALIZAR el 11-dic con 2 fuentes: propuestas oficiales del 10-dic de centrales y empresarios]",
+      "gesto": "explica"
+    },
+    {
+      "quien": "robot",
+      "texto": "¿Qué dice la ley? Ley doscientos setenta y ocho de mil novecientos noventa y seis, artículo ocho: la comisión decide por consenso, a más tardar el quince de diciembre.",
+      "pantalla": {
+        "tipo": "norma",
+        "norma": "Artículo 8 · Ley 278 de 1996",
+        "titulo": "Fijación del salario mínimo",
+        "texto": "«…a más tardar el quince (15) de diciembre…»"
+      },
+      "toma": "pantalla"
+    },
+    {
+      "quien": "robot",
+      "texto": "Si no hay acuerdo, quien no esté de acuerdo explica por escrito sus razones y la comisión vuelve a reunirse."
+    },
+    {
+      "quien": "robot",
+      "texto": "Y si definitivamente no hay consenso, el Gobierno lo fija por decreto a más tardar el treinta de diciembre, con criterios como la inflación y la productividad.",
+      "pantalla": {
+        "tipo": "norma",
+        "norma": "Artículo 8 · Ley 278 de 1996",
+        "titulo": "Si no hay consenso",
+        "texto": "«…a más tardar el treinta (30) de diciembre de cada año…»"
+      },
+      "toma": "pantalla"
+    },
+    {
+      "quien": "el",
+      "texto": "El Gobierno dijo que busca cerrar un acuerdo a mediados de diciembre.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Y ahora les preguntamos a ustedes, abogados: el salario mínimo, ¿concertado o por decreto?",
+      "gesto": "abierta",
+      "cara": "sonrisa",
+      "pantalla": {
+        "tipo": "pregunta",
+        "texto": "¿Salario mínimo: concertado o por decreto?"
+      }
+    }
+  ],
+  "pregunta": "¿Salario mínimo: concertado o por decreto?",
+  "fuentes": [
+    "Mesa instalada el 27-nov-2026 y propuestas el 10-dic: El Tiempo, 7-dic-2026: https://www.eltiempo.com/economia/finanzas-personales/las-fechas-clave-de-esta-semana-para-la-negociacion-del-salario-minimo-2027-en-colombia-se-conocera-dato-de-la-inflacion-del-mes-de-noviembre-3607725 · IFM Noticias, 7-dic-2026: https://ifmnoticias.com/economicas/salario-minimo-2027-entra-en-su-semana-decisiva-con-posiciones-aun-distantes/ · Infobae, 18-nov-2026: https://www.infobae.com/colombia/2026/11/18/salario-minimo-del-2027-este-es-el-cronograma-de-las-negociaciones-entre-el-gobierno-los-gremios-y-las-centrales-obreras/",
+    "15-dic, primer plazo legal: El Tiempo · IFM Noticias · Infobae · Portafolio, 19-nov-2026: https://www.portafolio.co/economia/gobierno/salario-minimo-de-2027-estas-son-las-fechas-de-negociacion-y-las-propuestas-que-van-de-1-9-a-2-42-millones-506671",
+    "Salario mínimo 2026 de $1.750.905: El Tiempo · Infobae · IFM Noticias, 21-nov-2026: https://ifmnoticias.com/gobierno/salario-minimo-2027-mintrabajo-fija-el-calendario-definitivo-y-la-mesa-de-concer/",
+    "Alza del 23 % para 2026, decretada: El Tiempo · Infobae · IFM 21-nov («alza del 23 % decretada») · Portafolio, 27-nov-2026 («se decretó, sin concertación, un aumento del 23%»): https://www.portafolio.co/economia/gobierno/salario-minimo-2027-el-gobierno-apunta-a-cerrar-acuerdo-a-mitad-de-diciembre-507288",
+    "CUT: 38,5 % (≈ $2.422.000): IFM 7-dic · IFM 21-nov · Portafolio 19-nov · Infobae",
+    "Ley 278 de 1996, art. 8 y parágrafo (consenso; a más tardar el 15 de diciembre; salvedades por escrito y nueva reunión; si no hay consenso, el Gobierno lo determina a más tardar el 30 de diciembre con la meta de inflación, la productividad, la contribución de los salarios al ingreso nacional, el PIB y el IPC): texto en https://normas.cra.gov.co/Gestor/docs/ley_0278_1996.htm · decreto a más tardar el 30-dic también en Infobae y El Tiempo; inflación y productividad como criterios en Infobae e IFM 21-nov",
+    "El Gobierno apunta a cerrar acuerdo a mediados de diciembre: Portafolio 27-nov · IFM 7-dic (semana decisiva)"
+  ],
+  "gancho": "Sin acuerdo el 15-dic, ¿quién lo fija?"
+}

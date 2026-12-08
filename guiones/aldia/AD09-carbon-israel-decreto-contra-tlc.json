@@ -1,0 +1,94 @@
+{
+  "id": "AD09",
+  "numero": 9,
+  "titulo": "Carbón a Israel: ¿un decreto puede ir contra un TLC?",
+  "ticker": [
+    "CONSEJO DE ESTADO ANULÓ LOS DECRETOS QUE PROHIBÍAN EXPORTAR CARBÓN A ISRAEL",
+    "LA SECCIÓN CUARTA: LA LEY SOLO PERMITE RESTRICCIONES TRANSITORIAS",
+    "JUSTIBOT AL DÍA · HISTORIAS REALES, DEBATES SIN FILTROS"
+  ],
+  "lineas": [
+    {
+      "quien": "el",
+      "texto": "¿Un decreto puede ir contra un tratado de libre comercio? El Consejo de Estado dijo que no.",
+      "gesto": "explica",
+      "cara": "duda"
+    },
+    {
+      "quien": "ella",
+      "texto": "Soy Carol Rodríguez, con Yesser Palacios. Esto es JustiBot al día: historias reales y debates sin filtros.",
+      "gesto": "abierta",
+      "cara": "sonrisa"
+    },
+    {
+      "quien": "ella",
+      "texto": "La Sección Cuarta del Consejo de Estado anuló los dos decretos que prohibían exportar carbón a Israel, de dos mil veinticuatro y dos mil veinticinco.",
+      "gesto": "senala",
+      "lado": -1,
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "caso",
+        "lugar": "Bogotá · Consejo de Estado",
+        "fecha": "Conocido el 4 de diciembre de 2026",
+        "titular": "Anulados los decretos que prohibían exportar carbón a Israel",
+        "fuente": "Portafolio · El Espectador · IFM Noticias"
+      },
+      "zocalo": "CONSEJO DE ESTADO ANULÓ LOS DECRETOS DEL CARBÓN A ISRAEL"
+    },
+    {
+      "quien": "ella",
+      "texto": "Ojo: aquí no hay personas procesadas. Es una demanda de nulidad contra unos decretos.",
+      "cara": "seria"
+    },
+    {
+      "quien": "el",
+      "texto": "El Gobierno que los expidió los defendió por razones humanitarias y de política exterior, por la situación en Gaza.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "robot",
+      "texto": "Primer punto: la Ley siete de mil novecientos noventa y uno solo permite restricciones transitorias cuando hay problemas en el comercio. Esta no tenía plazo ni revisión."
+    },
+    {
+      "quien": "robot",
+      "texto": "Segundo: el TLC con Israel, en su artículo dos punto doce, impide restringir exportaciones a la otra parte. No se probó ninguna excepción.",
+      "pantalla": {
+        "tipo": "norma",
+        "norma": "Art. 2.12 · TLC Colombia-Israel (Ley 1841 de 2017)",
+        "titulo": "Restricciones a la exportación",
+        "texto": "No restringir exportaciones a la otra parte, salvo excepciones (resumen)"
+      },
+      "toma": "pantalla"
+    },
+    {
+      "quien": "robot",
+      "texto": "¿Y la Corte Internacional de Justicia? Sus medidas provisionales solo obligan a las partes de ese caso."
+    },
+    {
+      "quien": "el",
+      "texto": "Dato clave: los decretos ya estaban derogados desde octubre. Aun así, el Consejo de Estado decidió de fondo.",
+      "gesto": "explica"
+    },
+    {
+      "quien": "ella",
+      "texto": "Y ahora les preguntamos a ustedes, abogados: ¿un decreto puede ir contra un TLC? Sí o no.",
+      "gesto": "abierta",
+      "cara": "sonrisa",
+      "pantalla": {
+        "tipo": "pregunta",
+        "texto": "¿Un decreto puede ir contra un TLC? Sí o no"
+      }
+    }
+  ],
+  "pregunta": "¿Un decreto puede ir contra un TLC? Sí o no",
+  "fuentes": [
+    "Sección Cuarta del Consejo de Estado anuló los decretos 1047 de 2024 y 949 de 2025: Portafolio, 7-dic-2026: https://www.portafolio.co/internacional/consejo-de-estado-tumba-la-prohibicion-de-exportar-carbon-a-israel-estos-son-los-argumentos-detras-del-fallo-507893 · IFM Noticias, 5-dic-2026: https://ifmnoticias.com/gobierno/consejo-de-estado-anula-los-decretos-de-petro-que-vetaron-el-carbon-a-israel-y-r/ · El Espectador, 5-dic-2026: https://www.elespectador.com/judicial/consejo-de-estado-anula-decretos-con-los-que-petro-prohibio-exportar-carbon-a-israel/ · Minuto60, 5-dic-2026: https://www.minuto60.com/judicial/carbon-israel-consejo-estado-tumba-los-decretos-petro/20307",
+    "Conocido el 4-dic-2026 (anuncio de la demandante, «este viernes»): Minuto60 · Infobae, 4-dic-2026 (titular)",
+    "Defensa del Gobierno: razones humanitarias, de política exterior y Gaza: Portafolio 7-dic (seguridad nacional, moral pública, situación humanitaria en Gaza, prevención del genocidio) · Minuto60 (medida humanitaria y de política exterior) · IFM (los motivos humanitarios y de política exterior no están en esa ley)",
+    "Ley 7 de 1991: restricciones solo transitorias ante circunstancias adversas del comercio; sin plazo ni revisión periódica: IFM · Minuto60 · Portafolio (sin habilitación legal suficiente en la Ley 7 de 1991)",
+    "TLC con Israel (Ley 1841 de 2017), art. 2.12, sin excepción aplicable: Portafolio · IFM · Minuto60 (el TLC de 2017 prohíbe en general restricciones a la exportación)",
+    "Medidas provisionales de la CIJ solo obligan a las partes; resoluciones de la ONU sin obligación de suspender el comercio de carbón: Portafolio · IFM · Minuto60",
+    "Decretos derogados por el Decreto 1514 del 9-oct-2026: texto del decreto en el Normograma DIAN: https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1514_2026.htm · Portafolio, 13-oct-2026: https://www.portafolio.co/economia/gobierno/tras-contraccion-de-mas-de-us-140-millones-el-gobierno-tumba-la-prohibicion-de-exportacion-de-carbon-a-israel-504410 · Minuto60 («ya había sido derogada en octubre»)"
+  ],
+  "gancho": "¿Un decreto contra un TLC?"
+}
