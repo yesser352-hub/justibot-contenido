@@ -6,6 +6,24 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-10 · Avance de la meta (Metricool, datos del 1 al 9-dic): alcance 5.503 (IG 417 cuentas IGEV06 · TT 2.809 vistas TKPO07 de
+  los 13 videos de diciembre · FB 1.275 FBEV49 · YT 1.002 YTEV02 del 1 al 7-dic), seguidores +14 (TT 39 → 49, IG 55 → 58, YT 18 → 19,
+  FB 1), web pendiente de conectar (Metricool web marca 0) → **5.517 personas** frente a ~290 que debería llevar. Suscripciones: sin
+  dato (debería ~9). → Seguidores: +14 en 9 días (en noviembre, +29 en el mes); a este ritmo, unos +48 en diciembre. TikTok ya está
+  en 49 de la meta de 50 del plan. Web y suscripciones siguen sin medirse a un tercio del mes.
+- 2026-12-10 · Robots y AL DÍA, del 1 al 9-dic: en TikTok 390 vistas promedio (robot 10: 789 · AL DÍA 05: 432 · AL DÍA 06: 417 ·
+  robot 12: 179 a 1,5 días · robot 11: 131) frente a 108 de las 8 piezas de marca y humor; en YouTube, Shorts de robots 219 frente a 50
+  (Metricool TKPO07, YTVP06). Sexto corte seguido con la misma diferencia. El robot 10 sigue subiendo: 110 (3-dic) → 334 (7-dic) → 789
+  (10-dic). → Ya supera la meta del plan (400 de promedio en robots), contando los AL DÍA. Los 2 AL DÍA salieron a las 6:30 p. m. y
+  promedian 425; las piezas de las 12:15 p. m. (todas de marca) 108. Formato y hora van juntos: AD08 y AD09 a las 6:30 p. m. lo prueban.
+- 2026-12-10 · Instagram: el robot 12 (agencia oficiosa, «Epa Colombia», mar 8-dic 6:31 p. m.) llegó a 288 vistas y 257 personas en
+  ~1,5 días, sin pauta (IGRE23, IGRE11; IGRE14/16/20 vacíos); los otros 4 reels de casos de diciembre, 43-48 vistas. Solo el 37,7 % lo
+  saltó en los primeros 3 segundos (AL DÍA 05, «caso UNGRD»: 38,2 %; los otros tres: 57-78 %, IGRE30). Instagram pasó de 56 a 58
+  seguidores ese día (IGEV01). Un dato: pista. → Abrir con el nombre conocido del caso en el primer segundo; y es el mejor candidato
+  para la pauta en Instagram.
+- 2026-12-10 · Comentarios: 2 en las 14 piezas del 1 al 9-dic (AL DÍA 05 y 06 en TikTok, TKPO09); 0 en Instagram (IGRE07). Las
+  publicaciones programadas del 10 al 14-dic siguen con el «primer comentario» vacío en Metricool. → El paso gratis sigue sin hacerse.
+
 - 2026-12-07 · Avance de la meta (Metricool, datos del 1 al 6-dic): alcance 3.085 (IG 113 cuentas IGEV06 · TT 1.485 vistas TKPO07 de
   los 9 videos de diciembre · FB 758 FBEV49 · YT 729 YTEV02 del 1 al 4-dic), seguidores +7 (TT 39 → 44, IG 55 → 56, YT 18 → 19, FB 1),
   web pendiente de conectar (Metricool web marca 0) → **3.092 personas** frente a ~194 que debería llevar. Suscripciones: sin dato
