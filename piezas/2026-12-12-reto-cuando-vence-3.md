@@ -11,3 +11,4 @@
 - Título YouTube: ¿Cuándo vence un término de 3 días si te notifican el 16 de diciembre? #Shorts
 - 7-dic: Carol pidió la voz de Gonzalo. Narración por escena en herramientas/voz_reels/semana_2026-12-07.json; se genera en su PC con poner-voz-reels.bat y sale como *_voz.mp4.
 - 9-dic: video con voz listo (reto_cuando_vence_3_voz.mp4, 46 s). Borradores en Metricool: IG+TT y FB sáb 12-dic 11:00 a. m.; Short lun 14 6:00 p. m. Falta la aprobación de Carol del video con voz.
+- 10-dic: mismo ajuste que el Traductor ep. 2 (Carol pidió voz más ágil): narración más corta, voz +20 %. Se quitó la línea de «con cinco días» para no confundir. Se regenera con poner-voz-reels.bat.

@@ -5,13 +5,15 @@
     "musica": "musica/bluelike_u-7-sunshine-pop-rock-instrumental.mp3",
     "musica_desde": 5.5,
     "salida": "2026-12/traductor-rama-ep2/traductor_rama_ep2_voz.mp4",
+    "rate": "+20%",
+    "lead_ms": 80,
     "escenas": [
-      {"ms": 3300, "voz": "Lo que dice la Rama… y lo que tú entiendes. Traductor de la Rama, episodio dos."},
-      {"ms": 4000, "voz": "Agréguese al expediente. Dice: el documento quedó incorporado al proceso. Tú entiendes: ¿y qué decidió? Nada todavía."},
-      {"ms": 4000, "voz": "Póngase en conocimiento. El despacho les informa algo a las partes. Y tú: ¿tengo que contestar? ¿Desde cuándo?"},
-      {"ms": 3600, "voz": "Estese a lo resuelto. Remítase a lo que el juez ya decidió. Traducción: ya te dije que no."},
-      {"ms": 3400, "voz": "El reporte de JustiBot te dice cada día qué actuación salió y en qué fecha. La traducción… sigue siendo tuya."},
-      {"ms": 4000, "voz": "¿Qué frase de la Rama traducimos en el episodio tres? Escríbela en los comentarios.", "cola_ms": 900}
+      {"ms": 3300, "voz": "Lo que dice la Rama… y lo que tú entiendes. Episodio dos.", "cola_ms": 150},
+      {"ms": 4000, "voz": "«Agréguese al expediente». O sea: el documento ya está en el proceso. Tú: ¿y qué decidió? Nada.", "cola_ms": 200},
+      {"ms": 4000, "voz": "«Póngase en conocimiento». O sea: te están avisando. Tú: ¿tengo que contestar? ¿Desde cuándo?", "cola_ms": 200},
+      {"ms": 3600, "voz": "«Estese a lo resuelto». O sea: ya lo decidí. Traducción: ya te dije que no.", "cola_ms": 200},
+      {"ms": 3400, "voz": "JustiBot te dice cada día qué actuación salió. La traducción… es tuya.", "cola_ms": 150},
+      {"ms": 4000, "voz": "¿Qué frase traducimos en el episodio tres? Escríbela.", "cola_ms": 700}
     ]
   },
   {
@@ -20,15 +22,17 @@
     "musica": "musica/mickeyscat-adrenaline.mp3",
     "musica_desde": 1.0,
     "salida": "2026-12/reto-cuando-vence-3/reto_cuando_vence_3_voz.mp4",
+    "rate": "+20%",
+    "lead_ms": 80,
     "escenas": [
-      {"ms": 4300, "voz": "Reto del sábado. Te notifican por estado el miércoles dieciséis de diciembre. Término: tres días. ¿Cuándo vence? Piénsalo tres segundos."},
-      {"ms": 1000, "voz": "Tres.", "cola_ms": 150},
-      {"ms": 1000, "voz": "Dos.", "cola_ms": 150},
-      {"ms": 1000, "voz": "Uno.", "cola_ms": 150},
-      {"ms": 3000, "voz": "Jueves diecisiete: día uno. Viernes dieciocho: día dos."},
-      {"ms": 3400, "voz": "Del veinte de diciembre al diez de enero hay vacancia. Y el lunes once es festivo de Reyes."},
-      {"ms": 3800, "voz": "Vence el martes doce de enero de dos mil veintisiete. Con cinco días, el jueves catorce de enero."},
-      {"ms": 4200, "voz": "La calculadora de términos de JustiBot cuenta días hábiles con festivos y vacancia. ¿Acertaste? Sí o no.", "cola_ms": 900}
+      {"ms": 4300, "voz": "Reto: te notifican por estado el miércoles dieciséis de diciembre. Tienes tres días. ¿Cuándo vence?", "cola_ms": 150},
+      {"ms": 1000, "voz": "Tres.", "cola_ms": 100},
+      {"ms": 1000, "voz": "Dos.", "cola_ms": 100},
+      {"ms": 1000, "voz": "Uno.", "cola_ms": 100},
+      {"ms": 3000, "voz": "Jueves diecisiete: día uno. Viernes dieciocho: día dos.", "cola_ms": 150},
+      {"ms": 3400, "voz": "Después viene la vacancia, hasta el diez de enero. Y el once es festivo.", "cola_ms": 150},
+      {"ms": 3800, "voz": "Día tres: martes doce de enero. Ahí vence.", "cola_ms": 200},
+      {"ms": 4200, "voz": "La calculadora de JustiBot ya descuenta festivos y vacancia. ¿Acertaste?", "cola_ms": 700}
     ]
   }
 ]
