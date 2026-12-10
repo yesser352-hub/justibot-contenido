@@ -12,3 +12,4 @@
 - 7-dic: Carol pidió la voz de Gonzalo. Narración por escena en herramientas/voz_reels/semana_2026-12-07.json; se genera en su PC con poner-voz-reels.bat y sale como *_voz.mp4.
 - 9-dic: video con voz listo (traductor_rama_ep2_voz.mp4, 47 s). Borradores en Metricool: IG+TT y FB jue 10-dic 12:15 p. m.; Short vie 11 6:00 p. m. Falta la aprobación de Carol del video con voz.
 - 10-dic: Carol: la voz va muy lenta, no engancha y no se entiende (el video de 22 s quedó en 47 s con imágenes congeladas). Narración reescrita con el patrón que pidió Carol («X quiere decir… Lo que tú piensas…»), voz más rápida (+20 %). Se vuelve a generar en su PC con poner-voz-reels.bat. Debería quedar cerca de 25-28 s.
+- 10-dic 11:25 a. m.: Carol aprobó en el chat el video con voz nueva (38 s). Programado en Metricool: IG+TT y FB jue 10-dic 12:15 p. m.; Short vie 11 6:00 p. m.
