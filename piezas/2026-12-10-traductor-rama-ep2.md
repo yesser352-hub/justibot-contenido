@@ -10,3 +10,4 @@
 - Caption Facebook: Traductor de la Rama, episodio 2. «Agréguese al expediente», «póngase en conocimiento» y «estese a lo resuelto»: lo que dice el auto y lo que entiende el litigante. ¿Qué frase de la Rama traducimos en el próximo? Escríbela 👇 Pruébalo gratis 👉 https://www.justibot.com.co/ #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #humorjuridico
 - Título YouTube: Traductor de la Rama ep. 2: “estese a lo resuelto” y otras frases #Shorts
 - 7-dic: Carol pidió la voz de Gonzalo. Narración por escena en herramientas/voz_reels/semana_2026-12-07.json; se genera en su PC con poner-voz-reels.bat y sale como *_voz.mp4.
+- 9-dic: video con voz listo (traductor_rama_ep2_voz.mp4, 47 s). Borradores en Metricool: IG+TT y FB jue 10-dic 12:15 p. m.; Short vie 11 6:00 p. m. Falta la aprobación de Carol del video con voz.
