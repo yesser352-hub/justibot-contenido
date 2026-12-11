@@ -38,7 +38,8 @@ así la pregunta sigue abierta.
    _Pantalla (caso):_ Bogotá · Mesa de concertación · Diciembre de 2026 · «Salario mínimo 2027: el 15 de diciembre vence el primer plazo» · El Tiempo · Infobae · IFM Noticias  
    _Zócalo:_ SALARIO MÍNIMO 2027: EL 15 DE DICIEMBRE VENCE EL PRIMER PLAZO
 4. **YESSER:** Hoy el mínimo es de un millón setecientos cincuenta mil novecientos cinco pesos. Para dos mil veintiséis subió veintitrés por ciento, por decreto.
-5. **YESSER:** La CUT habla de treinta y ocho coma cinco por ciento. **[ACTUALIZAR el 11-dic con 2 fuentes: propuestas oficiales del 10-dic de centrales y empresarios]**
+5. **YESSER:** Las centrales obreras propusieron dieciséis por ciento. Los empresarios, seis coma setenta y siete por ciento.  
+   _(Actualizada el 11-dic por el productor: 16 % con El Tiempo, El Espectador, IFM e Infobae del 10-dic; 6,77 % con El Tiempo y El Espectador. El 38,5 % de la CUT sale: IFM dice que no es una cifra institucional.)_
 6. **ROBOT:** ¿Qué dice la ley? Ley doscientos setenta y ocho de mil novecientos noventa y seis, artículo ocho: la comisión decide por consenso, a más tardar el quince de diciembre.  
    _Pantalla (norma):_ Artículo 8 · Ley 278 de 1996 · Fijación del salario mínimo · «…a más tardar el quince (15) de diciembre…»
 7. **ROBOT:** Si no hay acuerdo, quien no esté de acuerdo explica por escrito sus razones y la comisión vuelve a reunirse.
