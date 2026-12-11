@@ -10,7 +10,7 @@
   "lineas": [
     {
       "quien": "el",
-      "texto": "¿Un decreto puede ir contra un tratado de libre comercio? El Consejo de Estado dijo que no.",
+      "texto": "Prohibieron por decreto exportar carbón a Israel. El Consejo de Estado anuló esa prohibición. ¿Un decreto puede ir contra un TLC?",
       "gesto": "explica",
       "cara": "duda"
     },
@@ -90,5 +90,11 @@
     "Medidas provisionales de la CIJ solo obligan a las partes; resoluciones de la ONU sin obligación de suspender el comercio de carbón: Portafolio · IFM · Minuto60",
     "Decretos derogados por el Decreto 1514 del 9-oct-2026: texto del decreto en el Normograma DIAN: https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1514_2026.htm · Portafolio, 13-oct-2026: https://www.portafolio.co/economia/gobierno/tras-contraccion-de-mas-de-us-140-millones-el-gobierno-tumba-la-prohibicion-de-exportacion-de-carbon-a-israel-504410 · Minuto60 («ya había sido derogada en octubre»)"
   ],
-  "gancho": "¿Un decreto contra un TLC?"
+  "gancho": "¿Un decreto puede ir contra un TLC?",
+  "portada": {
+    "tema": "CARBÓN A ISRAEL",
+    "titulo": "El Consejo de Estado anuló la prohibición",
+    "resalta": "anuló",
+    "sub": "¿Un decreto puede ir contra un TLC?"
+  }
 }
