@@ -1,0 +1,20 @@
+JustiBot 15 | Demandar tarde ya no borra la moratoria (SL913-2026)
+Video vertical 1080x1920, 65,5 s, voz es-CO (Gonzalo), subtítulos incrustados, -14 LUFS.
+
+DE QUÉ CASO TRATA
+Sentencia SL913-2026, Corte Suprema, Sala de Casación Laboral (comunicado del 2-dic-2026). Un trabajador terminó su contrato en
+mayo de 2018, le quedaron debiendo prestaciones y demandó casi tres años después. La Corte unificó su jurisprudencia: si gana más
+de un salario mínimo, el empleador que no pagó al terminar paga un día de salario por cada día de mora durante 24 meses y desde el
+mes 25 intereses moratorios, aunque la demanda llegue después de los dos años. En este caso: unos $45,5 millones por los 24 meses.
+- No es automática: el juez revisa si el empleador tenía razones serias para no pagar. Sin nombres del trabajador ni de la empresa.
+
+FUENTES
+- Corte Suprema, comunicado 2-dic-2026: https://cortesuprema.gov.co/el-empleador-no-pago-salarios-o-prestaciones-sociales-debera-asumir-un-dia-de-salario-por-cada-dia-de-mora-durante-los-primeros-24-meses-sala-de-casacion-laboral/
+- Portafolio, 2-dic-2026: https://www.portafolio.co/economia/gobierno/corte-suprema-cambia-regla-laboral-demandar-tarde-ya-no-elimina-indemnizacion-507606
+- Asuntos Legales, 3-dic-2026: https://www.asuntoslegales.com.co/actualidad/corte-aclara-sancion-por-mora-laboral-4540237
+
+ARCHIVOS
+- justibot-15-demandar-tarde-ya-no-borra-la-moratoria.mp4  (video final)
+- justibot-15-demandar-tarde-ya-no-borra-la-moratoria.jpg  (portada vertical, sin subtítulos)
+Proyecto: repositorio Justibot, rama videos/short-15-demandar-tarde-ya-no-borra-la-moratoria (también en videos/short-16-formula-sin-medicamento), carpeta videos/ (composición MoratoriaShort).
+Render en el PC de Carol el 11/12-dic-2026.

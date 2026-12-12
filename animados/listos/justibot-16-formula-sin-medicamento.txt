@@ -1,0 +1,19 @@
+JustiBot 16 | Fórmula sin medicamento (T-286 de 2026)
+Video vertical 1080x1920, 63,6 s, voz es-CO (Gonzalo), subtítulos incrustados, -14 LUFS.
+
+DE QUÉ CASO TRATA
+Sentencia T-286 de 2026, Corte Constitucional, Sala Cuarta de Revisión (reportada el 23-nov-2026). Revisó 34 tutelas de personas
+con fórmula médica que no habían recibido su medicamento. Ordenó entregarlos en 48 horas desde la notificación y los siguientes
+ciclos con 72 horas de anticipación. Para todo el sistema: protocolos de las EPS para anticipar faltantes y activar redes alternas,
+plataforma pública de disponibilidad del Ministerio de Salud y medidas en el próximo Plan Nacional de Desarrollo.
+- Las 48 horas son para estos casos, no una regla automática. Sin nombres, enfermedades ni EPS de los pacientes.
+
+FUENTES
+- Corte Constitucional, relatoría: https://www.corteconstitucional.gov.co/relatoria/2026/T-286-26.htm
+- Asuntos Legales, 23-nov-2026: https://www.asuntoslegales.com.co/actualidad/corte-pide-incluir-en-el-plan-de-desarrollo-medidas-para-garantizar-la-entrega-de-medicamentos-4530783
+
+ARCHIVOS
+- justibot-16-formula-sin-medicamento.mp4  (video final)
+- justibot-16-formula-sin-medicamento.jpg  (portada vertical, sin subtítulos)
+Proyecto: repositorio Justibot, rama videos/short-16-formula-sin-medicamento, carpeta videos/ (composición MedicamentoShort).
+Render en el PC de Carol el 12-dic-2026.
