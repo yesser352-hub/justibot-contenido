@@ -1,0 +1,22 @@
+JUSTIBOT AL DÍA AD09 | Carbón a Israel: ¿un decreto puede ir contra un TLC?
+Video vertical 1080x1920, 72,8 s, voces es-CO (Salomé, Gonzalo y JustiBot), subtítulos incrustados, -14 LUFS.
+
+DE QUÉ TRATA
+La Sección Cuarta del Consejo de Estado anuló los decretos 1047 de 2024 y 949 de 2025, que prohibían exportar carbón a Israel
+(conocido el 4-dic-2026). Razones: la Ley 7 de 1991 solo permite restricciones transitorias por problemas del comercio, y el TLC con
+Israel (Ley 1841 de 2017, art. 2.12) impide restringir exportaciones sin una excepción probada. Los decretos ya estaban derogados
+desde el 9-oct (Decreto 1514). Sin personas procesadas; incluye la defensa del Gobierno. Ventana de 15 días: publicar antes del 19-dic.
+
+FUENTES
+- Sección Cuarta del Consejo de Estado anuló los decretos 1047 de 2024 y 949 de 2025: Portafolio, 7-dic-2026: https://www.portafolio.co/internacional/consejo-de-estado-tumba-la-prohibicion-de-exportar-carbon-a-israel-estos-son-los-argumentos-detras-del-fallo-507893 · IFM Noticias, 5-dic-2026: https://ifmnoticias.com/gobierno/consejo-de-estado-anula-los-decretos-de-petro-que-vetaron-el-carbon-a-israel-y-r/ · El Espectador, 5-dic-2026: https://www.elespectador.com/judicial/consejo-de-estado-anula-decretos-con-los-que-petro-prohibio-exportar-carbon-a-israel/ · Minuto60, 5-dic-2026: https://www.minuto60.com/judicial/carbon-israel-consejo-estado-tumba-los-decretos-petro/20307
+- Conocido el 4-dic-2026 (anuncio de la demandante, «este viernes»): Minuto60 · Infobae, 4-dic-2026 (titular)
+- Defensa del Gobierno: razones humanitarias, de política exterior y Gaza: Portafolio 7-dic (seguridad nacional, moral pública, situación humanitaria en Gaza, prevención del genocidio) · Minuto60 (medida humanitaria y de política exterior) · IFM (los motivos humanitarios y de política exterior no están en esa ley)
+- Ley 7 de 1991: restricciones solo transitorias ante circunstancias adversas del comercio; sin plazo ni revisión periódica: IFM · Minuto60 · Portafolio (sin habilitación legal suficiente en la Ley 7 de 1991)
+- TLC con Israel (Ley 1841 de 2017), art. 2.12, sin excepción aplicable: Portafolio · IFM · Minuto60 (el TLC de 2017 prohíbe en general restricciones a la exportación)
+- Medidas provisionales de la CIJ solo obligan a las partes; resoluciones de la ONU sin obligación de suspender el comercio de carbón: Portafolio · IFM · Minuto60
+- Decretos derogados por el Decreto 1514 del 9-oct-2026: texto del decreto en el Normograma DIAN: https://normograma.dian.gov.co/dian/compilacion/docs/decreto_1514_2026.htm · Portafolio, 13-oct-2026: https://www.portafolio.co/economia/gobierno/tras-contraccion-de-mas-de-us-140-millones-el-gobierno-tumba-la-prohibicion-de-exportacion-de-carbon-a-israel-504410 · Minuto60 («ya había sido derogada en octubre»)
+
+ARCHIVOS
+- justibot-aldia-AD09-carbon-israel-decreto-contra-tlc.mp4 (video final) · .jpg (portada)
+Proyecto: repositorio Justibot, rama videos/aldia (commit ae3cee6), episodio videos/src/aldia/episodios/AD09.
+Render en el PC de Carol el 12-dic-2026.
