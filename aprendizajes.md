@@ -6,6 +6,24 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-14 · Avance de la meta (Metricool, datos del 1 al 13-dic): alcance 7.608 (IG 472 cuentas IGEV06 · TT 3.878 vistas TKPO07 de
+  los 17 videos de diciembre · FB 1.828 FBEV49 · YT 1.430 YTEV02 del 1 al 11-dic), seguidores +21 (TT 39 → 54, IG 55 → 59, YT 18 → 20,
+  FB 1), web pendiente de conectar (Metricool web marca 0) → **7.629 personas** frente a ~452 que debería llevar. Suscripciones: sin
+  dato (debería ~14). → Seguidores: +21 en 13 días, ritmo de unos +50 en diciembre (noviembre: +29). TikTok pasó la meta del plan
+  (54 de 50); Instagram va en 59 de 65 y YouTube en 20 de 35. A mitad de mes, web y suscripciones siguen sin medirse.
+- 2026-12-14 · Las piezas de marca con voz de Gonzalo rinden como un caso: Traductor ep. 2 (290 vistas, 21 me gusta) y Reto #3 (408 y
+  4 compartidos en 2 días) promedian 349 en TikTok, frente a 114 de los 9 carruseles convertidos en video (75-176) y 359 de robots y AL DÍA
+  (Metricool TKPO07). Con ellas, lo que no es robot ni AL DÍA promedia 157: ya pasa la meta del plan (150). Dos datos: pista fuerte.
+  → Las piezas de marca de la semana, como reel con voz y no como carrusel.
+- 2026-12-14 · La hora no es lo que pesa: el Reto #3 (sábado 11:00 a. m.) llegó a 408 en TikTok y «Cuál es cuál» (jueves 6:30 p. m.) a 125.
+  Corrige la lectura del 10-dic («formato y hora van juntos»): manda el formato. Robots en Instagram, en cambio, siguen sin salir del
+  círculo de seguidores salvo el robot 12 (259 personas; robot 13: 12 personas, el 69 % lo salta en 3 s, IGRE11/IGRE30).
+- 2026-12-14 · Comentarios: 5 en 19 piezas (Metricool TKPO09, IGRE07). El robot 13 trajo 2 en TikTok con «¿Protección: decisión técnica o
+  decisión motivada?». Las 14 publicaciones programadas del 14 al 19-dic siguen con el «primer comentario» vacío. → Sigue siendo el paso
+  gratis sin probar.
+- 2026-12-14 · Se frenaron: robot 10 en TikTok (789 → 792 del 10 al 14-dic) y robot 12 en Instagram (288 → 291). Sin pauta, un video llega
+  a su techo en 5-7 días. → Si se pauta, que sea en los primeros días de la pieza.
+
 - 2026-12-10 · Avance de la meta (Metricool, datos del 1 al 9-dic): alcance 5.503 (IG 417 cuentas IGEV06 · TT 2.809 vistas TKPO07 de
   los 13 videos de diciembre · FB 1.275 FBEV49 · YT 1.002 YTEV02 del 1 al 7-dic), seguidores +14 (TT 39 → 49, IG 55 → 58, YT 18 → 19,
   FB 1), web pendiente de conectar (Metricool web marca 0) → **5.517 personas** frente a ~290 que debería llevar. Suscripciones: sin
