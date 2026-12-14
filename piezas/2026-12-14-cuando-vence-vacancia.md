@@ -1,0 +1,11 @@
+# Te notifican entre el 14 y el 18 de diciembre: ¿cuándo vence?
+- Estado: diseñada (estilo Expediente) · 14-dic, diseñador
+- Formato: Carrusel · 7 láminas (IG y FB) + video de 28 s para TikTok
+- Día y hora: Lunes 14-dic, 6:30 p. m. · Redes: IG, FB, TikTok
+- Archivos: 2026-12/cuando-vence-vacancia/cuando_vence_vacancia_1.png … _7.png · TikTok: cuando_vence_vacancia_tiktok.mp4
+- Música: yourtunes-digital-corporate-technology
+- Script: herramientas/semana_2026-12-14.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/ (2026-12-14-tabla-vencimientos-antes-de-vacancia)
+- Caption IG/TikTok: ¿Te notifican por estado entre el 14 y el 18 de diciembre? Con un término de 3 días hábiles (CGP): lunes 14 → vence jueves 17 · martes 15 → viernes 18 · miércoles 16 → martes 12 de enero · jueves 17 → miércoles 13 de enero · viernes 18 → jueves 14 de enero. La vacancia va del 20 de diciembre al 10 de enero y el lunes 11 es festivo. Ojo: cada término depende de su norma. Guárdalo y mándaselo a tu colega. ¿Te notifican esa semana? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #vacanciajudicial #terminos
+- Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/» y la página https://www.justibot.com.co/vacancia-judicial/
+- Título YouTube Short: 
+- Metricool (borradores 14-dic, hoy 6:30 p. m.): IG 3432413296582411002 · FB -5927731621407470555 · TT -884059797117975376

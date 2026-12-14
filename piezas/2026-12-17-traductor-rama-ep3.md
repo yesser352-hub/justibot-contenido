@@ -1,0 +1,11 @@
+# Traductor de la Rama ep. 3
+- Estado: diseñada (estilo Expediente) · 14-dic, diseñador
+- Formato: Carrusel · 6 láminas (IG y FB) + video de 24 s para TikTok
+- Día y hora: Jueves 17-dic, 12:15 p. m. · Redes: IG, FB, TikTok
+- Archivos: 2026-12/traductor-rama-ep3/traductor_rama_ep3_1.png … _6.png · TikTok: traductor_rama_ep3_tiktok.mp4 (solo música)
+- Música: ikoliks-children-ukulele-upbeat-positive-pop-rock
+- Script: herramientas/semana_2026-12-14.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/ (2026-12-17-traductor-de-la-rama-ep3)
+- Caption IG/TikTok: Traductor de la Rama, episodio 3. «Obedézcase y cúmplase»: volvió del superior y el juez de primera instancia acata y ordena cumplir (CGP, art. 329). «Traslado secretarial»: 3 días en secretaría, fijado en lista, sin auto (CGP, art. 110, salvo norma en contrario). «Proceso privado»: tiene reserva y no se ven sus datos; y con honestidad: los procesos con reserva legal no se pueden vigilar, tampoco con JustiBot. ¿Cuál te confundió primero? Responde 1, 2 o 3 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #codigogeneraldelproceso
+- Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/».
+- Título YouTube Short: «Traductor de la Rama ep. 3: obedézcase y cúmplase, traslado secretarial y proceso privado #Shorts»
+- Narración (TikTok, ~30 s, voz de Gonzalo en el PC de Carol si se quiere): «Lo que dice la Rama versus lo que entiendes. Obedézcase y cúmplase: volvió del superior y el juez acata lo que decidió. Traslado secretarial: la otra parte tiene tres días, sin auto. Proceso privado: tiene reserva y no se ven sus datos. Y ojo: esos procesos no se pueden vigilar, tampoco con JustiBot. ¿Cuál te confundió primero?» — el video actual va con música; si se pone la voz, se hace en el PC (regla 5).

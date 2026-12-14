@@ -6,14 +6,14 @@ Rescatado del tablero viejo y del resumen del 13-nov-2026. Los de contenido vive
 
 - [ ] Corregir el error del dominio sin www (que redirija a https://www.justibot.com.co/). Según el plan SEO ya
       redirige bien desde fines de octubre: confirmar y cerrar.
-- [ ] Poner https://www.justibot.com.co/ en la biografía de Instagram y TikTok.
+- [x] Poner https://www.justibot.com.co/ en la biografía de Instagram y TikTok (Carol confirmó el 14-dic: ya está).
 - [ ] Código: plan de cortesía para embajadores (Municipal gratis 3 meses, sin superintendencias, aviso al vencer)
       y el 20 % de descuento si Yeison acepta.
 - [ ] Código: probar el enlace de referido de punta a punta (afiliado de prueba, ventana privada, ver los 10 días del Municipal).
-- [ ] Conectar Google Analytics (GA4 G-PJ9LZYFDRN) para ver registros y pagos en el Centro de mando.
+- [ ] Conectar Google Analytics (GA4 G-PJ9LZYFDRN) para ver registros y pagos en el Centro de mando. 14-dic: Carol no ha podido conectarlo; necesita ayuda paso a paso.
 - [ ] Del plan SEO: quitar API y webhooks de las landings y corregir las promesas falsas («sin ruido», «tiempo real»).
 
-## Ventas y embajadores (área aparte)
+## Ventas y embajadores (área aparte) — EN PAUSA por decisión de Carol (14-dic-2026)
 
 - [ ] Enviar la presentación a Esteban y aprobarlo como afiliado.
 - [ ] Esperar la respuesta de Yeison Soto.

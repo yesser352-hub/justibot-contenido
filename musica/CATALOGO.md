@@ -57,3 +57,7 @@ Regla: no repetir la misma canción en dos piezas seguidas.
 - 2026-12-09 TikTok Sin novedad, doctor ep. 3 (carrusel) → prettyjohn1-lofi-lofi-music
 - 2026-12-10 Traductor de la Rama ep. 2 (reel) → bluelike_u-7-sunshine-pop-rock-instrumental
 - 2026-12-12 Reto del sábado #3: ¿cuándo vence? (reel) → mickeyscat-adrenaline
+- 2026-12-14 TikTok Te notifican del 14 al 18-dic: ¿cuándo vence? (carrusel) → yourtunes-digital-corporate-technology
+- 2026-12-17 TikTok Traductor de la Rama ep. 3 (carrusel) → ikoliks-children-ukulele-upbeat-positive-pop-rock
+- 2026-12-19 Vacaciones con el portátil (reel) → kontraa-water-afro-pop-music
+- 2026-12-24 TikTok Sin novedad, doctor ep. 4 (carrusel) → zephiramusic-lofi-christmas
