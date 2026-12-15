@@ -1,6 +1,6 @@
 # AD10 — «Edición extraordinaria: Colombia rompe con Cuba y Nicaragua, ¿y los consulados?» (JUSTIBOT AL DÍA)
 
-Formato: JUSTIBOT AL DÍA extraordinario, 11 líneas, 207 palabras (~85 s). Estado: por aprobar. Origen: pedido de Carol del 15-dic
+Formato: JUSTIBOT AL DÍA extraordinario, 11 líneas, 207 palabras (~85 s). Estado: **aprobado por Carol el 15-dic** (llamada); episodio en la rama `videos/aldia` de Justibot (commit 983d01c), falta el render en su PC. Origen: pedido de Carol del 15-dic
 (no salió del lunes del investigador).
 Episodio para el productor: `guiones/aldia/AD10-ruptura-cuba-nicaragua-consulados.json`.
 Publicación propuesta: **miércoles 16-dic, 6:30 p. m.** (Instagram, TikTok, Facebook y YouTube Shorts). Ese día el AD09 sale a las
