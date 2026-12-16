@@ -1,5 +1,5 @@
 # Sin novedad, doctor ep. 4: el parte en vacancia
-- Estado: diseñada (estilo Expediente) · 14-dic, diseñador
+- Estado: por aprobar, en Metricool como borrador (estilo Expediente) · 14-dic, diseñador
 - Formato: Carrusel · 5 láminas (IG y FB) + video de 20 s para TikTok
 - Día y hora: Jueves 24-dic, 11:00 a. m. · Redes: IG, FB, TikTok
 - Archivos: 2026-12/sin-novedad-ep4/sin_novedad_ep4_1.png … _5.png · TikTok: sin_novedad_ep4_tiktok.mp4

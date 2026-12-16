@@ -1,5 +1,5 @@
 # Vacaciones con el portátil
-- Estado: diseñada (estilo Expediente) · 14-dic, diseñador
+- Estado: por aprobar, en Metricool como borrador (estilo Expediente) · 14-dic, diseñador
 - Formato: Reel ligero · 23 s, texto y música (sin voz, como dice el guion) + Short de YouTube el domingo 20, 6:00 p. m.
 - Día y hora: Sábado 19-dic, 11:00 a. m. · Redes: IG, TikTok, FB, YouTube Shorts
 - Archivos: 2026-12/vacaciones-portatil/vacaciones_portatil.mp4 · portada: vacaciones_portatil_portada.png

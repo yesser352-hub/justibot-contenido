@@ -42,3 +42,11 @@ Al aprobar en el panel, solo se programa la publicación de Instagram + TikTok. 
 borrador y la pieza marca `errorProgramar` («Metricool respondió con un error»): el panel manda `instagramData` en
 publicaciones que no llevan Instagram y Metricool lo rechaza. Mientras se corrige, la revisión diaria (8:43 a. m.)
 debe revisar en Metricool **todos** los uuids de cada pieza aprobada y pasar a `draft: false` los que sigan en borrador.
+
+**16-dic-2026:** se corrigió en la página (`infoFrom` ya solo manda los datos de las redes de cada publicación). Falta confirmarlo con una
+aprobación real; hasta entonces, la revisión diaria sigue comprobando todos los uuids.
+
+## Piezas diseñadas: que Carol pueda aprobarlas
+
+El `aprobado: true` del guion no vale para el diseño. El botón «Aprobar» solo sale con `estado: "por aprobar"`: al terminar un diseño hay que
+crear los borradores en Metricool y dejar la pieza en `aprobado: false`, `estado: "por aprobar"` y con sus `uuids`. Una pieza «diseñada» no tiene botón.

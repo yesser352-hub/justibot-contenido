@@ -434,7 +434,7 @@ function piece(p){
 const cap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):"";
 function infoFrom(m){const nets=(m.providers||[]).map(x=>x.network);
   const info={autoPublish:m.autoPublish!==false,draft:false,descendants:[],firstCommentText:m.firstCommentText||"",hasNotReadNotes:false,media:m.media||[],mediaAltText:[],providers:nets.map(n=>({network:n})),publicationDate:m.publicationDate,shortener:!!m.shortener,smartLinkData:{ids:[]},text:m.text||""};
-  for(const k of["facebookData","instagramData","tiktokData","youtubeData"])if(m[k])info[k]=m[k];return info}
+  for(const k of["facebookData","instagramData","tiktokData","youtubeData"])if(m[k]&&nets.includes(k.slice(0,-4)))info[k]=m[k];return info}
 let _sch;async function updSchema(){if(_sch!==undefined)return _sch;try{const d=await mcp.describeTool(MC,"updateScheduledPost");_sch=(d&&d.inputSchema&&d.inputSchema.properties)||null}catch{_sch=null}return _sch}
 function typeOf(s){if(!s)return null;let t=s.type;if(Array.isArray(t))t=t.find(x=>x!=="null");if(!t&&Array.isArray(s.anyOf||s.oneOf)){const o=(s.anyOf||s.oneOf).find(x=>x.type&&x.type!=="null");t=o&&o.type}return t||null}
 function castV(t,v){if(t==="string")return typeof v==="object"?JSON.stringify(v):String(v);if(t==="integer"||t==="number")return Number(v);if(t==="object"&&typeof v==="string"){try{return JSON.parse(v)}catch{return v}}return v}

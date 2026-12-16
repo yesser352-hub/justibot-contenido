@@ -1,7 +1,7 @@
 # Traductor de la Rama ep. 3
-- Estado: diseñada (estilo Expediente) · 14-dic, diseñador
+- Estado: por aprobar, en Metricool como borrador (jue 17-dic 6:30 p. m.) (estilo Expediente) · 14-dic, diseñador
 - Formato: Carrusel · 6 láminas (IG y FB) + video de 24 s para TikTok
-- Día y hora: Jueves 17-dic, 12:15 p. m. · Redes: IG, FB, TikTok
+- Día y hora: Jueves 17-dic, 6:30 p. m. · Redes: IG, FB, TikTok
 - Archivos: 2026-12/traductor-rama-ep3/traductor_rama_ep3_1.png … _6.png · TikTok: traductor_rama_ep3_tiktok.mp4 (solo música)
 - Música: ikoliks-children-ukulele-upbeat-positive-pop-rock
 - Script: herramientas/semana_2026-12-14.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/ (2026-12-17-traductor-de-la-rama-ep3)
