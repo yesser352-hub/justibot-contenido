@@ -9,3 +9,4 @@
 - Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/».
 - Título YouTube Short: «Traductor de la Rama ep. 3: obedézcase y cúmplase, traslado secretarial y proceso privado #Shorts»
 - Narración (TikTok, ~30 s, voz de Gonzalo en el PC de Carol si se quiere): «Lo que dice la Rama versus lo que entiendes. Obedézcase y cúmplase: volvió del superior y el juez acata lo que decidió. Traslado secretarial: la otra parte tiene tres días, sin auto. Proceso privado: tiene reserva y no se ven sus datos. Y ojo: esos procesos no se pueden vigilar, tampoco con JustiBot. ¿Cuál te confundió primero?» — el video actual va con música; si se pone la voz, se hace en el PC (regla 5).
+- 16-dic: Carol la quiere con voz. Narración en herramientas/voz_reels/semana_2026-12-14.json; se genera en su PC y sale como *_voz.mp4. Los borradores sin voz de Metricool se reemplazan cuando llegue.

@@ -37,3 +37,10 @@ Desde la semana del 30-nov **todo reel de marca lleva narración** y un diseño 
 3. Copia los finales a `AAAA-MM/<tema>/`, commit y push. Crea `piezas/AAAA-MM-DD-slug.md` con:
    formato, día y hora propuestos, redes, rutas de los archivos, caption IG/TikTok, caption Facebook, título de YouTube.
 4. Sube una vista previa liviana al Centro de mando (asset) y deja la pieza en `diseñada` para el community manager.
+
+## Voz por defecto (Carol, 16-dic-2026)
+
+Las piezas de marca salen como **reel con voz de Gonzalo en las cuatro redes**, no como carrusel ni como video solo con música (349 vistas promedio
+en TikTok con voz frente a 114 de los carruseles; `aprendizajes.md`, 14-dic). El mismo día del diseño deja listo `herramientas/voz_reels/semana_AAAA-MM-DD.json`,
+cambia la semana en `poner-voz-reels.bat` y avísale a Carol para que lo corra. En la portada del reel no va el sello «DESLIZA →».
+La pieza pasa a `por aprobar` solo cuando ya tiene voz.

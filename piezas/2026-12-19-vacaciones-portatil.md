@@ -8,3 +8,4 @@
 - Caption IG/TikTok: 20 de diciembre: empieza la vacancia y tú empacas el portátil «por si acaso». El reporte de JustiBot llega al correo todos los días, haya o no novedades, también en vacancia. Los despachos vuelven el martes 12 de enero. ¿Llevas el portátil en vacancia? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #vacanciajudicial
 - Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/» y https://www.justibot.com.co/vacancia-judicial/
 - Título YouTube Short: «Vacaciones con el portátil: el abogado en vacancia #Shorts»
+- 16-dic: Carol la quiere con voz. Narración en herramientas/voz_reels/semana_2026-12-14.json; se genera en su PC y sale como *_voz.mp4. Los borradores sin voz de Metricool se reemplazan cuando llegue.

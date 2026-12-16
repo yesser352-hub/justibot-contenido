@@ -8,3 +8,4 @@
 - Caption IG/TikTok: Sin novedad, doctor… y feliz Nochebuena. En vacancia (del 20 de diciembre al 10 de enero) el reporte de JustiBot llega igual: todos los días, haya o no novedades, con la fecha y la descripción de cada actuación. Algunos despachos siguen de turno. ¿Revisas procesos en Navidad? Sí o no 👇 (Ejemplo ficticio.) Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #vacanciajudicial
 - Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/» y https://www.justibot.com.co/vacancia-judicial/
 - Título YouTube Short: «Sin novedad, doctor: el parte en vacancia #Shorts»
+- 16-dic: Carol la quiere con voz. Narración en herramientas/voz_reels/semana_2026-12-14.json; se genera en su PC y sale como *_voz.mp4. Los borradores sin voz de Metricool se reemplazan cuando llegue.

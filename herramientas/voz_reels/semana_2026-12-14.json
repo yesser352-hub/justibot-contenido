@@ -1,0 +1,120 @@
+[
+  {
+    "nombre": "traductor_rama_ep3",
+    "video": "2026-12/traductor-rama-ep3/traductor_rama_ep3_reel.mp4",
+    "musica": "musica/ikoliks-children-ukulele-upbeat-positive-pop-rock.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/traductor-rama-ep3/traductor_rama_ep3_voz.mp4",
+    "rate": "+20%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4033,
+        "voz": "Lo que dice la Rama… y lo que tú entiendes. Episodio tres.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "«Obedézcase y cúmplase». Tú entiendes: ¿me están regañando? Quiere decir: volvió del superior y el juez acata lo que decidió.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "«Traslado secretarial». Tú entiendes: ¿trasladaron a la secretaria? Quiere decir: la otra parte tiene tres días para pronunciarse.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "«Proceso privado». Tú piensas: ¿me lo escondieron? No: tiene reserva, y en la consulta pública no se ven sus datos.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Y con honestidad: los procesos con reserva legal no se pueden vigilar. Tampoco con JustiBot.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4367,
+        "voz": "¿Cuál te confundió primero? Responde uno, dos o tres.",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "vacaciones_portatil",
+    "video": "2026-12/vacaciones-portatil/vacaciones_portatil.mp4",
+    "musica": "musica/kontraa-water-afro-pop-music.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/vacaciones-portatil/vacaciones_portatil_voz.mp4",
+    "rate": "+20%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4267,
+        "voz": "Veinte de diciembre. Todos se van. Y tú llevas el portátil… por si acaso.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4200,
+        "voz": "Bloqueador, no. Chanclas, tampoco. Pero el portátil, el cargador y la clave de la Rama… esos sí.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3200,
+        "voz": "Día uno de playa: abriendo portales con el wifi del hotel.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "Mientras tanto, el reporte de JustiBot ya llegó al correo. Todos los días, haya o no novedades.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "Los despachos vuelven el martes doce de enero. El portátil puede quedarse en la maleta.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4233,
+        "voz": "¿Tú llevas el portátil en vacancia? Sí o no.",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "sin_novedad_ep4",
+    "video": "2026-12/sin-novedad-ep4/sin_novedad_ep4_reel.mp4",
+    "musica": "musica/zephiramusic-lofi-christmas.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/sin-novedad-ep4/sin_novedad_ep4_voz.mp4",
+    "rate": "+20%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4033,
+        "voz": "Veinticuatro de diciembre. Parte del día: sin novedad, doctor.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Estamos en vacancia: del veinte de diciembre al diez de enero.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Y el reporte llegó igual. Todos los días, haya o no novedades.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Algunos despachos siguen de turno. Si algo se mueve, sale en el reporte, con fecha y descripción.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4367,
+        "voz": "¿Y tú? ¿Revisas procesos en Navidad? Sí o no.",
+        "cola_ms": 700
+      }
+    ]
+  }
+]
