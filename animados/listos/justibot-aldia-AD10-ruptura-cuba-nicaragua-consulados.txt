@@ -1,0 +1,5 @@
+JUSTIBOT AL DÍA AD10 (edición extraordinaria) | Colombia rompe con Cuba y Nicaragua: ¿y los consulados?
+Video vertical 1080x1920, 82,5 s, subtítulos incrustados, -14 LUFS. Render en el PC de Carol el 16-dic-2026 (guion versión 2).
+
+Guion vigente y fuentes: guiones/aldia/AD10-ruptura-cuba-nicaragua-consulados.json (la versión 2 está también al final del .md).
+La versión 1 no se usa: decía que los trámites consulares «no estaban claros» y la Cancillería lo aclaró el 15-dic.
