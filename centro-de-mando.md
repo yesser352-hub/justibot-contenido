@@ -43,8 +43,9 @@ borrador y la pieza marca `errorProgramar` («Metricool respondió con un error�
 publicaciones que no llevan Instagram y Metricool lo rechaza. Mientras se corrige, la revisión diaria (8:43 a. m.)
 debe revisar en Metricool **todos** los uuids de cada pieza aprobada y pasar a `draft: false` los que sigan en borrador.
 
-**16-dic-2026:** se corrigió en la página (`infoFrom` ya solo manda los datos de las redes de cada publicación). Falta confirmarlo con una
-aprobación real; hasta entonces, la revisión diaria sigue comprobando todos los uuids.
+**16-dic-2026:** se corrigió en la página (`infoFrom` ya solo manda los datos de las redes de cada publicación). Confirmado el mismo día:
+Vacaciones y Sin novedad ep. 4 quedaron programadas en todas las redes al aprobar. El Traductor ep. 3 falló en las 4, quizá porque la página
+tenía cargados los datos de antes de cambiar los borradores (Metricool cambia el `id` en cada edición). La revisión diaria sigue comprobando todos los uuids.
 
 ## Piezas diseñadas: que Carol pueda aprobarlas
 

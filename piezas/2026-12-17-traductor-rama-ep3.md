@@ -1,5 +1,5 @@
 # Traductor de la Rama ep. 3
-- Estado: por aprobar, en Metricool como borrador (jue 17-dic 6:30 p. m.) (estilo Expediente) · 14-dic, diseñador
+- Estado: programado · 14-dic, diseñador
 - Formato: Carrusel · 6 láminas (IG y FB) + video de 24 s para TikTok
 - Día y hora: Jueves 17-dic, 6:30 p. m. · Redes: IG, FB, TikTok
 - Archivos: 2026-12/traductor-rama-ep3/traductor_rama_ep3_1.png … _6.png · TikTok: traductor_rama_ep3_tiktok.mp4 (solo música)
@@ -11,3 +11,4 @@
 - Narración (TikTok, ~30 s, voz de Gonzalo en el PC de Carol si se quiere): «Lo que dice la Rama versus lo que entiendes. Obedézcase y cúmplase: volvió del superior y el juez acata lo que decidió. Traslado secretarial: la otra parte tiene tres días, sin auto. Proceso privado: tiene reserva y no se ven sus datos. Y ojo: esos procesos no se pueden vigilar, tampoco con JustiBot. ¿Cuál te confundió primero?» — el video actual va con música; si se pone la voz, se hace en el PC (regla 5).
 - 16-dic: Carol la quiere con voz. Narración en herramientas/voz_reels/semana_2026-12-14.json; se genera en su PC y sale como *_voz.mp4. Los borradores sin voz de Metricool se reemplazan cuando llegue.
 - 16-dic, 6:39 p. m.: video con voz listo y puesto en los borradores de Metricool como reel en las cuatro redes. Falta la aprobación de Carol.
+- 16-dic: Carol lo aprobó en el Centro de mando. Programado en Metricool en todas sus redes.

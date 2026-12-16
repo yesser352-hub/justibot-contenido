@@ -1,5 +1,5 @@
 # Vacaciones con el portátil
-- Estado: por aprobar, en Metricool como borrador (estilo Expediente) · 14-dic, diseñador
+- Estado: programado · 14-dic, diseñador
 - Formato: Reel ligero · 23 s, texto y música (sin voz, como dice el guion) + Short de YouTube el domingo 20, 6:00 p. m.
 - Día y hora: Sábado 19-dic, 11:00 a. m. · Redes: IG, TikTok, FB, YouTube Shorts
 - Archivos: 2026-12/vacaciones-portatil/vacaciones_portatil.mp4 · portada: vacaciones_portatil_portada.png
@@ -10,3 +10,4 @@
 - Título YouTube Short: «Vacaciones con el portátil: el abogado en vacancia #Shorts»
 - 16-dic: Carol la quiere con voz. Narración en herramientas/voz_reels/semana_2026-12-14.json; se genera en su PC y sale como *_voz.mp4. Los borradores sin voz de Metricool se reemplazan cuando llegue.
 - 16-dic, 6:39 p. m.: video con voz listo y puesto en los borradores de Metricool como reel en las cuatro redes. Falta la aprobación de Carol.
+- 16-dic: Carol lo aprobó en el Centro de mando. Programado en Metricool en todas sus redes.

@@ -1,5 +1,5 @@
 # Sin novedad, doctor ep. 4: el parte en vacancia
-- Estado: por aprobar, en Metricool como borrador (estilo Expediente) · 14-dic, diseñador
+- Estado: programado · 14-dic, diseñador
 - Formato: Carrusel · 5 láminas (IG y FB) + video de 20 s para TikTok
 - Día y hora: Jueves 24-dic, 11:00 a. m. · Redes: IG, FB, TikTok
 - Archivos: 2026-12/sin-novedad-ep4/sin_novedad_ep4_1.png … _5.png · TikTok: sin_novedad_ep4_tiktok.mp4
@@ -10,3 +10,4 @@
 - Título YouTube Short: «Sin novedad, doctor: el parte en vacancia #Shorts»
 - 16-dic: Carol la quiere con voz. Narración en herramientas/voz_reels/semana_2026-12-14.json; se genera en su PC y sale como *_voz.mp4. Los borradores sin voz de Metricool se reemplazan cuando llegue.
 - 16-dic, 6:39 p. m.: video con voz listo y puesto en los borradores de Metricool como reel en las cuatro redes. Falta la aprobación de Carol.
+- 16-dic: Carol lo aprobó en el Centro de mando. Programado en Metricool en todas sus redes.
