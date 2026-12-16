@@ -81,3 +81,20 @@ Ver el campo `fuentes` del JSON.
   pasa con los consulados), no si la decisión es buena o mala.
 - Sin CTA de venta en la voz; cierra con pregunta de sí o no.
 - Nada de lo que nunca se dice de JustiBot (no se habla del producto).
+
+## Actualización del 16-dic (versión 2, por aprobar por Carol)
+
+La Cancillería aclaró el 15-dic que Colombia mantiene los servicios consulares para sus ciudadanos en Cuba y Nicaragua, y el embajador de Cuba
+ya salió. Cambian las líneas 1, 4, 6, 10 y 11, el gancho, la cinta y la pregunta final. El texto vigente es el del JSON; lo de arriba es la versión 1.
+
+1. EL: Colombia rompió relaciones con Cuba y Nicaragua, pero los servicios consulares para los colombianos siguen. ¿Cómo así?
+2. ELLA: Soy Carol Rodríguez, con Yesser Palacios. Esto es JustiBot al día, edición extraordinaria: historias reales y debates sin filtros.
+3. ELLA: El lunes catorce de diciembre, en una alocución, el presidente anunció la ruptura formal de relaciones diplomáticas con Cuba y Nicaragua.
+4. EL: El presidente les dio veinticuatro horas a los diplomáticos de esos países para salir. El embajador de Cuba salió el martes.
+5. ELLA: Ojo: aquí no hay personas procesadas ni un fallo judicial. Es una decisión de política exterior.
+6. EL: El Gobierno dice que va contra regímenes autoritarios, no contra los pueblos. Cuba y Nicaragua rechazaron la decisión.
+7. ROBOT: ¿Quién decide esto? La Constitución, artículo ciento ochenta y nueve, numeral dos: el presidente dirige las relaciones internacionales.
+8. ROBOT: Y la Convención de Viena sobre Relaciones Consulares, artículo dos: romper las relaciones diplomáticas no rompe, por sí solo, las consulares.
+9. ROBOT: Además, la Convención sobre Relaciones Diplomáticas permite que un tercer Estado cuide la embajada y los intereses de sus nacionales.
+10. EL: Y la Cancillería lo aclaró el martes: Colombia mantiene los servicios consulares para sus ciudadanos en los dos países.
+11. ELLA: Y ahora les preguntamos a ustedes, abogados: ¿romper relaciones diplomáticas debería necesitar el aval del Congreso? Sí o no.

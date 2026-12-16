@@ -4,13 +4,13 @@
   "titulo": "Edición extraordinaria: ruptura con Cuba y Nicaragua, ¿y los consulados?",
   "ticker": [
     "EDICIÓN EXTRAORDINARIA: COLOMBIA ROMPE RELACIONES CON CUBA Y NICARAGUA",
-    "24 HORAS PARA QUE SU PERSONAL DIPLOMÁTICO SALGA DEL PAÍS",
+    "CANCILLERÍA: SIGUEN LOS SERVICIOS CONSULARES PARA LOS COLOMBIANOS",
     "JUSTIBOT AL DÍA · HISTORIAS REALES, DEBATES SIN FILTROS"
   ],
   "lineas": [
     {
       "quien": "el",
-      "texto": "Colombia rompió relaciones con Cuba y Nicaragua. ¿Eso cierra también los consulados? No necesariamente.",
+      "texto": "Colombia rompió relaciones con Cuba y Nicaragua, pero los servicios consulares para los colombianos siguen. ¿Cómo así?",
       "gesto": "explica",
       "cara": "duda"
     },
@@ -37,7 +37,7 @@
     },
     {
       "quien": "el",
-      "texto": "Su personal diplomático en Colombia tiene veinticuatro horas para salir, contadas desde la notificación oficial. La Cancillería coordina la salida.",
+      "texto": "El presidente les dio veinticuatro horas a los diplomáticos de esos países para salir. El embajador de Cuba salió el martes.",
       "gesto": "mesa"
     },
     {
@@ -47,7 +47,7 @@
     },
     {
       "quien": "el",
-      "texto": "El Gobierno dice que va contra regímenes autoritarios, no contra los pueblos. Cuba, en julio, lo llamó un acto de subordinación a Estados Unidos.",
+      "texto": "El Gobierno dice que va contra regímenes autoritarios, no contra los pueblos. Cuba y Nicaragua rechazaron la decisión.",
       "gesto": "explica"
     },
     {
@@ -78,22 +78,21 @@
     },
     {
       "quien": "el",
-      "texto": "Lo que aún no está claro: cómo quedan los trámites consulares de quienes viven allá y acá.",
-      "gesto": "mesa",
-      "cara": "duda"
+      "texto": "Y la Cancillería lo aclaró el martes: Colombia mantiene los servicios consulares para sus ciudadanos en los dos países.",
+      "gesto": "explica"
     },
     {
       "quien": "ella",
-      "texto": "Y ahora les preguntamos a ustedes, abogados: ¿romper relaciones diplomáticas cierra también los consulados? Sí o no.",
+      "texto": "Y ahora les preguntamos a ustedes, abogados: ¿romper relaciones diplomáticas debería necesitar el aval del Congreso? Sí o no.",
       "gesto": "abierta",
       "cara": "sonrisa",
       "pantalla": {
         "tipo": "pregunta",
-        "texto": "¿Romper relaciones diplomáticas cierra los consulados? Sí o no"
+        "texto": "¿Romper relaciones diplomáticas debería necesitar el aval del Congreso? Sí o no"
       }
     }
   ],
-  "pregunta": "¿Romper relaciones diplomáticas cierra los consulados? Sí o no",
+  "pregunta": "¿Romper relaciones diplomáticas debería necesitar el aval del Congreso? Sí o no",
   "fuentes": [
     "Ruptura formal de relaciones diplomáticas con Cuba y Nicaragua, anunciada por el presidente en alocución el lunes 14-dic-2026: El Tiempo, 14-dic: https://www.eltiempo.com/politica/gobierno/colombia-rompe-relaciones-diplomaticas-con-cuba-y-nicaragua-y-da-24-horas-a-sus-equipos-para-salir-del-pais-esta-decision-va-contra-los-tiranos-3609364 · Infobae/Europa Press, 14-dic: https://www.infobae.com/america/agencias/2026/12/15/colombia-rompe-relaciones-diplomaticas-con-cuba-y-nicaragua-y-expulsa-a-su-personal-en-24-horas/ · Prensa Latina, 14-dic (cadena nacional): https://www.prensa-latina.cu/2026/12/14/colombia-formalizo-ruptura-de-nexos-diplomaticos-con-cuba-y-nicaragua/",
     "24 horas para el personal diplomático de Cuba y Nicaragua acreditado en Colombia, desde la notificación oficial; la Cancillería coordina la salida: El Tiempo · Prensa Latina · Colombia.com, 14-dic: https://www.colombia.com/actualidad/politica/cuba-y-nicaragua-reciben-un-ultimatum-diplomatico-de-colombia-616726 · Infobae (24 horas, Exteriores coordina)",
@@ -102,13 +101,15 @@
     "Art. 189 num. 2 de la Constitución («Dirigir las relaciones internacionales»): texto en https://www.constitucioncolombia.com/titulo-7/capitulo-1/articulo-189 · El Tiempo (Enrique Prieto, U. del Rosario: los Estados tienen plena autonomía para romper relaciones)",
     "Art. 2.3 de la Convención de Viena sobre Relaciones Consulares, aprobada por la Ley 17 de 1971 («La ruptura de relaciones diplomáticas no entrañará ipso facto, la ruptura de relaciones consulares»): Normograma de la Cancillería: https://cancilleria.gov.co/normograma/compilacion/docs/ley_0017_1971.htm · CiberCuba, 15-dic (cita el art. 2) · Directorio Cubano, 15-dic: https://www.directoriocubano.info/cuba/colombia-rompe-relaciones-cuba-visas-vuelos-cubanos-residentes/ · El Tiempo (Prieto: no implica necesariamente la suspensión inmediata de los servicios consulares)",
     "Art. 45 b) y c) de la Convención de Viena sobre Relaciones Diplomáticas, aprobada por la Ley 6 de 1972 (custodia de locales e intereses por un tercer Estado): Normograma de la Cancillería: https://cancilleria.gov.co/normograma/compilacion/docs/ley_0006_1972.htm · CiberCuba, 15-dic (tercer Estado protector)",
-    "Sin claridad sobre los trámites consulares: CiberCuba, 15-dic (no está claro qué mecanismos atenderán los trámites) · Directorio Cubano, 15-dic (no se ha anunciado un plan) · El Tiempo (el anuncio no confirma suspensión de servicios consulares)"
+    "Sin claridad sobre los trámites consulares: CiberCuba, 15-dic (no está claro qué mecanismos atenderán los trámites) · Directorio Cubano, 15-dic (no se ha anunciado un plan) · El Tiempo (el anuncio no confirma suspensión de servicios consulares)",
+    "Actualización 16-dic. La Cancillería (comunicado del 15-dic) mantiene los servicios consulares para colombianos en Cuba y Nicaragua: Infobae/EFE: https://www.infobae.com/america/agencias/2026/12/15/colombia-aclara-que-mantiene-las-relaciones-consulares-con-cuba-y-nicaragua/ · El Heraldo: https://www.elheraldo.co/colombia/2026/12/15/colombia-mantendra-servicios-consulares-en-cuba-y-nicaragua-tras-ruptura-de-relaciones-diplomaticas/",
+    "Actualización 16-dic. El embajador de Cuba salió el martes 15-dic; Cuba y Nicaragua rechazaron la decisión: El País: https://www.elpais.com.co/politica/embajador-de-cuba-ya-salio-de-colombia-esto-dijo-el-presidente-de-la-espriella-1507.html · Canal 1: https://canal1.com.co/noticias/nacional/cuba-y-nicaragua-responden-a-la-ruptura-de-relaciones-con-colombia-esto-dijeron/"
   ],
-  "gancho": "¿Romper relaciones cierra también los consulados?",
+  "gancho": "Rompe relaciones, pero sigue lo consular",
   "portada": {
     "tema": "EDICIÓN EXTRAORDINARIA",
     "titulo": "Colombia rompe con Cuba y Nicaragua",
     "resalta": "rompe",
-    "sub": "¿Y los consulados? Esto dice la Convención de Viena."
+    "sub": "¿Y los consulados? Esto aclaró la Cancillería."
   }
 }
