@@ -9,3 +9,4 @@
 - Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/» y https://www.justibot.com.co/vacancia-judicial/
 - Título YouTube Short: «Vacaciones con el portátil: el abogado en vacancia #Shorts»
 - 16-dic: Carol la quiere con voz. Narración en herramientas/voz_reels/semana_2026-12-14.json; se genera en su PC y sale como *_voz.mp4. Los borradores sin voz de Metricool se reemplazan cuando llegue.
+- 16-dic, 6:39 p. m.: video con voz listo y puesto en los borradores de Metricool como reel en las cuatro redes. Falta la aprobación de Carol.
