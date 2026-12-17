@@ -1,7 +1,7 @@
 # Referidos de Navidad — 3 correos automáticos para quien está probando
 
 Formato: textos para la plataforma; los monta Carol. Estado: por aprobar. No pasan por el diseñador ni por Metricool.
-Van solo a quien se registró con código y sigue en prueba. La plataforma completa [NOMBRE], [PLAN] y [ENLACE A PLANES].
+Van solo a quien se registró con código y sigue en prueba. Quien no complete 10 días al 6 de enero recibe la variante «registro tardío». La plataforma completa [NOMBRE], [PLAN] y [ENLACE A PLANES].
 
 ## 1. Miércoles 30-dic — «Le queda una semana de prueba»
 
@@ -50,9 +50,17 @@ Van solo a quien se registró con código y sigue en prueba. La plataforma compl
 > Un saludo,
 > El equipo de JustiBot
 
+## Variante «registro tardío» (menos de 10 días de prueba al 6-ene)
+
+- **Correo 2, 4-ene.** Asunto: «Su prueba cambia de plan el 7 de enero». El primer párrafo se reemplaza por:
+
+> Le avisamos con tiempo para que decida con calma: su prueba del plan [PLAN] va hasta el miércoles 6 de enero. Como aún no completa 10 días, desde el 7 sigue gratis en el plan Municipal hasta el [FECHA FINAL].
+
+- **Correo 3.** Es el mismo, pero sale al día siguiente de [FECHA FINAL], no el 7-ene, y dice «plan Municipal» en vez de [PLAN].
+
 ## Datos y fuentes
 
-- Fechas de la prueba: pedido de Carol del 17-dic. Regreso de los despachos el martes 12-ene: ver `planes/2026-12.md`.
+- Fechas de la prueba y regla de los 10 días: pedido y corrección de Carol del 17-dic. Regreso de los despachos el martes 12-ene: ver `planes/2026-12.md`.
 - Sin cobro automático (8.1), paso a Starter al vencer (8.8) y radicados que no se borran (8.2): términos de la web
   https://www.justibot.com.co/terminos/ (copia del 25-nov). **Carol confirma que esta prueba funcionará igual.**
 - Importar desde Excel, reporte diario y precio por plan: `marca.md`.

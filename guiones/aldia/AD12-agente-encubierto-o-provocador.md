@@ -7,6 +7,7 @@ Publicación posible: miércoles 23-dic, 12:15 p. m. La ventana de 15 días se c
 
 Una juez debía decidir el **14-dic** si aprobaba los preacuerdos. Al 17-dic no encontré ninguna nota que cuente qué pasó. Si los aprobó, decir
 «nadie ha sido condenado» podría ser falso. **Falta: 2 fuentes del resultado del 14-dic** para cerrar las líneas 4 y 5. Si no aparecen, no va.
+Buscado de nuevo el 17-dic en la tarde: sigue sin noticia del resultado.
 
 ## Gancho elegido (y 2 alternativas)
 
