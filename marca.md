@@ -53,6 +53,8 @@ carruseles, posts, portadas de reels de marca e historias. Código: `herramienta
 - YouTube Shorts: título con #Shorts, etiquetas, "no es para niños".
 - 4 a 8 hashtags: #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot + 1 o 2 del tema.
 - Máximo 2 publicaciones al día, separadas varias horas. De lunes a domingo; fines de semana con piezas ligeras.
+- **Mezcla de cada semana (aprobada por Carol el 16-dic-2026):** 2 videos del robot, 2 JUSTIBOT AL DÍA, 2 reels de marca con voz y 1 carrusel (o un
+  post de una imagen si el tema no da para carrusel).
 - Detalle de Metricool y formatos por red: `herramientas/GUIA.md`.
 
 ## Lo que nunca se dice
