@@ -6,6 +6,20 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-17 · Avance de la meta (Metricool, datos del 1 al 16-dic): alcance 10.436 (IG 501 cuentas IGEV06 · TT 5.379 vistas TKPO07 de
+  los 21 videos de diciembre · FB 2.495 FBEV49 · YT 2.061 YTEV02 del 1 al 14-dic), seguidores +26 (TT 39 → 58, IG 55 → 59, YT 18 → 21,
+  FB 1), web pendiente de conectar (Metricool web sin dato) → **10.462 personas** frente a ~516 que debería llevar. Suscripciones: sin dato
+  (debería ~16). → El alcance son vistas, no personas únicas. Seguidores: ritmo de ~50 en el mes. Lo único que puede fallar, y no se ve, son las 30 suscripciones.
+- 2026-12-17 · En TikTok la hora no manda: AL DÍA 09 (mié 12:15 p. m.) hizo 394 vistas en menos de un día y AL DÍA 08 (lun 2:15 p. m.) 421, como
+  los de las 6:30 p. m. (433 y 419). El robot 15 (laboral, moratoria) va en 463 en 1,5 días: el mejor arranque de un robot en diciembre (el 10 llevaba 110
+  a ~40 horas) (TKPO07). → AL DÍA puede quedarse a las 12:15 p. m. y el robot a las 6:30 p. m.; lo laboral, primero.
+- 2026-12-17 · El Reto #3 (cuentas de términos, con voz) rinde en las dos redes que crecen: 415 en TikTok y 301 como Short, frente a 58 de los otros Shorts
+  de marca. AL DÍA, en cambio, no camina en YouTube (56 promedio) y los robots sí (236) (TKPO07, YTVP06). Un solo Reto con voz: pista fuerte.
+  → Reto #4 con voz el sábado 26-dic.
+- 2026-12-17 · Instagram casi parado: 29 cuentas sumadas del 14 al 16-dic (IGEV06), 4 reels nuevos a 6-13 personas cada uno, 59 seguidores desde el
+  11-dic (IGEV01). → La pauta de $50.000 va mejor en TikTok, con el robot 15, que ya probó que engancha (cambia la propuesta del 14-dic, que era Instagram).
+- 2026-12-17 · Comentarios: 7 en diciembre (TKPO09, IGRE07) y las publicaciones hasta el 25-dic siguen con el primer comentario vacío: cuarto corte seguido con la misma falla.
+
 - 2026-12-14 · Avance de la meta (Metricool, datos del 1 al 13-dic): alcance 7.608 (IG 472 cuentas IGEV06 · TT 3.878 vistas TKPO07 de
   los 17 videos de diciembre · FB 1.828 FBEV49 · YT 1.430 YTEV02 del 1 al 11-dic), seguidores +21 (TT 39 → 54, IG 55 → 59, YT 18 → 20,
   FB 1), web pendiente de conectar (Metricool web marca 0) → **7.629 personas** frente a ~452 que debería llevar. Suscripciones: sin
