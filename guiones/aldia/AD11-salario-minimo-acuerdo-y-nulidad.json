@@ -1,0 +1,100 @@
+{
+  "id": "AD11",
+  "numero": 11,
+  "titulo": "Salario mínimo 2027: hubo acuerdo. ¿Y un decreto del mínimo se puede caer?",
+  "ticker": [
+    "SALARIO MÍNIMO 2027: $1.927.746 · SUBE 10,1 %",
+    "AUXILIO DE TRANSPORTE: $294.254",
+    "PRIMER ACUERDO DESPUÉS DE TRES AÑOS POR DECRETO",
+    "JUSTIBOT AL DÍA · HISTORIAS REALES, DEBATES SIN FILTROS"
+  ],
+  "lineas": [
+    {
+      "quien": "el",
+      "texto": "Hubo acuerdo: el salario mínimo sube diez coma uno por ciento. ¿Y un decreto del mínimo se puede caer? Ya pasó.",
+      "gesto": "explica",
+      "cara": "sorpresa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Soy Carol Rodríguez, con Yesser Palacios. Esto es JustiBot al día: historias reales y debates sin filtros.",
+      "gesto": "abierta",
+      "cara": "sonrisa"
+    },
+    {
+      "quien": "ella",
+      "texto": "El quince de diciembre, el Gobierno, los empresarios y la mayoría de los sindicatos acordaron el mínimo de dos mil veintisiete: un millón novecientos veintisiete mil setecientos cuarenta y seis pesos.",
+      "gesto": "senala",
+      "lado": -1,
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "caso",
+        "lugar": "Bogotá · Mesa de concertación",
+        "fecha": "15 de diciembre de 2026",
+        "titular": "Hay acuerdo: el salario mínimo de 2027 sube 10,1 %",
+        "fuente": "Portafolio · El Tiempo"
+      },
+      "zocalo": "HAY ACUERDO: EL SALARIO MÍNIMO 2027 SUBE 10,1 %"
+    },
+    {
+      "quien": "el",
+      "texto": "Es el primer acuerdo después de tres años por decreto. La CUT se apartó.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "robot",
+      "texto": "Dato jurídico: los decretos del salario mínimo sí se demandan. En dos mil diecisiete, el Consejo de Estado anuló el que fijó el de dos mil dieciséis."
+    },
+    {
+      "quien": "robot",
+      "texto": "¿La razón? No estaba bien motivado. No explicó cuánto pesó cada criterio de la Ley doscientos setenta y ocho de mil novecientos noventa y seis, artículo ocho.",
+      "pantalla": {
+        "tipo": "norma",
+        "norma": "Decreto 2552 de 2015 · anulado en 2017",
+        "titulo": "Motivación insuficiente",
+        "texto": "«…no se encuentra debidamente motivado…»"
+      },
+      "toma": "pantalla"
+    },
+    {
+      "quien": "el",
+      "texto": "Pero nadie devolvió plata: la nulidad rigió hacia el futuro. Los salarios ya pagados no se tocaron.",
+      "gesto": "explica"
+    },
+    {
+      "quien": "ella",
+      "texto": "Y este año hubo otro capítulo: en febrero, el Consejo de Estado suspendió el decreto del mínimo de dos mil veintiséis. En julio revocó esa suspensión.",
+      "cara": "seria"
+    },
+    {
+      "quien": "el",
+      "texto": "Ojo: suspender no es anular. En julio, las demandas de fondo seguían pendientes.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Les preguntamos a ustedes, abogados: ¿un mínimo acordado queda blindado, o también se puede demandar?",
+      "gesto": "abierta",
+      "cara": "sonrisa",
+      "pantalla": {
+        "tipo": "pregunta",
+        "texto": "¿Un mínimo acordado queda blindado o también se puede demandar?"
+      }
+    }
+  ],
+  "pregunta": "¿Un mínimo acordado queda blindado o también se puede demandar?",
+  "fuentes": [
+    "Acuerdo del 15-dic-2026, 10,1 %, $1.927.746 y auxilio de $294.254: Portafolio, 15-dic: https://www.portafolio.co/economia/salario-minimo-2027-luego-de-3-anos-se-logra-un-acuerdo-y-subira-10-508366 · El Tiempo, 15-dic: https://www.eltiempo.com/economia/sectores/discusion-del-salario-minimo-2027-en-colombia-ultimas-noticias-pronunciamientos-y-decisiones-en-el-ultimo-dia-del-primer-plazo-para-concertar-3609390 · Actualícese, 15-dic: https://actualicese.com/gobierno-empresarios-y-sindicatos-acuerdan-alza-del-101-en-el-salario-minimo-para-2027/",
+    "Tres años sin acuerdo y la CUT no firmó: Portafolio · El Tiempo (la ministra: «tres años consecutivos»; CUT y CPC «se apartan de dicho acuerdo»)",
+    "Nulidad del Decreto 2552 de 2015 (Consejo de Estado, Sección Segunda, 23-mar-2017, rad. 2016-00019-00) por motivación insuficiente: sentencia: https://www.consejodeestado.gov.co/documentos/boletines/PDF/11001-03-25-000-2016-00019-00(0034-16).pdf · Valora Analitik, 13-feb-2026: https://www.valoraanalitik.com/?p=553472 · El Colombiano, 30-dic-2025: https://www.elcolombiano.com/negocios/salario-minimo-consejo-de-estado-nulidad-aumento-2016-GE32140305",
+    "Efectos hacia el futuro, sin tocar salarios pagados: sentencia · La República, 28-mar-2017: https://www.larepublica.co/economia/consejo-de-estado-anulo-el-decreto-que-incremento-el-salario-minimo-en-2016-2489431 · El Colombiano",
+    "Decreto 1469 de 2025 (mínimo 2026): suspendido en febrero (Valora Analitik · PPU Legal: https://ppulegal.com/?p=29320); suspensión revocada en julio y demandas de fondo pendientes (El Colombiano, 17-jul-2026: https://www.elcolombiano.com/negocios/consejo-estado-confirma-salario-minimo-2026-revoca-fallo-NH38952483 · La FM, 17-jul-2026: https://www.lafm.com.co/economia/consejo-de-estado-revive-aumento-salario-minimo-2026-405227)"
+  ],
+  "gancho": "Hubo acuerdo. ¿Y el decreto se puede caer?",
+  "portada": {
+    "tema": "SALARIO MÍNIMO 2027",
+    "titulo": "Hubo acuerdo: sube 10,1 %",
+    "resalta": "10,1 %",
+    "sub": "¿Un decreto del mínimo se puede caer? Ya pasó una vez."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "AD12",
+  "numero": 12,
+  "titulo": "¿Agente encubierto o agente provocador? (caso PPP)",
+  "EN_ESPERA": "NO PRODUCIR: falta confirmar con 2 fuentes qué decidió la juez el 14-dic-2026. De eso dependen las líneas 4 y 5. Borrar este campo al completarlo.",
+  "ticker": [
+    "¿AGENTE ENCUBIERTO O AGENTE PROVOCADOR?",
+    "NADIE HA SIDO CONDENADO: SE PRESUMEN INOCENTES",
+    "JUSTIBOT AL DÍA · HISTORIAS REALES, DEBATES SIN FILTROS"
+  ],
+  "lineas": [
+    {
+      "quien": "el",
+      "texto": "¿Agente encubierto o agente provocador? En un caso en Bogotá, la defensa pide sacar pruebas por esa diferencia.",
+      "gesto": "explica",
+      "cara": "duda"
+    },
+    {
+      "quien": "ella",
+      "texto": "Soy Carol Rodríguez, con Yesser Palacios. Esto es JustiBot al día: historias reales y debates sin filtros.",
+      "gesto": "abierta",
+      "cara": "sonrisa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Once personas fueron capturadas por ataques desde la Universidad Nacional. La Fiscalía las señala de integrar un grupo conocido como los PPP.",
+      "gesto": "senala",
+      "lado": -1,
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "caso",
+        "lugar": "Bogotá",
+        "fecha": "Diciembre de 2026",
+        "titular": "Caso PPP: la defensa cuestiona las pruebas de un agente infiltrado",
+        "fuente": "El Tiempo · Infobae · Agencia API"
+      },
+      "zocalo": "CASO PPP: PREACUERDOS Y UN AGENTE INFILTRADO EN DISCUSIÓN"
+    },
+    {
+      "quien": "el",
+      "texto": "La mayoría negoció preacuerdos con la Fiscalía. Una juez especializada debía decidir el catorce de diciembre si los aprobaba.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Ojo con la etapa: son imputados. Nadie ha sido condenado y se presumen inocentes.",
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "estado",
+        "etapa": "imputado",
+        "nota": "Preacuerdos: falta aval judicial"
+      }
+    },
+    {
+      "quien": "el",
+      "texto": "Según la defensa, el agente incitó a los procesados al delito. Un investigador responde que un juez autorizó su trabajo y que los planes ya existían.",
+      "gesto": "explica"
+    },
+    {
+      "quien": "robot",
+      "texto": "El agente encubierto existe en la ley: artículo doscientos cuarenta y dos del Código de Procedimiento Penal. Se infiltra para investigar."
+    },
+    {
+      "quien": "robot",
+      "texto": "Lo que no puede es sembrar la idea del delito. Está en el artículo doscientos cuarenta y tres, y la Corte Constitucional lo recordó en dos mil veintiuno.",
+      "pantalla": {
+        "tipo": "norma",
+        "norma": "Artículo 243 · Ley 906 de 2004",
+        "titulo": "Lo prohibido al agente encubierto",
+        "texto": "«…sembrar la idea de la comisión del delito en el indiciado…»"
+      },
+      "toma": "pantalla"
+    },
+    {
+      "quien": "el",
+      "texto": "¿Qué pasó aquí? Eso lo decide un juez, con las pruebas. No nosotros.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Les preguntamos a ustedes, abogados: si el agente da la idea del delito, ¿la prueba se cae o se queda?",
+      "gesto": "abierta",
+      "cara": "sonrisa",
+      "pantalla": {
+        "tipo": "pregunta",
+        "texto": "Si el agente da la idea del delito, ¿la prueba se cae o se queda?"
+      }
+    }
+  ],
+  "pregunta": "Si el agente da la idea del delito, ¿la prueba se cae o se queda?",
+  "fuentes": [
+    "Once capturados, preacuerdos por decidir el 14-dic-2026 por una juez especializada: El Tiempo, 13-dic: https://www.eltiempo.com/unidad-investigativa/el-giro-en-la-fiscalia-del-proceso-contra-los-11-capturados-de-la-celula-que-atacaba-desde-la-universidad-nacional-de-bogota-3608896 · Agencia API, 13-dic: https://www.agenciapi.co/noticia/justicia/acuerdos-de-la-fiscalia-con-presuntos-miembros-de-los-ppp-por-los-ataques-en-la-universidad-nacional · El Colombiano, 9-dic: https://www.elcolombiano.com/colombia/universidad-nacional-asi-avanza-el-proceso-judicial-contra-los-capturados-OC44648512",
+    "Agente infiltrado, posición de la defensa y respuesta de los investigadores: El Tiempo · Agencia API · Infobae, 13-dic: https://www.infobae.com/colombia/2026/12/13/a-presuntos-integrantes-de-los-ppp-capturados-por-actos-vandalicos-en-la-universidad-nacional-en-bogota-les-quitaron-varios-cargos-judiciales-fiscalia-accedio-a-nuevos-preacuerdos/",
+    "Arts. 242 y 243 de la Ley 906 de 2004 y prohibición de provocar el delito: Corte Constitucional, C-243 de 2021: https://www.corteconstitucional.gov.co/relatoria/2021/C-243-21.htm · comunicado: https://ambitojuridico.com/sites/default/files/2021-07/com-sent-C-%20243-21.pdf · Asuntos Legales, 7-mar-2019: https://www.asuntoslegales.com.co/actualidad/el-agente-encubierto-y-su-legalidad-en-la-investigacion-contra-el-fiscal-bermeo-2836496"
+  ],
+  "gancho": "¿Agente encubierto o agente provocador?",
+  "portada": {
+    "tema": "CASO PPP",
+    "titulo": "¿Encubierto o provocador?",
+    "resalta": "provocador",
+    "sub": "La defensa pide sacar las pruebas de un agente infiltrado."
+  }
+}
