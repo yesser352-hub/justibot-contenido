@@ -64,6 +64,8 @@ carruseles, posts, portadas de reels de marca e historias. Código: `herramienta
 - Que el reporte se puede reenviar al cliente: no se puede, trae procesos de varios clientes.
 - API, webhooks, cobros por radicado, "tiempo real", "oficial", "nunca más se te vence un término".
 - Cupones o descuentos: no existen. El código de afiliado da comisión y el referido recibe 10 días gratis del plan Municipal.
+  **Campaña de Navidad (decisión de Carol, 17-dic-2026):** quien se registre con código prueba cualquier plan gratis hasta el 6-ene-2027, sin el
+  complemento de superintendencias; el afiliado gana el 15 % recurrente. No se publica hasta que Carol confirme que ya está activa en la plataforma.
 - Fiscalía y Policía: no destacarlos solos hasta aclarar qué se consulta y con qué alcance.
 
 ## Datos confirmados del producto

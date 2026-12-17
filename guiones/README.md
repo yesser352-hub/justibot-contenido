@@ -43,3 +43,6 @@ Carrusel de vencimientos 14-18 dic · Traductor ep. 3 · Vacaciones con el port�
 
 Semana del 21-dic al 3-ene (17-dic, por aprobar): AD11 salario mínimo, acuerdo y nulidad · Objeción ep. 4 · Carta al Niño Dios (post) ·
 Tu cerebro en vacancia · Calendario judicial 2027 (carrusel). En espera: AD12 agente encubierto (falta saber qué decidió la juez el 14-dic).
+
+Campaña de referidos de Navidad (17-dic, por aprobar): reel del 20-dic · mensaje a usuarios · carrusel «3 pasos» (23-dic) · 3 historias ·
+3 correos automáticos · «Última oportunidad» (5-ene). No se publica hasta que la mecánica esté activa en la plataforma.

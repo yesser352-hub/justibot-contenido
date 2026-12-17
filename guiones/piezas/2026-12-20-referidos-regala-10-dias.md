@@ -1,41 +1,39 @@
-# Reel de marca — «Referidos: tu colega prueba 10 días y tú ganas comisión» (pedido de Carol, 4-dic)
+# Referidos de Navidad — reel de lanzamiento
 
-Formato: reel narrado ~25 s, estilo Expediente, 1080×1920, con música. Estado: **por aprobar, con 2 datos que confirma Carol** (marcados ⚠).
-Origen: pedido de Carol del 4-dic en el Centro de mando (idea 6 de `ideas/2026-12-07.md`).
-Publicación propuesta: **domingo 20-dic, 11:00 a. m.** (IG, TT, FB), o cuando Carol confirme el beneficio de Navidad.
+Formato: reel con voz de Gonzalo, ~30 s, estilo Expediente, 1080×1920, con música. Estado: por aprobar.
+Origen: pedidos de Carol del 4 y del 17-dic. Reemplaza la versión de los «10 días».
+Publicación propuesta: **domingo 20-dic, 11:00 a. m.** (IG, TT, FB; Short en YT el lunes 21 a las 6:00 p. m.).
 
-## Datos y fuentes (solo `marca.md`)
-
-- **El código de afiliado da comisión** y **el referido recibe 10 días gratis del plan Municipal**. (`marca.md`, «Lo que nunca se dice»)
-- **No existen cupones ni descuentos**: no se usan esas palabras.
-- Plan Municipal: **$19.900 al mes, 50 radicados** (`marca.md`). Solo si Carol quiere el precio en el video.
-- ⚠ **Beneficio de Navidad para afiliados:** Carol lo mencionó, pero **no se ha dicho cuál es** (qué, desde y hasta cuándo). **No va** hasta que lo confirme.
-  Hay un hueco en la lámina 5 para añadirlo.
-- ⚠ **Cómo se consigue el código:** no está en `marca.md`. Propuesta: «Escríbenos a soporte@justibot.com.co» (correo real de soporte). Carol confirma.
-- Que el enlace de referido funcione de punta a punta sigue en `pendientes.md`: conviene probarlo antes de publicar.
+**⚠ Antes de publicar:** la plataforma ya debe dar cualquier plan hasta el 6 de enero al registrarse con código. Hoy los términos
+de la web (8.2) dicen otra cosa: 10 días del plan Municipal.
 
 ## Gancho elegido (y 2 alternativas)
 
-- **Elegido:** «¿Le recomiendas JustiBot a un colega? Él prueba 10 días y tú ganas.»
-- Alt. 1: «Tu colega todavía revisa la Rama a mano. Regálale 10 días.»
-- Alt. 2: «Recomendar JustiBot ahora paga.»
+- **Elegido (el que pidió Carol):** «¿Sabías que JustiBot tiene plan de referidos?»
+- Alt. 1: «Tu colega prueba cualquier plan gratis. Tú ganas el 15 %.»
+- Alt. 2: «Este regalo de Navidad no necesita moño: necesita tu código.»
 
-## Escenas (texto exacto en pantalla; narración igual)
+## Escenas (texto en pantalla y voz)
 
-1. Portada. «EXPEDIENTE · REFERIDOS» · «¿Le recomiendas JustiBot a un colega? **Él prueba 10 días y tú ganas.**»
-2. «Pide tu código de afiliado.» · ⚠ debajo: «Escríbenos a soporte@justibot.com.co» (confirmar).
-3. «Tu colega entra con tu código y recibe **10 días gratis del plan Municipal**.»
-4. «Tú recibes una **comisión**.»
-5. ⚠ [HUECO: beneficio de Navidad para afiliados, solo si Carol lo confirma: qué es, desde y hasta cuándo.]
-6. Cierre: «¿A qué colega se lo mandarías? Etiquétalo.» · logo · botón «Pruébalo gratis · www.justibot.com.co».
+1. Portada «EXPEDIENTE · REFERIDOS» · «¿Sabías que JustiBot tiene **plan de referidos**?» — Voz: ¿Sabías que JustiBot tiene plan de referidos?
+2. «Navidad: regalo para tus colegas» — Voz: Y este diciembre viene con regalo para tus colegas.
+3. «Con tu código: **cualquier plan gratis hasta el 6 de enero**» · nota: «No incluye el complemento de superintendencias» — Voz: Si se registran con tu código, prueban cualquier plan gratis hasta el seis de enero.
+4. «Tú ganas el **15 %**» · nota: «de lo que pague, mientras siga siendo cliente» — Voz: ¿Y tú? Cuando paguen su plan, ganas el quince por ciento, mientras sigan siendo clientes.
+5. «Botón: Quiero ser afiliado» — Voz: Entra a la página, toca «Quiero ser afiliado» y comparte tu código.
+6. «7 de enero: termina la prueba» — Voz: El siete de enero termina la prueba y tu colega elige su plan.
+7. Cierre con logo y botón «Pruébalo gratis · www.justibot.com.co» — Voz: ¿A qué colega se lo mandas primero? Etiquétalo.
+
+## Datos y fuentes
+
+- Mecánica de Navidad (cualquier plan, hasta el 6-ene-2027, solo con código, sin superintendencias): decisión de Carol, pedido del 17-dic.
+- 15 % recurrente y botón «Quiero ser afiliado»: pedido de Carol · web, sección «Programa de referidos» https://www.justibot.com.co/
 
 ## Captions
 
-- Instagram/TikTok: ¿Le recomiendas JustiBot a un colega? Con tu código de afiliado, tu colega recibe 10 días gratis del plan Municipal y tú ganas una comisión. Pide tu código a soporte@justibot.com.co ⚠. ¿A qué colega se lo mandarías? Etiquétalo 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
+- Instagram/TikTok: ¿Sabías que JustiBot tiene plan de referidos? Este diciembre, el colega que se registre con tu código prueba cualquier plan gratis hasta el 6 de enero, y tú ganas el 15 % de lo que pague después, mientras siga siendo cliente. Para tener tu código: entra a la página y toca «Quiero ser afiliado». Solo aplica con código y no incluye el complemento de superintendencias. ¿A qué colega se lo mandas primero? Etiquétalo 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
 - Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/».
-- YouTube Short: «Recomienda JustiBot: tu colega prueba 10 días y tú ganas comisión #Shorts»
+- YouTube Short: «Plan de referidos JustiBot: tu colega prueba gratis y tú ganas el 15 % #Shorts»
 
-## Reglas editoriales cumplidas
+## Reglas cumplidas
 
-- Nada de «cupón» ni «descuento»; nada que no esté confirmado (el beneficio de Navidad queda fuera hasta que Carol lo diga).
-- La pregunta final (etiquetar a un colega) se responde en menos de cinco palabras.
+- Sin «cupón» ni «descuento», sin premios extra ni cifras de afiliados. El «¿Sabías que…?» va por pedido expreso de Carol.

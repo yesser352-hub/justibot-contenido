@@ -10,6 +10,9 @@ Rescatado del tablero viejo y del resumen del 13-nov-2026. Los de contenido vive
 - [ ] Código: plan de cortesía para embajadores (Municipal gratis 3 meses, sin superintendencias, aviso al vencer)
       y el 20 % de descuento si Yeison acepta.
 - [ ] Código: probar el enlace de referido de punta a punta (afiliado de prueba, ventana privada, ver los 10 días del Municipal).
+- [ ] **Campaña de referidos (antes del domingo 20-dic):** activar en la plataforma «cualquier plan gratis hasta el 6-ene con código» y ajustar
+      los términos (8.2 dice 10 días del Municipal). Decidir qué recibe quien se registre desde el 28-dic: hasta el 6-ene son menos de 10 días.
+- [ ] Aclarar la prueba del Starter: la web dice 90 días y `marca.md` dice 1 mes.
 - [ ] Conectar Google Analytics (GA4 G-PJ9LZYFDRN) para ver registros y pagos en el Centro de mando. 14-dic: Carol no ha podido conectarlo; necesita ayuda paso a paso.
 - [ ] Del plan SEO: quitar API y webhooks de las landings y corregir las promesas falsas («sin ruido», «tiempo real»).
 
