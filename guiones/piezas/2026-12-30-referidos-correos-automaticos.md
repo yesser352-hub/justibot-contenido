@@ -1,66 +1,95 @@
-# Referidos de Navidad — 3 correos automáticos para quien está probando
+# Referidos de Navidad — correos automáticos para quien está probando
 
-Formato: textos para la plataforma; los monta Carol. Estado: por aprobar. No pasan por el diseñador ni por Metricool.
-Van solo a quien se registró con código y sigue en prueba. Quien no complete 10 días al 6 de enero recibe la variante «registro tardío». La plataforma completa [NOMBRE], [PLAN] y [ENLACE A PLANES].
+Formato: 5 textos para la plataforma; los monta Carol. Estado: por aprobar. No pasan por el diseñador ni por Metricool.
+**Deben quedar montados antes del lanzamiento (20-dic):** la bienvenida sale con el primer registro. (El archivo conserva su nombre para no romper enlaces.)
+La plataforma completa [NOMBRE], [PLAN], [ENLACE AL PANEL] y [ENLACE A PLANES]. A quien ya pagó no le llegan los correos 3, 4 y 5.
 
-## 1. Miércoles 30-dic — «Le queda una semana de prueba»
+| # | Cuándo | Asunto |
+|---|---|---|
+| 1 | Al registrarse o activar la prueba | Bienvenido a JustiBot: empiece por sus procesos |
+| 2 | 3 días después de cargar el primer proceso | Ya recibió sus primeros reportes |
+| 3 | Miércoles 13-ene | Le quedan 7 días de prueba |
+| 4 | Lunes 18-ene | Le quedan 2 días de prueba |
+| 5 | Jueves 21-ene | Su prueba terminó: 10 % en su primer mes |
 
-**Asunto:** Le queda una semana de prueba en JustiBot
+## 1. Bienvenida
 
 > Dr./Dra. [NOMBRE]:
 >
-> Su prueba del plan [PLAN] va hasta el miércoles 6 de enero. Todavía tiene una semana para ver si le sirve en su día a día.
+> Bienvenido/a a JustiBot. Su prueba del plan [PLAN] va hasta el **20 de enero**, con todo incluido.
 >
-> Si aún no lo ha hecho, importe sus procesos desde Excel. Así los revisamos todos y el reporte le llega cada día al correo, haya o no novedades.
+> El primer paso es cargar sus procesos: puede agregarlos uno por uno o importar su Excel. Desde ahí le llega un reporte al correo todos los días, haya o no novedades.
 >
-> Si algo no le cuadra, escríbanos a soporte@justibot.com.co y lo miramos con usted.
+> Empiece aquí: [ENLACE AL PANEL]
+>
+> Un detalle de la temporada: los juzgados vuelven de vacancia el martes 12 de enero. Hasta entonces es normal que muchos reportes lleguen sin novedad.
+>
+> Si algo no le cuadra, escríbanos a soporte@justibot.com.co.
+>
+> Un saludo,
+> El equipo de JustiBot
+>
+> P. D.: ¿sabía que usted también puede ganar el 15 % recomendando JustiBot? Toque «Quiero ser afiliado» en su cuenta.
+
+## 2. Invitación a ser afiliado (3 días después de cargar el primer proceso)
+
+> Dr./Dra. [NOMBRE]:
+>
+> Ya recibió sus primeros reportes de JustiBot. Si le están sirviendo, quizá también le sirvan a un colega.
+>
+> Puede hacerse afiliado desde hoy, aunque esté en prueba: toque «Quiero ser afiliado» y comparta su código. Cuando un colega pague su plan, usted recibe el 15 % cada mes, mientras siga siendo cliente.
+>
+> Si sus colegas se registran hasta el 6 de enero, también prueban cualquier plan gratis hasta el 20.
 >
 > Un saludo,
 > El equipo de JustiBot
 
-## 2. Lunes 4-ene — «Le quedan 2 días»
+**Del 7-ene en adelante** se quita el último párrafo («Si sus colegas se registran hasta el 6…»).
 
-**Asunto:** Su prueba termina el miércoles 6 de enero
+## 3. Miércoles 13-ene — «Le quedan 7 días»
 
 > Dr./Dra. [NOMBRE]:
 >
-> Le avisamos con tiempo para que decida con calma: su prueba del plan [PLAN] termina el miércoles 6 de enero.
+> Los juzgados volvieron ayer y a su prueba del plan [PLAN] le quedan 7 días: va hasta el miércoles 20 de enero.
 >
-> Los despachos vuelven de vacancia el martes 12. Si quiere recibir el reporte ese día con su plan actual, puede activarlo desde ya: [ENLACE A PLANES]
+> Es la mejor semana para probarla. Revise que todos sus procesos estén cargados: [ENLACE AL PANEL]
 >
-> No hay cobros automáticos: usted decide si sigue y con qué plan. Los precios van por plan, no por radicado.
+> Si ya sabe que quiere seguir, puede activar su plan aquí: [ENLACE A PLANES]. Con el código **NAVIDAD10** tiene un 10 % de descuento en el primer mes.
 >
 > Un saludo,
 > El equipo de JustiBot
 
-## 3. Jueves 7-ene — «Su prueba terminó»
-
-**Asunto:** Su prueba terminó: elija cómo seguir
+## 4. Lunes 18-ene — «Le quedan 2 días»
 
 > Dr./Dra. [NOMBRE]:
 >
-> Gracias por probar JustiBot. Su prueba del plan [PLAN] terminó ayer.
+> Su prueba del plan [PLAN] termina este miércoles 20 de enero. Le avisamos con tiempo para que decida con calma.
 >
-> Para seguir con él, actívelo aquí: [ENLACE A PLANES]
+> Si quiere que su reporte siga igual, active su plan aquí: [ENLACE A PLANES]. Los precios van por plan, no por radicado, y con **NAVIDAD10** tiene un 10 % de descuento en el primer mes.
 >
-> Si prefiere no contratar por ahora, su cuenta pasa al plan Starter, que vigila hasta 5 radicados. Los procesos que ya registró no se borran.
+> Si no contrata, su cuenta vuelve al plan Starter y no pierde sus procesos.
 >
 > Si no sabe cuál plan le conviene, cuéntenos cuántos procesos lleva y le ayudamos a escoger: soporte@justibot.com.co
 >
 > Un saludo,
 > El equipo de JustiBot
 
-## Variante «registro tardío» (menos de 10 días de prueba al 6-ene)
+## 5. Jueves 21-ene — «Su prueba terminó»
 
-- **Correo 2, 4-ene.** Asunto: «Su prueba cambia de plan el 7 de enero». El primer párrafo se reemplaza por:
-
-> Le avisamos con tiempo para que decida con calma: su prueba del plan [PLAN] va hasta el miércoles 6 de enero. Como aún no completa 10 días, desde el 7 sigue gratis en el plan Municipal hasta el [FECHA FINAL].
-
-- **Correo 3.** Es el mismo, pero sale al día siguiente de [FECHA FINAL], no el 7-ene, y dice «plan Municipal» en vez de [PLAN].
+> Dr./Dra. [NOMBRE]:
+>
+> Gracias por probar JustiBot. Su prueba terminó ayer y su cuenta volvió al plan Starter. Sus procesos siguen guardados.
+>
+> Si quiere retomar el plan [PLAN], hasta el **lunes 25 de enero** tiene un **10 % de descuento en el primer mes** con el código **NAVIDAD10**: [ENLACE A PLANES]
+>
+> Y si JustiBot no le sirvió, nos ayuda mucho saber por qué. Puede responder a este correo con una línea.
+>
+> Un saludo,
+> El equipo de JustiBot
 
 ## Datos y fuentes
 
-- Fechas de la prueba y regla de los 10 días: pedido y corrección de Carol del 17-dic. Regreso de los despachos el martes 12-ene: ver `planes/2026-12.md`.
-- Sin cobro automático (8.1), paso a Starter al vencer (8.8) y radicados que no se borran (8.2): términos de la web
-  https://www.justibot.com.co/terminos/ (copia del 25-nov). **Carol confirma que esta prueba funcionará igual.**
-- Importar desde Excel, reporte diario y precio por plan: `marca.md`.
+- Fechas, NAVIDAD10, regreso a Starter: pedido final de Carol del 17-dic. Las fechas caen en el día de la semana indicado y faltan 7 y 2 días al 20-ene (comprobado).
+- **Carol confirma:** 1) NAVIDAD10 ya funciona el 13-ene (el pedido solo lo nombra en el correo del 21; si no, se quita de los correos 3 y 4);
+  2) al terminar no hay cobro automático.
+- Importar Excel, reporte diario y precio por plan: `marca.md`. El tope del Starter no se menciona.

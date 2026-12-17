@@ -36,7 +36,7 @@ Piezas de marca (`piezas/`, 17-nov, por aprobar): Objeción ep. 1 · Traductor d
 Diciembre en 4 fechas · Reto del sábado #2.
 
 Semana del 7 al 13-dic (1-dic, por aprobar): AD06 extradición de Leonidas Bustos · Objeción ep. 3 · Sin novedad ep. 3 (después del festivo) ·
-Traductor ep. 2 · Reto #3 (16-dic). En espera de la circular: «La vacancia no suspende todo». No va: AD07 (fiscal del Proceso 8.000).
+Traductor ep. 2 · Reto #3 (16-dic). «La vacancia no suspende todo»: completada el 17-dic (ver abajo). No va: AD07 (fiscal del Proceso 8.000).
 
 Semana del 14 al 24-dic (8-dic, por aprobar): AD08 salario mínimo 2027 (completar la línea 5 el 11-dic) · AD09 carbón a Israel ·
 Carrusel de vencimientos 14-18 dic · Traductor ep. 3 · Vacaciones con el portátil · Referidos (faltan 2 datos de Carol) · Sin novedad ep. 4 (vacancia).
@@ -44,5 +44,8 @@ Carrusel de vencimientos 14-18 dic · Traductor ep. 3 · Vacaciones con el port�
 Semana del 21-dic al 3-ene (17-dic, por aprobar): AD11 salario mínimo, acuerdo y nulidad · Objeción ep. 4 · Carta al Niño Dios (post) ·
 Tu cerebro en vacancia · Calendario judicial 2027 (carrusel). En espera: AD12 agente encubierto (falta saber qué decidió la juez el 14-dic).
 
-Campaña de referidos de Navidad (17-dic, por aprobar): reel del 20-dic · mensaje a usuarios · carrusel «3 pasos» (23-dic) · 3 historias ·
-3 correos automáticos · «Última oportunidad» (5-ene). No se publica hasta que la mecánica esté activa en la plataforma.
+Campaña de referidos de Navidad (17-dic, versión final, por aprobar): 11 piezas `piezas/*referidos*`: reel (20-dic) · WhatsApp a afiliados (20-dic) ·
+mensaje a usuarios y correo a Starter y vencidos (21-dic) · carrusel e historias (23-dic) · premio (28-dic) · 5 correos automáticos · última oportunidad (5-ene) ·
+volvieron los juzgados (12-ene) · WhatsApp de conversión (21-ene). No se publica hasta que el código esté en línea.
+
+Carrusel de vacancia completado (17-dic, por aprobar, propuesto lun 21-dic): salió la circular PCSJC26-51 (correo de los juzgados bloqueado del 19-dic al 11-ene).

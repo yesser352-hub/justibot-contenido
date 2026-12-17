@@ -44,3 +44,14 @@ Idea de origen: `ideas/2026-11-30.md` #8. Publicación propuesta: sábado 12-dic
 
 - Regla general del CGP; no aplica igual a todo procedimiento (penal o tutela tienen reglas propias): en el caption de FB se puede
   añadir «Cuenta del CGP». Fechas comprobadas. Solo funciones reales (calculadora de términos con festivos y vacancia).
+
+## ⚠ Corrección (17-dic-2026): el 17 de diciembre no debía contarse como día hábil
+
+El 17 es el Día de la Rama Judicial: no es festivo nacional, pero los despachos no atienden y, según las fuentes, no cuenta en los términos de días (CGP, art. 118:
+no corren los días en que el juzgado está cerrado). Fuentes: Judiser (corrigió su propio calendario el 16-dic) https://judiser.co/orientacion-judicial/calendario-judicial-colombia/ ·
+NeoJurídico https://neojuridico.com/blog/dia-de-la-rama-judicial-17-diciembre-terminos · Prudencia https://prudencia.ai/co/herramientas/calculadora-de-terminos-judiciales ·
+Juzgado 69 de Garantías de Bogotá https://juz69garantias.wordpress.com/2019/12/11/decreto-2766-de-1980-rama-judicial-conmemora-el-fallecimiento-del-libertador/
+Salvedad: varias citan el Decreto 2766 de 1980, pero su texto solo declara día cívico el 17-dic de 1980; no encontré una norma oficial que ordene el cierre. Un despacho sin vacaciones
+colectivas puede atender ese día.
+
+**Respuesta corregida del reto:** 3 días → miércoles 13-ene (publicamos martes 12); 5 días → viernes 15-ene (publicamos jueves 14). Detalle en la tabla del 14-dic.

@@ -56,3 +56,21 @@ Complementa el Reto #3 (sábado 12-dic, solo el caso del miércoles 16): aquí v
 - [x] Matiz: «Cada término depende de su norma».
 - [x] Solo funciones reales: calculadora de términos con festivos y vacancia. Sin datos de clientes.
 - [x] Pregunta de sí o no y CTA por red. Tema relacionado con el Reto #3 pero en formato tabla (guardable).
+
+## ⚠ Corrección (17-dic-2026): el 17 de diciembre no debía contarse como día hábil
+
+El 17 es el Día de la Rama Judicial: no es festivo nacional, pero los despachos no atienden y, según las fuentes, no cuenta en los términos de días (CGP, art. 118:
+no corren los días en que el juzgado está cerrado). Fuentes: Judiser (corrigió su propio calendario el 16-dic) https://judiser.co/orientacion-judicial/calendario-judicial-colombia/ ·
+NeoJurídico https://neojuridico.com/blog/dia-de-la-rama-judicial-17-diciembre-terminos · Prudencia https://prudencia.ai/co/herramientas/calculadora-de-terminos-judiciales ·
+Juzgado 69 de Garantías de Bogotá https://juz69garantias.wordpress.com/2019/12/11/decreto-2766-de-1980-rama-judicial-conmemora-el-fallecimiento-del-libertador/
+Salvedad: varias citan el Decreto 2766 de 1980, pero su texto solo declara día cívico el 17-dic de 1980; no encontré una norma oficial que ordene el cierre. Un despacho sin vacaciones
+colectivas puede atender ese día.
+
+**Término de 3 días sin contar el 17:** lunes 14 → viernes 18-dic (publicamos jueves 17) · martes 15 → martes 12-ene (publicamos viernes 18) · miércoles 16 → miércoles 13-ene
+(publicamos martes 12) · viernes 18 → jueves 14-ene (igual). El jueves 17 no debió ir: ese día los despachos no atienden. Lo publicado da fechas más tempranas, no más tardías.
+
+**La web** (https://www.justibot.com.co/vacancia-judicial/) tiene el mismo problema: notificado el martes 15-dic con 10 días, dice miércoles 20-ene; sin contar el 17 es jueves 21-ene.
+**Falta revisar** si la calculadora de JustiBot cuenta el 17 de diciembre.
+
+**Comentario sugerido para fijar (Carol decide):** «Corrección: el 17 de diciembre, Día de la Rama Judicial, los despachos no atienden y no cuenta en los términos de días. Con 3 días: lunes 14 → viernes 18 ·
+martes 15 → martes 12 de enero · miércoles 16 → miércoles 13 de enero · viernes 18 → jueves 14 de enero. Confirma siempre con tu despacho.»

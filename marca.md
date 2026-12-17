@@ -63,9 +63,12 @@ carruseles, posts, portadas de reels de marca e historias. Código: `herramienta
 - Que envía el auto escaneado: envía la **fecha y la descripción** de cada actuación.
 - Que el reporte se puede reenviar al cliente: no se puede, trae procesos de varios clientes.
 - API, webhooks, cobros por radicado, "tiempo real", "oficial", "nunca más se te vence un término".
-- Cupones o descuentos: no existen. El código de afiliado da comisión y el referido recibe 10 días gratis del plan Municipal.
-  **Campaña de Navidad (decisión de Carol, 17-dic-2026):** quien se registre con código prueba cualquier plan gratis hasta el 6-ene-2027, completo y
-  con superintendencias (corrección de Carol, 17-dic); si al 6-ene no ha cumplido 10 días, sigue en Municipal hasta completarlos. El afiliado gana el 15 % recurrente. No se publica hasta que Carol confirme que ya está activa en la plataforma.
+- Cupones o descuentos: no existen, salvo NAVIDAD10 dentro de esta campaña. Fuera de ella, el código de afiliado da comisión y el referido recibe 10 días gratis del plan Municipal.
+  **Campaña de Navidad (pedido final de Carol, 17-dic-2026; tablero https://claude.ai/artifact/RnDiimUnrAuuQKcjEw1fCG):** registro con código del 20-dic al 6-ene-2027; prueba de
+  cualquier plan, completo y con superintendencias, hasta el **20-ene**. También la activan Starter y vencidos con al menos 1 proceso. NAVIDAD10: 10 % en el primer mes si paga hasta el 25-ene.
+  Afiliado: 15 % cada mes mientras el referido pague. Premios para los 3 afiliados con más referidos que hayan pagado hasta el 31-ene (mínimo 1, sujetos a verificación): 1.º regalo físico + 1 mes;
+  2.º regalo pequeño + 1 mes; 3.º 15 días. El regalo físico no se cuenta antes del 28-dic. Si no paga, vuelve a Starter sin perder procesos.
+  No se publica hasta que Carol confirme que el código ya está en línea.
 - Fiscalía y Policía: no destacarlos solos hasta aclarar qué se consulta y con qué alcance.
 
 ## Datos confirmados del producto

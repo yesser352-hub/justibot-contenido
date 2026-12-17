@@ -10,7 +10,7 @@ Si una casilla no se puede marcar, el guion no pasa.
 - [ ] No se exagera lo que dicen las noticias: se dice si es tutela, medida provisional, auto, sentencia.
 - [ ] Se distingue quién decidió qué (juzgado, tribunal, corte; gobierno vs. corte).
 - [ ] Hay una frase de matiz («no todo X es Y», «se mira caso por caso», «no anuló el decreto»).
-- [ ] Fechas del calendario judicial (festivos, vacancia) comprobadas en fuente oficial.
+- [ ] Fechas del calendario judicial (festivos, vacancia) comprobadas en fuente oficial. El **17 de diciembre** (Día de la Rama Judicial) los despachos no atienden: no se cuenta como hábil.
 
 ## Privacidad
 
