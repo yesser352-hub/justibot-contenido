@@ -355,11 +355,27 @@ async function loadStats(){if(!mcp)return;
     K={cur,prev,at:new Date().toLocaleTimeString("es-CO",{hour:"numeric",minute:"2-digit"})};mcOK=true}
   catch(e){mcOK=false;mcMsg=mcErr(e);K=null}
   renderKpis();renderChart();renderBars();renderFunnel();sync()}
-async function loadPosts(){if(!mcp)return;
-  try{const r=await mcp.callTool(MC,"getScheduledPosts",{brandId:String(BLOG),fromDate:addDays(today,-7)+"T00:00:00-05:00",toDate:addDays(today,35)+"T23:59:59-05:00",timezone:TZ},{cache:{staleTime:60000,gcTime:600000}});
-    mcPosts=new Map(((r.payload&&r.payload.data)||[]).map(m=>[String(m.uuid),m]));if(mcOK===null)mcOK=true}
-  catch(e){mcOK=false;mcMsg=mcErr(e)}
+// Metricool rechaza respuestas muy grandes: se lee por tramos de 5 días y, si un tramo todavía pesa mucho, se parte en dos.
+async function readPosts(from,to,fresh){
+  const args={brandId:String(BLOG),fromDate:from+"T00:00:00-05:00",toDate:to+"T23:59:59-05:00",timezone:TZ};
+  try{const r=await (fresh?mcp.callTool(MC,"getScheduledPosts",args):mcp.callTool(MC,"getScheduledPosts",args,{cache:{staleTime:60000,gcTime:600000}}));
+    const d=r&&r.payload&&r.payload.data;if(!Array.isArray(d)){const e=new Error("respuesta sin publicaciones");e.code="tool_error";throw e}return d}
+  catch(e){if(e&&e.code&&e.code!=="tool_error")throw e;if(from>=to)throw e;
+    const days=Math.round((new Date(to+"T12:00:00")-new Date(from+"T12:00:00"))/864e5),mid=addDays(from,Math.floor(days/2));
+    return[...await readPosts(from,mid,fresh),...await readPosts(addDays(mid,1),to,fresh)]}}
+async function loadPosts(fresh){if(!mcp)return;
+  const tramos=[];for(let d=addDays(today,-7),fin=addDays(today,35);d<=fin;d=addDays(d,5))tramos.push([d,addDays(d,4)]);
+  const next=new Map();let err=null;
+  const worker=async()=>{for(let t;(t=tramos.shift());){try{for(const m of await readPosts(t[0],t[1],fresh))next.set(String(m.uuid),m)}
+    catch(e){err=e;for(const[u,m]of mcPosts){const d=postDay(m);if(d>=t[0]&&d<=t[1])next.set(u,m)}}}};
+  await Promise.all([worker(),worker(),worker()]);
+  mcPosts=next;if(err){mcOK=false;mcMsg=mcErr(err)}else if(mcOK===null)mcOK=true;
   renderWeek();renderPiezas();renderStages();sync()}
+const postDay=m=>String((m.publicationDate&&m.publicationDate.dateTime)||"").slice(0,10);
+// Lee ahora mismo las publicaciones de una pieza (la red principal y el Short de los días siguientes).
+async function freshPiece(p){const from=p.fecha&&p.fecha>=addDays(today,-7)?p.fecha:today;
+  for(const m of await readPosts(from,addDays(from,6),true))mcPosts.set(String(m.uuid),m);
+  if((p.uuids||[]).some(u=>!mcPosts.has(String(u))))for(const m of await readPosts(addDays(today,-7),addDays(today,60),true))mcPosts.set(String(m.uuid),m)}
 function mcErr(e){const c=e&&e.code;
   if(c==="needs_reauth")return"Metricool pide volver a conectarse (claude.ai → Configuración → Conectores)";
   if(c==="server_not_connected")return"Metricool no está conectado en tu cuenta de Claude";
@@ -402,7 +418,8 @@ function visibles(){const keep=["guion por aprobar","por aprobar","aprobado","li
   return S.piezas.filter(p=>keep.includes(p.estado)&&(!p.fecha||p.fecha>=addDays(today,-1)))
    .sort((a,b)=>(porAprobar().includes(b)-porAprobar().includes(a))||String(a.fecha||"9").localeCompare(String(b.fecha||"9")))}
 const ECHIP={"súbela tú":"wait","por aprobar":"wait","guion por aprobar":"wait","aprobado":"ok","listo para programar":"ok","programado":"ok","diseñada":"work","en producción":"work","guion aprobado":"work"};
-const msgs={};
+const msgs={},busy=new Set();
+const porProgramar=p=>p.estado==="aprobado"&&p.aprobado&&(!p.fecha||p.fecha>=today)&&(p.uuids||[]).length>0;
 function renderPiezas(){const box=$("#piezas");box.replaceChildren();const list=visibles();
   $("#nAprobar").textContent=porAprobar().length||"";
   if(!list.length){box.append(el("div",{class:"empty"},db?"No hay piezas pendientes. Las nuevas aparecen aquí cuando un agente las termina.":"Cargando la memoria del cerebro…"));return}
@@ -418,11 +435,13 @@ function piece(p){
   const act=el("div",{class:"btns"}),msg=el("p",{class:"msg",role:"status"});
   if(msgs[p.id]){msg.className="msg "+(msgs[p.id].err?"err":"ok");msg.textContent=msgs[p.id].t}
   const def=()=>{act.replaceChildren();
+    if(busy.has(p.id)){act.append(el("p",{class:"msg"},"Programando en Metricool…"));return}
     if(need)act.append(el("button",{class:"btn",type:"button",onclick:conf},p.estado==="guion por aprobar"?"Aprobar guion":"Aprobar"));
+    else if(porProgramar(p))act.append(el("button",{class:"btn",type:"button",onclick:conf},"Programar"));
     act.append(el("button",{class:"btn gh",type:"button",onclick:ask},p.cambio?"Editar cambio":"Pedir cambio"))};
   function conf(){const drafts=st.filter(s=>s.st==="draft");
-    act.replaceChildren(el("p",{class:"msg",style:"flex-basis:100%"},drafts.length?"Se programará en "+[...new Set(drafts.map(d=>NET[d.net]||d.net))].join(", ")+(p.fecha?" para el "+fmtDay(p.fecha)+" "+(p.hora||""):"")+".":p.estado==="guion por aprobar"?"El guion pasa a producción.":"Queda aprobada; el community manager la programa."),
-      el("button",{class:"btn",type:"button",onclick:()=>approve(p,act,msg)},"Sí, aprobar"),el("button",{class:"btn gh",type:"button",onclick:def},"Cancelar"))}
+    act.replaceChildren(el("p",{class:"msg",style:"flex-basis:100%"},drafts.length?"Se programará en "+[...new Set(drafts.map(d=>NET[d.net]||d.net))].join(", ")+(p.fecha?" para el "+fmtDay(p.fecha)+" "+(p.hora||""):"")+".":p.estado==="guion por aprobar"?"El guion pasa a producción.":(p.uuids||[]).length?"Se programará en Metricool"+(p.fecha?" para el "+fmtDay(p.fecha)+" "+(p.hora||""):"")+".":"Queda aprobada; el community manager la programa."),
+      el("button",{class:"btn",type:"button",onclick:()=>approve(p,act,msg)},need?"Sí, aprobar":"Sí, programar"),el("button",{class:"btn gh",type:"button",onclick:def},"Cancelar"))}
   function ask(){const ta=el("textarea",{"aria-label":"Qué quieres cambiar",placeholder:"¿Qué quieres cambiar? Ej.: otro gancho, otra música, cambia la hora"},p.cambio||"");
     act.replaceChildren(ta,el("button",{class:"btn",type:"button",onclick:()=>sendChange(p,ta.value,msg)},"Enviar"),el("button",{class:"btn gh",type:"button",onclick:def},"Cancelar"));ta.focus()}
   def();
@@ -430,6 +449,7 @@ function piece(p){
   return el("article",{class:"piece"+(need?" need":"")},el("div",{class:"prev"},prev),el("div",{class:"pb"},
     el("p",{class:"k"},meta),el("p",{class:"t"},p.titulo||"(sin título)"),el("p",{class:"k"},p.redes||""),chips,
     p.caption?el("details",{class:"cap"},el("summary",{},p.estado==="guion por aprobar"?"Ver guion":"Ver texto"),el("p",{},p.caption)):null,
+    p.nota&&(need||porProgramar(p))?el("p",{class:"msg"},"Nota: "+p.nota):null,
     p.cambio?el("p",{class:"msg"},"Pediste: "+p.cambio):null,act,msg))}
 const cap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):"";
 function infoFrom(m){const nets=(m.providers||[]).map(x=>x.network);
@@ -440,19 +460,29 @@ function typeOf(s){if(!s)return null;let t=s.type;if(Array.isArray(t))t=t.find(x
 function castV(t,v){if(t==="string")return typeof v==="object"?JSON.stringify(v):String(v);if(t==="integer"||t==="number")return Number(v);if(t==="object"&&typeof v==="string"){try{return JSON.parse(v)}catch{return v}}return v}
 function fit(props,o){const r={};for(const[k,v]of Object.entries(o))r[k]=props&&props[k]?castV(typeOf(props[k]),v):(k==="info"?v:String(v));return r}
 function flip(o){const r={};for(const[k,v]of Object.entries(o)){r[k]=k==="info"?v:(typeof v==="string"&&/^-?\d+$/.test(v)&&k!=="uuid"?Number(v):String(v))}return r}
-async function approve(p,act,msg){act.querySelectorAll("button").forEach(b=>b.disabled=true);msg.className="msg";msg.textContent="Aprobando…";
-  let ok=0,fail=[];
-  const uu=[...new Set(netStates(p).filter(s=>s.st==="draft").map(s=>s.uuid))];
-  if(mcp&&uu.length){const sch=await updSchema();
-    for(const u of uu){const m=mcPosts.get(u);if(!m)continue;const input=fit(sch,{blogId:BLOG,id:m.id,uuid:m.uuid,info:infoFrom(m)});
-      try{await mcp.callTool(MC,"updateScheduledPost",input);ok++}
-      catch(e){if(/validation/i.test(String(e&&e.message))){try{await mcp.callTool(MC,"updateScheduledPost",flip(input));ok++;continue}catch(e2){e=e2}}fail.push(mcErr(e))}}}
-  const nuevo=p.estado==="guion por aprobar"?"guion aprobado":(uu.length&&!fail.length?"programado":"aprobado");
-  try{if(db)await db.doc("piezas/"+p.id).update({aprobado:true,aprobadoEn:new Date().toISOString(),estado:nuevo,...(fail.length?{errorProgramar:fail[0]}:{})})}
-  catch(e){msgs[p.id]={err:true,t:"No se pudo guardar la aprobación. Intenta de nuevo."};renderPiezas();return}
-  msgs[p.id]=fail.length?{err:true,t:"Quedó aprobada, pero Metricool no la programó ("+fail[0]+"). El community manager la programa en su revisión diaria."}:
-    {err:false,t:nuevo==="programado"?"Programada. Ya sale sola.":nuevo==="guion aprobado"?"Guion aprobado: pasa a producción.":"Aprobada. El community manager la programa."};
-  await loadPosts()}
+async function approve(p,act,msg){if(busy.has(p.id))return;busy.add(p.id);
+  act.querySelectorAll("button").forEach(b=>b.disabled=true);msg.className="msg";msg.textContent=(p.uuids||[]).length?"Programando en Metricool…":"Aprobando…";
+  const guion=p.estado==="guion por aprobar",uu=guion?[]:[...new Set((p.uuids||[]).map(String))];let fallo="";
+  if(uu.length){
+    if(!mcp)fallo="Metricool no está disponible en esta vista";
+    else try{await freshPiece(p);const sch=await updSchema();
+      for(const u of uu){const m=mcPosts.get(u);if(!m){fallo=fallo||"no encontré una de sus publicaciones en Metricool";continue}
+        if(!m.draft)continue;const input=fit(sch,{blogId:BLOG,id:m.id,uuid:m.uuid,info:infoFrom(m)});
+        try{await mcp.callTool(MC,"updateScheduledPost",input)}
+        catch(e){let x=e;if(/validation/i.test(String(e&&e.message))){try{await mcp.callTool(MC,"updateScheduledPost",flip(input));x=null}catch(e2){x=e2}}if(x)fallo=fallo||mcErr(x)}}
+      await freshPiece(p); // comprobación: ninguna puede seguir en borrador
+      const quedan=uu.filter(u=>!mcPosts.has(u)||mcPosts.get(u).draft).length;
+      if(quedan)fallo=fallo||(quedan===1?"una publicación sigue en borrador":quedan+" publicaciones siguen en borrador");else fallo=""}
+    catch(e){fallo=fallo||mcErr(e)}}
+  const nuevo=guion?"guion aprobado":(uu.length&&!fallo?"programado":"aprobado");
+  const datos={aprobado:true,estado:nuevo};if(!p.aprobado||!p.aprobadoEn)datos.aprobadoEn=new Date().toISOString();
+  if(fallo)datos.errorProgramar=fallo;else if(p.errorProgramar)datos.errorProgramar="";
+  busy.delete(p.id);
+  try{if(db)await db.doc("piezas/"+p.id).update(datos)}
+  catch(e){msgs[p.id]={err:true,t:(nuevo==="programado"?"Ya quedó programada en Metricool, pero no se pudo guardar en el tablero.":"No se pudo guardar la aprobación. Intenta de nuevo.")};renderPiezas();return}
+  msgs[p.id]=fallo?{err:true,t:"Tu aprobación quedó guardada, pero NO está programada: "+fallo+". Toca «Programar» para intentarlo otra vez."}:
+    {err:false,t:nuevo==="programado"?"Programada y comprobada en Metricool. Ya sale sola.":guion?"Guion aprobado: pasa a producción.":"Aprobada. El community manager la programa."};
+  renderWeek();renderPiezas();renderStages()}
 async function sendChange(p,text,msg){text=String(text||"").trim();if(!text||!db)return;msg.className="msg";msg.textContent="Enviando…";
   try{await db.doc("piezas/"+p.id).update({cambio:text.slice(0,600),cambioEn:new Date().toISOString(),aprobado:false});
     msgs[p.id]={err:false,t:"Listo. El agente lo atiende en su próxima corrida (o pídeselo al cerebro en la conversación)."}}
@@ -517,7 +547,7 @@ $("#fPedido").addEventListener("submit",async e=>{e.preventDefault();const t=$("
 function markNav(){const h=location.hash||"#resumen";document.querySelectorAll("nav.side a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")===h))}
 addEventListener("hashchange",markNav);markNav();
 $("#periodo").addEventListener("change",()=>{K=null;renderKpis();loadStats()});
-$("#refrescar").addEventListener("click",()=>{_sch=undefined;loadStats();loadPosts()});
+$("#refrescar").addEventListener("click",()=>{_sch=undefined;loadStats();loadPosts(true)});
 
 /* ---------- arranque ---------- */
 function renderAll(){renderKpis();renderStages();renderPiezas();renderIdeas();renderWeek();renderChart();renderBars();renderFunnel();renderInsights();renderAgents();renderPlan();renderPedidos();sync()}
