@@ -1,0 +1,20 @@
+JustiBot 17 | Casi cumplir no es cumplir (Consejo de Estado, rector de la Universidad Popular del Cesar)
+Video vertical 1080x1920, 63,5 s, voz es-CO (Gonzalo), subtítulos incrustados, -14 LUFS.
+
+DE QUÉ CASO TRATA
+Consejo de Estado, Sección Quinta, sentencia del 12-nov-2026: anuló la elección del rector de la Universidad Popular del Cesar (2026-2030). El
+estatuto exigía 5 años de experiencia académica en educación superior al inscribirse; la Sala contó 4 años, 9 meses y 11 días. El certificado de
+una entidad de educación para el trabajo no sirvió. Estaba suspendido desde mayo.
+- Es la nulidad de una elección, no una sanción. La sentencia no definió cómo sigue el proceso de elección. Sin nombres.
+
+FUENTES
+- El Pilón, 13-nov-2026: https://elpilon.com.co/general/consejo-de-estado-anula-la-eleccion-de-guillermo-echavarria-como-rector-de-la-upc
+- Radio Guatapurí, 13-nov-2026: https://www.radioguatapuri.com/noticias/consejo-de-estado-anula-eleccion-rector-upc-guillermo-echavarria
+- IFM Noticias, 18-nov-2026: https://ifmnoticias.com/educacion/consejo-de-estado-anula-la-eleccion-del-rector-de-la-universidad-popular-del-ces/
+- Minuto60, 3-dic-2026: https://minuto60.com/investigacion/sentencia-que-declaro-nulidad-rector-apoyado-juliana-guerrero/20136
+
+ARCHIVOS
+- justibot-17-casi-cumplir-no-es-cumplir.mp4  (video final)
+- justibot-17-casi-cumplir-no-es-cumplir.jpg  (portada vertical, sin subtítulos)
+Proyecto: repositorio Justibot, rama videos/short-17-casi-cumplir-no-es-cumplir, carpeta videos/ (composición RectorShort).
+Render en el PC de Carol el 18-dic-2026.
