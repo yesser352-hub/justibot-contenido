@@ -15,9 +15,9 @@ y los 12 afiliados, el WhatsApp de Carol (`2026-12-20-referidos-whatsapp-afiliad
 >
 > Gracias por confiarle a JustiBot el seguimiento de sus procesos este año. Seguramente conoce a algún colega que todavía los revisa portal por portal, y esta Navidad usted puede regalarle una prueba.
 >
-> El colega que se registre con su código hasta el **6 de enero** usa **cualquier plan gratis hasta el 20 de enero de 2027**, con todo incluido, también las superintendencias. Pusimos esa fecha por la vacancia: los juzgados vuelven el 12 y así alcanza a ver su reporte con los despachos abiertos.
+> El colega que se registre con su código hasta el **6 de enero** usa **cualquier plan gratis hasta el 31 de enero de 2027**, con todo incluido, también las superintendencias. Pusimos esa fecha por la vacancia: los juzgados vuelven el 12 y así alcanza a ver su reporte con los despachos abiertos.
 >
-> Cuando su colega pague un plan, usted recibe el **15 % cada mes, mientras siga siendo cliente**. Y los tres afiliados con más referidos que hayan pagado hasta el 31 de enero tienen premio: hay regalos y meses gratis.
+> Cuando su colega pague un plan, usted recibe el **15 % cada mes, mientras siga siendo cliente**. Y los tres afiliados con más referidos que hayan pagado tienen premio: hay regalos y meses gratis.
 >
 > Para participar:
 >
@@ -30,11 +30,11 @@ y los 12 afiliados, el WhatsApp de Carol (`2026-12-20-referidos-whatsapp-afiliad
 > Carol Rodríguez
 > JustiBot
 >
-> *Premios: mínimo un referido que haya pagado; sujetos a verificación.*
+> *Premios: mínimo un referido que haya pagado; sujetos a verificación. Reglas y fechas en su panel de afiliado.*
 
 ## WhatsApp
 
-> Dr./Dra. [NOMBRE], feliz Navidad 🎄 Le escribo de JustiBot porque este diciembre puede regalarles una prueba a sus colegas: quien se registre con su código hasta el 6 de enero usa cualquier plan gratis hasta el 20 de enero, con todo incluido.
+> Dr./Dra. [NOMBRE], feliz Navidad 🎄 Le escribo de JustiBot porque este diciembre puede regalarles una prueba a sus colegas: quien se registre con su código hasta el 6 de enero usa cualquier plan gratis hasta el 31 de enero, con todo incluido.
 >
 > Cuando paguen, usted recibe el 15 % cada mes, mientras sigan siendo clientes. Y hay premios para los tres afiliados con más referidos pagos.
 >
@@ -42,8 +42,7 @@ y los 12 afiliados, el WhatsApp de Carol (`2026-12-20-referidos-whatsapp-afiliad
 
 ## Para reenviar (lo que el usuario le manda a su colega)
 
-> Colega, yo reviso mis procesos con JustiBot: me llega un reporte al correo todos los días, haya o no novedades. Si te registras con mi código [CÓDIGO] hasta el 6 de enero, pruebas cualquier plan gratis hasta el 20 de enero: www.justibot.com.co
-> (Te cuento que soy afiliado y recibo una comisión si luego contratas.)
+> Colega, yo reviso mis procesos con JustiBot: me llega un reporte al correo todos los días, haya o no novedades. Si te registras con mi código [CÓDIGO] hasta el 6 de enero, pruebas cualquier plan gratis hasta el 31 de enero: www.justibot.com.co
 
 ## Datos y fuentes
 

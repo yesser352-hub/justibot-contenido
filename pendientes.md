@@ -10,7 +10,7 @@ Rescatado del tablero viejo y del resumen del 13-nov-2026. Los de contenido vive
 - [ ] Código: plan de cortesía para embajadores (Municipal gratis 3 meses, sin superintendencias, aviso al vencer)
       y el 20 % de descuento si Yeison acepta.
 - [ ] Código: probar el enlace de referido de punta a punta (afiliado de prueba, ventana privada, ver los 10 días del Municipal).
-- [ ] **Campaña de referidos (antes del domingo 20-dic):** dejar en línea la mecánica final (registro hasta el 6-ene, prueba hasta el 20-ene, NAVIDAD10; ver `marca.md` y el tablero) y
+- [ ] **Campaña de referidos (antes del domingo 20-dic):** dejar en línea la mecánica final (registro hasta el 6-ene, prueba hasta el 31-ene, NAVIDAD10; ver `marca.md` y el tablero) y
       montar los correos automáticos. Avisar cuando esté activa. Definir el regalo del primer puesto antes del 26-dic.
 - [ ] **Revisar el 17 de diciembre en la calculadora de términos y en la web** (instrucción lista para pegar: `instruccion-vscode-17-diciembre.md`).
 - [ ] Aclarar la prueba del Starter: la web dice 90 días y `marca.md` dice 1 mes.

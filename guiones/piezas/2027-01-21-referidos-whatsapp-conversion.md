@@ -1,7 +1,7 @@
-# Referidos de Navidad — WhatsApp de conversión (21 al 25-ene)
+# Referidos de Navidad — WhatsApp de conversión (1 al 5-feb)
 
 Formato: guion corto de WhatsApp. Estado: por aprobar. Lo envía Carol a quienes más procesos cargaron durante la prueba.
-Envío propuesto: **jueves 21 y viernes 22-ene**; recordatorio el lunes 25 en la mañana, solo a quien respondió y no ha pagado.
+Envío propuesto: **lunes 1 y martes 2-feb**; recordatorio el viernes 5 en la mañana, solo a quien respondió y no ha pagado.
 
 ## Mensaje 1
 
@@ -12,7 +12,7 @@ Envío propuesto: **jueves 21 y viernes 22-ene**; recordatorio el lunes 25 en la
 ## Según lo que responda
 
 - **Le sirvió:**
-> Me alegra mucho. Para que le siga llegando igual, por la cantidad de procesos que maneja le alcanza con el plan [PLAN]. Hasta el lunes 25 tiene un 10 % de descuento en el primer mes con el código NAVIDAD10. ¿Le paso el enlace?
+> Me alegra mucho. Para que le siga llegando igual, por la cantidad de procesos que maneja le alcanza con el plan [PLAN]. Hasta el viernes 5 de febrero tiene un 10 % de descuento en el primer mes con el código NAVIDAD10. ¿Le paso el enlace?
 
 - **Tiene dudas con el precio:**
 > Lo entiendo. El precio es por plan, no por radicado, así que no le sube con cada proceso que agregue dentro de su cupo. Si quiere, miramos juntos cuál le conviene.
@@ -25,7 +25,7 @@ Envío propuesto: **jueves 21 y viernes 22-ene**; recordatorio el lunes 25 en la
 
 - **No responde:** no insistir hasta el lunes 25.
 
-## Recordatorio (lunes 25-ene, en la mañana)
+## Recordatorio (viernes 5-feb, en la mañana)
 
 > Dr./Dra. [NOMBRE], le recuerdo que hoy es el último día del 10 % con NAVIDAD10. Si quiere, le ayudo a activarlo por aquí.
 

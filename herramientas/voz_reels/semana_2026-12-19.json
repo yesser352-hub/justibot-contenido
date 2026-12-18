@@ -1,0 +1,101 @@
+[
+  {
+    "nombre": "referidos_lanzamiento",
+    "video": "2026-12/referidos-lanzamiento/referidos_lanzamiento.mp4",
+    "musica": "musica/yourtunes-christmas.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/referidos-lanzamiento/referidos_lanzamiento_voz.mp4",
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 3100,
+        "voz": "¿Sabías que JustiBot tiene plan de referidos?",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2600,
+        "voz": "Y este diciembre viene con regalo para tus colegas.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Con tu código prueban cualquier plan, con todo incluido, gratis hasta el treinta y uno de enero.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "Eso sí: tienen que registrarse a más tardar el seis de enero.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4800,
+        "voz": "¿Y tú? Cuando paguen, ganas el quince por ciento cada mes, mientras sigan siendo clientes.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Y los tres afiliados con más referidos pagos tienen premio.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Entra a la página, toca «Quiero ser afiliado» y comparte tu código.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "¿A qué colega se lo mandas primero? Etiquétalo.",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "referidos_3_pasos",
+    "video": "2026-12/referidos-3-pasos/referidos_3_pasos.mp4",
+    "musica": "musica/yourtunes-upbeat-inspiring-technology-corporate-motivational.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/referidos-3-pasos/referidos_3_pasos_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4300,
+        "voz": "Regala JustiBot a un colega, y gana el quince por ciento. Son tres pasos.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4200,
+        "voz": "Uno: entra a la página, toca «Quiero ser afiliado» y pide tu código.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Dos: compártelo. Tu colega se registra hasta el seis de enero y prueba cualquier plan.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4200,
+        "voz": "Gratis hasta el treinta y uno de enero. Así alcanza a usarlo con los juzgados abiertos.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Tres: cuando tu colega pague, ganas el quince por ciento, cada mes que siga siendo cliente.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Va con todo incluido. Y si al final no paga, no pierde sus procesos.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "¿A qué colega se lo regalas? Etiquétalo.",
+        "cola_ms": 700
+      }
+    ]
+  }
+]

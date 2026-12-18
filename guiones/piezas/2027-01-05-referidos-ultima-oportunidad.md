@@ -15,13 +15,13 @@ Publicación propuesta: **martes 5-ene, 12:15 p. m.** (a las 6:30 p. m. va el ro
 
 - Etiqueta: «EXPEDIENTE · REFERIDOS»
 - Título: «**Mañana es el último día** para registrarse con código.»
-- Texto: «Quien entre hasta el 6 de enero prueba cualquier plan gratis **hasta el 20**, con todo incluido.»
+- Texto: «Quien entre hasta el 6 de enero prueba cualquier plan gratis **hasta el 31**, con todo incluido.»
 - Nota adhesiva: «Los juzgados vuelven el 12: alcanza a probarlo con los despachos abiertos.»
 - Sello: «ÚLTIMO DÍA: 6 ENE» · logo · botón «Pruébalo gratis · www.justibot.com.co»
 
 ## Captions
 
-- Instagram/TikTok: Mañana, 6 de enero, es el último día para registrarse en JustiBot con el código de un colega ⏳ La prueba dura hasta el 20 de enero: cualquier plan, gratis y con todo incluido, también las superintendencias. ¿Eres afiliado? Cuando tu colega pague, ganas el 15 % cada mes, mientras siga siendo cliente. ¿Ya le avisaste? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
+- Instagram/TikTok: Mañana, 6 de enero, es el último día para registrarse en JustiBot con el código de un colega ⏳ La prueba dura hasta el 31 de enero: cualquier plan, gratis y con todo incluido, también las superintendencias. ¿Eres afiliado? Cuando tu colega pague, ganas el 15 % cada mes, mientras siga siendo cliente. ¿Ya le avisaste? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
 - Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/».
 
 ## Datos y fuentes

@@ -16,10 +16,10 @@ Publicación propuesta: **domingo 20-dic, 11:00 a. m.** (IG, TT, FB; Short en YT
 
 1. Portada «EXPEDIENTE · REFERIDOS» · «¿Sabías que JustiBot tiene **plan de referidos**?» — Voz: ¿Sabías que JustiBot tiene plan de referidos?
 2. «Navidad: regalo para tus colegas» — Voz: Y este diciembre viene con regalo para tus colegas.
-3. «Con tu código: **cualquier plan gratis hasta el 20 de enero**» · nota: «Con todo incluido, también las superintendencias» — Voz: Con tu código prueban cualquier plan, con todo incluido, gratis hasta el veinte de enero.
+3. «Con tu código: **cualquier plan gratis hasta el 31 de enero**» · nota: «Con todo incluido, también las superintendencias» — Voz: Con tu código prueban cualquier plan, con todo incluido, gratis hasta el treinta y uno de enero.
 4. «Registro: hasta el **6 de enero**» — Voz: Eso sí: tienen que registrarse a más tardar el seis de enero.
 5. «Tú ganas el **15 %**» · nota: «cada mes, mientras siga siendo cliente» — Voz: ¿Y tú? Cuando paguen, ganas el quince por ciento cada mes, mientras sigan siendo clientes.
-6. «Top 3 de afiliados: **premios y meses gratis**» · nota: «Cuentan los referidos que paguen hasta el 31 de enero» — Voz: Y los tres afiliados con más referidos pagos tienen premio.
+6. «Top 3 de afiliados: **premios y meses gratis**» · nota: «Reglas y fechas en tu panel de afiliado» — Voz: Y los tres afiliados con más referidos pagos tienen premio.
 7. «Botón: Quiero ser afiliado» — Voz: Entra a la página, toca «Quiero ser afiliado» y comparte tu código.
 8. Cierre con logo y botón «Pruébalo gratis · www.justibot.com.co» — Voz: ¿A qué colega se lo mandas primero? Etiquétalo.
 
@@ -30,7 +30,7 @@ Publicación propuesta: **domingo 20-dic, 11:00 a. m.** (IG, TT, FB; Short en YT
 
 ## Captions
 
-- Instagram/TikTok: ¿Sabías que JustiBot tiene plan de referidos? 🎁 El colega que se registre con tu código hasta el 6 de enero prueba cualquier plan gratis hasta el 20 de enero, con todo incluido (también las superintendencias). Cuando pague, ganas el 15 % cada mes, mientras siga siendo cliente. Y hay premios y meses gratis para los 3 afiliados con más referidos que hayan pagado hasta el 31 de enero (mínimo 1; sujeto a verificación). Para tener tu código, entra a la página y toca «Quiero ser afiliado». ¿A qué colega se lo mandas primero? Etiquétalo 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
+- Instagram/TikTok: ¿Sabías que JustiBot tiene plan de referidos? 🎁 El colega que se registre con tu código hasta el 6 de enero prueba cualquier plan gratis hasta el 31 de enero, con todo incluido (también las superintendencias). Cuando pague, ganas el 15 % cada mes, mientras siga siendo cliente. Y hay premios y meses gratis para los 3 afiliados con más referidos que hayan pagado (mínimo 1; sujeto a verificación; reglas y fechas en tu panel de afiliado). Para tener tu código, entra a la página y toca «Quiero ser afiliado». ¿A qué colega se lo mandas primero? Etiquétalo 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
 - Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/».
 - YouTube Short: «Plan de referidos JustiBot: tu colega prueba gratis y tú ganas el 15 % #Shorts»
 

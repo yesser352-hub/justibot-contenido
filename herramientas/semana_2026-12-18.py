@@ -42,11 +42,11 @@ def esc(k, h, nota="", size=116, pre=""):
 LANZ = [
  (3000, A(portada("Referidos", '¿Sabías que JustiBot tiene <span class="hl">plan de referidos?</span>', size=128, sello="", tall=True))),
  (2600, esc("Navidad", 'Este diciembre, <span class="hl">regalo para tus colegas.</span>', size=124)),
- (4600, esc("Con tu código", 'Cualquier plan gratis <span class="hl">hasta el 20 de enero.</span>', "<b>Con todo incluido,</b> también las superintendencias.", 120)),
+ (4600, esc("Con tu código", 'Cualquier plan gratis <span class="hl">hasta el 31 de enero.</span>', "<b>Con todo incluido,</b> también las superintendencias.", 120)),
  None,
  (4800, A(lamina("Tu comisión", '<div class="h" style="font-size:88px">Tú ganas el</div><div class="big" style="font-size:330px;margin-top:20px">15 %</div>'
     '<div class="p" style="font-size:58px">cuando tu colega pague, <span class="hl">cada mes</span> que siga siendo cliente.</div>', tall=True))),
- (4000, esc("Top 3 de afiliados", 'Premios y <span class="hl">meses gratis.</span>', "Cuentan los referidos que paguen hasta el <b>31 de enero.</b>", 128)),
+ (4000, esc("Top 3 de afiliados", 'Premios y <span class="hl">meses gratis.</span>', "Reglas y fechas en tu <b>panel de afiliado.</b>", 128)),
  (4000, A(lamina("Tu código", '<div class="h" style="font-size:96px">Entra a la página y toca:</div>'
     '<div class="cta" style="font-size:54px;padding:40px 60px;margin-top:70px;align-self:flex-start">Quiero ser afiliado</div>'
     '<div class="p" style="font-size:56px;margin-top:70px">Y comparte tu código.</div>', tall=True))),
@@ -54,7 +54,7 @@ LANZ = [
 ]
 LANZ[3] = (3600, A(lamina("Registro", '<div class="h" style="font-size:78px">Se registran hasta el</div>'
     '<div class="big" style="font-size:210px;margin-top:30px">6 de<br>enero</div>'
-    '<div class="p" style="font-size:58px;margin-top:60px">Y les dura <span class="hl">hasta el 20.</span></div>', tall=True)))
+    '<div class="p" style="font-size:58px;margin-top:60px">Y les dura <span class="hl">hasta el 31.</span></div>', tall=True)))
 
 if __name__ == "__main__":
     what = sys.argv[1:] or ["correccion", "lanzamiento"]

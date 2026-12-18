@@ -18,12 +18,12 @@ Publicación propuesta: **lunes 28-dic, 12:15 p. m.** Ese día no hay otra publi
 - Título: «El afiliado número uno se lleva **[REGALO 1.º PUESTO]**.»
 - Podio: «1.º [REGALO 1.º PUESTO] + 1 mes gratis» · «2.º Regalo de JustiBot + 1 mes gratis» · «3.º 15 días gratis»
 - Nota adhesiva, versión A: «Así va la carrera: el primero lleva [DATO DE CAROL] referidos registrados.» · versión B: «La carrera sigue abierta.»
-- Pie: «Cuentan los referidos que paguen hasta el 31 de enero. Mínimo 1. Sujeto a verificación.»
+- Pie: «Mínimo 1 referido que haya pagado. Sujeto a verificación. Reglas y fechas en tu panel de afiliado.»
 - Sello: «REGISTRO: HASTA EL 6 ENE» · logo · botón «Pruébalo gratis · www.justibot.com.co»
 
 ## Captions
 
-- Instagram/TikTok: Ya hay premio para el afiliado número uno 🏆 [REGALO 1.º PUESTO] y 1 mes gratis. El segundo se lleva un regalo de JustiBot y 1 mes gratis; el tercero, 15 días gratis. Cuentan los referidos que se registren con tu código hasta el 6 de enero y paguen hasta el 31 de enero (mínimo 1; sujeto a verificación). ¿Todavía no tienes código? Entra a la página y toca «Quiero ser afiliado». ¿Vas por el primer puesto? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
+- Instagram/TikTok: Ya hay premio para el afiliado número uno 🏆 [REGALO 1.º PUESTO] y 1 mes gratis. El segundo se lleva un regalo de JustiBot y 1 mes gratis; el tercero, 15 días gratis. Cuentan los referidos que se registren con tu código hasta el 6 de enero y luego paguen (mínimo 1; sujeto a verificación; reglas y fechas en tu panel de afiliado). ¿Todavía no tienes código? Entra a la página y toca «Quiero ser afiliado». ¿Vas por el primer puesto? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
 - Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/».
 
 ## Datos y fuentes
