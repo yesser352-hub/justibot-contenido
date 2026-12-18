@@ -15,7 +15,7 @@ Envío propuesto: **lunes 21-dic, 10:00 a. m.**, con el código de la campaña y
 >
 > La extendimos hasta esa fecha por la vacancia: los juzgados vuelven el martes 12 de enero, y así alcanza a ver una semana de reportes con los despachos abiertos.
 >
-> Para activarla, entre a su cuenta y elija el plan: [ENLACE PARA ACTIVAR]
+> Tiene hasta el **6 de enero** para activarla: entre a su cuenta y elija el plan: [ENLACE PARA ACTIVAR]
 >
 > Si paga su plan hasta el 25 de enero, tiene un 10 % de descuento en el primer mes con el código **NAVIDAD10**. Si decide no seguir, su cuenta vuelve a Starter y no pierde sus procesos.
 >
@@ -30,5 +30,5 @@ Envío propuesto: **lunes 21-dic, 10:00 a. m.**, con el código de la campaña y
 ## Datos y fuentes
 
 - Mecánica, NAVIDAD10 y regreso a Starter: pedido final de Carol del 17-dic.
-- **Carol confirma:** ¿estos usuarios también tienen plazo hasta el 6-ene para activar la prueba? El pedido no lo dice y el correo no lo menciona.
+- Plazo para activar hasta el 6-ene: confirmado por Carol el 18-dic.
 - Enviarlo solo a quienes aceptaron recibir correos de JustiBot.

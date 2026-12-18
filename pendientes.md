@@ -12,7 +12,7 @@ Rescatado del tablero viejo y del resumen del 13-nov-2026. Los de contenido vive
 - [ ] Código: probar el enlace de referido de punta a punta (afiliado de prueba, ventana privada, ver los 10 días del Municipal).
 - [ ] **Campaña de referidos (antes del domingo 20-dic):** dejar en línea la mecánica final (registro hasta el 6-ene, prueba hasta el 20-ene, NAVIDAD10; ver `marca.md` y el tablero) y
       montar los correos automáticos. Avisar cuando esté activa. Definir el regalo del primer puesto antes del 26-dic.
-- [ ] **Revisar el 17 de diciembre en la calculadora de términos y en la web** (detalle en `guiones/piezas/2026-12-14-tabla-vencimientos-antes-de-vacancia.md`).
+- [ ] **Revisar el 17 de diciembre en la calculadora de términos y en la web** (instrucción lista para pegar: `instruccion-vscode-17-diciembre.md`).
 - [ ] Aclarar la prueba del Starter: la web dice 90 días y `marca.md` dice 1 mes.
 - [ ] Conectar Google Analytics (GA4 G-PJ9LZYFDRN) para ver registros y pagos en el Centro de mando. 14-dic: Carol no ha podido conectarlo; necesita ayuda paso a paso.
 - [ ] Del plan SEO: quitar API y webhooks de las landings y corregir las promesas falsas («sin ruido», «tiempo real»).

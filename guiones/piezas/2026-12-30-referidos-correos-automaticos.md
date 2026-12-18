@@ -67,7 +67,7 @@ La plataforma completa [NOMBRE], [PLAN], [ENLACE AL PANEL] y [ENLACE A PLANES]. 
 >
 > Si quiere que su reporte siga igual, active su plan aquí: [ENLACE A PLANES]. Los precios van por plan, no por radicado, y con **NAVIDAD10** tiene un 10 % de descuento en el primer mes.
 >
-> Si no contrata, su cuenta vuelve al plan Starter y no pierde sus procesos.
+> No hay cobros automáticos: si no contrata, su cuenta vuelve al plan Starter y no pierde sus procesos.
 >
 > Si no sabe cuál plan le conviene, cuéntenos cuántos procesos lleva y le ayudamos a escoger: soporte@justibot.com.co
 >
@@ -90,6 +90,5 @@ La plataforma completa [NOMBRE], [PLAN], [ENLACE AL PANEL] y [ENLACE A PLANES]. 
 ## Datos y fuentes
 
 - Fechas, NAVIDAD10, regreso a Starter: pedido final de Carol del 17-dic. Las fechas caen en el día de la semana indicado y faltan 7 y 2 días al 20-ene (comprobado).
-- **Carol confirma:** 1) NAVIDAD10 ya funciona el 13-ene (el pedido solo lo nombra en el correo del 21; si no, se quita de los correos 3 y 4);
-  2) al terminar no hay cobro automático.
+- Confirmado por Carol el 18-dic: NAVIDAD10 funciona desde el 13-ene y no hay cobro automático al terminar la prueba.
 - Importar Excel, reporte diario y precio por plan: `marca.md`. El tope del Starter no se menciona.

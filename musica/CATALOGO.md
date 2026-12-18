@@ -61,3 +61,5 @@ Regla: no repetir la misma canción en dos piezas seguidas.
 - 2026-12-17 TikTok Traductor de la Rama ep. 3 (carrusel) → ikoliks-children-ukulele-upbeat-positive-pop-rock
 - 2026-12-19 Vacaciones con el portátil (reel) → kontraa-water-afro-pop-music
 - 2026-12-24 TikTok Sin novedad, doctor ep. 4 (carrusel) → zephiramusic-lofi-christmas
+- 2026-12-18 TikTok Corrección 17 de diciembre → yourtunes-minimal-corporate
+- 2026-12-20 Referidos, lanzamiento → yourtunes-christmas

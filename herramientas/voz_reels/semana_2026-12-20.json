@@ -1,0 +1,53 @@
+[
+  {
+    "nombre": "referidos_lanzamiento",
+    "video": "2026-12/referidos-lanzamiento/referidos_lanzamiento.mp4",
+    "musica": "musica/yourtunes-christmas.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/referidos-lanzamiento/referidos_lanzamiento_voz.mp4",
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 3100,
+        "voz": "¿Sabías que JustiBot tiene plan de referidos?",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2600,
+        "voz": "Y este diciembre viene con regalo para tus colegas.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Con tu código prueban cualquier plan, con todo incluido, gratis hasta el veinte de enero.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "Eso sí: tienen que registrarse a más tardar el seis de enero.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4800,
+        "voz": "¿Y tú? Cuando paguen, ganas el quince por ciento cada mes, mientras sigan siendo clientes.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Y los tres afiliados con más referidos pagos tienen premio.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Entra a la página, toca «Quiero ser afiliado» y comparte tu código.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "¿A qué colega se lo mandas primero? Etiquétalo.",
+        "cola_ms": 700
+      }
+    ]
+  }
+]

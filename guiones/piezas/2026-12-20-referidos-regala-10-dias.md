@@ -18,7 +18,7 @@ Publicación propuesta: **domingo 20-dic, 11:00 a. m.** (IG, TT, FB; Short en YT
 2. «Navidad: regalo para tus colegas» — Voz: Y este diciembre viene con regalo para tus colegas.
 3. «Con tu código: **cualquier plan gratis hasta el 20 de enero**» · nota: «Con todo incluido, también las superintendencias» — Voz: Con tu código prueban cualquier plan, con todo incluido, gratis hasta el veinte de enero.
 4. «Registro: hasta el **6 de enero**» — Voz: Eso sí: tienen que registrarse a más tardar el seis de enero.
-5. «Tú ganas el **15 %**» · nota: «cada mes, mientras siga siendo cliente» — Voz: ¿Y tú? Cuando tu colega pague, ganas el quince por ciento, cada mes que siga siendo cliente.
+5. «Tú ganas el **15 %**» · nota: «cada mes, mientras siga siendo cliente» — Voz: ¿Y tú? Cuando paguen, ganas el quince por ciento cada mes, mientras sigan siendo clientes.
 6. «Top 3 de afiliados: **premios y meses gratis**» · nota: «Cuentan los referidos que paguen hasta el 31 de enero» — Voz: Y los tres afiliados con más referidos pagos tienen premio.
 7. «Botón: Quiero ser afiliado» — Voz: Entra a la página, toca «Quiero ser afiliado» y comparte tu código.
 8. Cierre con logo y botón «Pruébalo gratis · www.justibot.com.co» — Voz: ¿A qué colega se lo mandas primero? Etiquétalo.
