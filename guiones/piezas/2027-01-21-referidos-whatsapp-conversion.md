@@ -23,7 +23,7 @@ Envío propuesto: **lunes 1 y martes 2-feb**; recordatorio el viernes 5 en la ma
 - **No quiere seguir:**
 > No hay problema. Su cuenta queda en el plan Starter y sus procesos siguen ahí. Y si a algún colega le sirve, puede hacerse afiliado y recibir el 15 % cuando pague.
 
-- **No responde:** no insistir hasta el lunes 25.
+- **No responde:** no insistir hasta el viernes 5-feb.
 
 ## Recordatorio (viernes 5-feb, en la mañana)
 

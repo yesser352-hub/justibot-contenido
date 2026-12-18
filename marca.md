@@ -64,9 +64,9 @@ carruseles, posts, portadas de reels de marca e historias. Código: `herramienta
 - Que el reporte se puede reenviar al cliente: no se puede, trae procesos de varios clientes.
 - API, webhooks, cobros por radicado, "tiempo real", "oficial", "nunca más se te vence un término".
 - Cupones o descuentos: no existen, salvo NAVIDAD10 dentro de esta campaña. Fuera de ella, el código de afiliado da comisión y el referido recibe 10 días gratis del plan Municipal.
-  **Campaña de Navidad (pedido final de Carol, 17-dic-2026; tablero https://claude.ai/artifact/RnDiimUnrAuuQKcjEw1fCG):** registro con código del 20-dic al 6-ene-2027; prueba de
-  cualquier plan, completo y con superintendencias, hasta el **31-ene** (cambio de Carol, 18-dic; antes 20-ene). También la activan Starter y vencidos con al menos 1 proceso (plazo: 6-ene). NAVIDAD10: 10 % en el primer mes, si paga hasta el 5-feb (propuesto, por confirmar). Sin cobro automático al terminar (Carol, 18-dic).
-  Afiliado: 15 % cada mes mientras el referido pague. Premios para los 3 afiliados con más referidos que hayan pagado hasta el 11-feb (propuesto, por confirmar; en las piezas no se dice la fecha) (mínimo 1, sujetos a verificación): 1.º regalo físico + 1 mes;
+  **Campaña de Navidad (pedido final de Carol, 17-dic-2026; tablero https://claude.ai/artifact/RnDiimUnrAuuQKcjEw1fCG):** registro con código del 20-dic al 15-ene-2027; prueba de
+  cualquier plan, completo y con superintendencias, hasta el **31-ene** (cambio de Carol, 18-dic; antes 20-ene). También la activan Starter y vencidos con al menos 1 proceso (plazo: 15-ene). NAVIDAD10: 10 % en el primer mes, si paga hasta el 5-feb (confirmado por Carol, 18-dic). Sin cobro automático al terminar (Carol, 18-dic).
+  Afiliado: 15 % cada mes mientras el referido pague. Premios para los 3 afiliados con más referidos que hayan pagado hasta el 11-feb (confirmado por Carol, 18-dic; en las piezas no se dice la fecha) (mínimo 1, sujetos a verificación): 1.º regalo físico + 1 mes;
   2.º regalo pequeño + 1 mes; 3.º 15 días. El regalo físico no se cuenta antes del 28-dic. Si no paga, vuelve a Starter sin perder procesos.
   No se publica hasta que Carol confirme que el código ya está en línea.
 - Fiscalía y Policía: no destacarlos solos hasta aclarar qué se consulta y con qué alcance.

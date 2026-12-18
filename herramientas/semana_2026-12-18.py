@@ -53,7 +53,7 @@ LANZ = [
  (4000, A(cierre("Cierre", '¿A qué colega se lo mandas primero? <span class="hl">Etiquétalo.</span>', sello="", tall=True, frase_size=100))),
 ]
 LANZ[3] = (3600, A(lamina("Registro", '<div class="h" style="font-size:78px">Se registran hasta el</div>'
-    '<div class="big" style="font-size:210px;margin-top:30px">6 de<br>enero</div>'
+    '<div class="big" style="font-size:210px;margin-top:30px">15 de<br>enero</div>'
     '<div class="p" style="font-size:58px;margin-top:60px">Y les dura <span class="hl">hasta el 31.</span></div>', tall=True)))
 
 if __name__ == "__main__":

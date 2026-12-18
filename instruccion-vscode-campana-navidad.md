@@ -7,13 +7,14 @@ Soy Carol. Quiero probar hoy (viernes 18-dic-2026) la campaña de punta a punta,
 | Dato | Valor |
 |---|---|
 | Inicio para todos | 20-dic-2026, 12:00 a. m. |
-| Registro con código y activación de la prueba | hasta el 6-ene-2027, 11:59 p. m. (no cambia) |
+| Registro con código y activación de la prueba | hasta el 15-ene-2027, 11:59 p. m. (antes 6-ene) |
 | **Fin de la prueba gratis** | **31-ene-2027, 11:59 p. m.** (antes 20-ene) |
 | NAVIDAD10 (10 % en el primer mes) | hasta el 5-feb-2027, 11:59 p. m. (antes 25-ene) |
 | Pagos que cuentan para el ranking | hasta el 11-feb-2027, 11:59 p. m. (antes 31-ene) |
 
 - Las dos últimas se corren porque, si la prueba termina el 31, casi nadie habrá pagado antes de esa fecha.
-- Busca las fechas viejas en todo el proyecto (banner, página para elegir plan, panel de afiliados, texto de WhatsApp, «Premios y reglas del ranking», correos, administración y pruebas automáticas) y cámbialas. Ninguna pantalla debe decir todavía «20 de enero» ni «25 de enero».
+- Busca las fechas viejas en todo el proyecto (banner, página para elegir plan, panel de afiliados, texto de WhatsApp, «Premios y reglas del ranking», correos, administración y pruebas automáticas) y cámbialas. Ninguna pantalla de la campaña debe decir todavía «6 de enero», «20 de enero» ni «25 de enero».
+- **Aviso pequeño en el registro:** revisa si la página de registro ya le dice a quien llega con el código de un afiliado que esa persona puede ganar algo. Si ya está, muéstrame el texto y no lo repitas. Si no está, agrega debajo del botón de registro, en letra pequeña pero legible: «Quien te invitó puede recibir un beneficio si contratas.» Solo aparece cuando hay código de afiliado.
 
 ## Parte 2. Modo de prueba, solo para mis cuentas
 
@@ -21,7 +22,7 @@ Necesito ver la campaña hoy como si ya hubiera empezado, pero solo en las cuent
 
 1. En la campaña del admin, agrega «Modo de prueba» y una lista de correos autorizados. Para esos correos la campaña está activa desde ya. Para todos los demás, nada cambia hasta el 20-dic a las 12:00 a. m.
 2. El registro de una cuenta nueva con mi código también debe funcionar en modo de prueba si su correo está en la lista. Antes de escribir el correo, la página no sabe quién es: dame un enlace privado para ver la franja azul y el registro sin que lo vea nadie más.
-3. Para esas cuentas, una «fecha simulada» que me deje revisar qué pasa el 6-ene, el 25-ene, el 29-ene y el 1-feb, incluidos los correos de cada día. No cambies el reloj del servidor ni afectes a otros usuarios.
+3. Para esas cuentas, una «fecha simulada» que me deje revisar qué pasa el 15-ene, el 25-ene, el 29-ene y el 1-feb, incluidos los correos de cada día. No cambies el reloj del servidor ni afectes a otros usuarios.
 4. Todo lo que hagan esas cuentas queda marcado como prueba: no suma en ranking, premios, comisiones, «Activos (pago)» ni estadísticas.
 5. **No se envía ningún correo a usuarios reales.** «Lanzar el correo único» en modo de prueba llega solo a la lista autorizada.
 6. No hagas cobros reales. Para probar el pago usa el ambiente de pruebas de la pasarela; si no existe, simúlalo y dime qué parte no se pudo probar de verdad.
@@ -32,7 +33,7 @@ Si algo de esto no se puede hacer hoy sin arriesgar la producción, no lo fuerce
 
 Primero córrelo tú con cuentas de prueba. Después dame los enlaces y datos para repetirlo yo en el celular y en el computador.
 
-1. Entro con el enlace de un afiliado: veo la franja con los días que faltan.
+1. Entro con el enlace de un afiliado: veo la franja con los días que faltan y, debajo del botón de registro, el aviso pequeño. Sin código, el aviso no aparece.
 2. Me registro y llego a «Prueba cualquier plan gratis».
 3. Activo Tribunal: queda hasta el **31 de enero**, con superintendencias incluidas, y llega el correo de bienvenida.
 4. Cargo un proceso: aparece en la cuenta y entra en el reporte diario.
@@ -41,7 +42,7 @@ Primero córrelo tú con cuentas de prueba. Después dame los enlaces y datos pa
 7. Pido ser afiliado: quedo aprobado de inmediato, con mi código, el botón de WhatsApp y las reglas del ranking.
 8. El afiliado ve a su referido. Cuando el referido paga (pago de prueba), se calcula el 15 %.
 9. NAVIDAD10 descuenta 10 % solo en el primer mes.
-10. Después del 6-ene (fecha simulada) ya no se puede registrar nadie con el beneficio.
+10. Después del 15-ene (fecha simulada) ya no se puede registrar nadie con el beneficio.
 11. El 1-feb (fecha simulada), quien no pagó vuelve a Starter y conserva sus procesos, sin ningún cobro automático. Quien pagó sigue en su plan.
 12. Llegan los 6 correos, con la plantilla actual de JustiBot.
 
@@ -90,6 +91,8 @@ El equipo de JustiBot
 
 P. D.: ¿sabía que usted también puede ganar el 15 % recomendando JustiBot? Toque «Quiero ser afiliado» en su cuenta.
 
+**Condición:** desde el 12-ene-2027 no incluyas el párrafo «Un detalle de la temporada…», porque los juzgados ya habrán vuelto.
+
 ---
 
 ### Correo 2
@@ -104,12 +107,12 @@ Ya recibió sus primeros reportes de JustiBot. Si le están sirviendo, quizá ta
 
 Puede hacerse afiliado desde hoy, aunque esté en prueba: toque «Quiero ser afiliado» y comparta su código. Cuando un colega pague su plan, usted recibe el 15 % cada mes, mientras siga siendo cliente.
 
-Si sus colegas se registran hasta el 6 de enero, también prueban cualquier plan gratis hasta el 31.
+Si sus colegas se registran hasta el 15 de enero, también prueban cualquier plan gratis hasta el 31.
 
 Un saludo,
 El equipo de JustiBot
 
-**Condición:** desde el 7-ene-2027 no incluyas el párrafo «Si sus colegas se registran hasta el 6 de enero…».
+**Condición:** desde el 16-ene-2027 no incluyas el párrafo «Si sus colegas se registran hasta el 15 de enero…».
 
 ---
 
@@ -184,7 +187,7 @@ Usted ya tiene procesos cargados en JustiBot. Este diciembre puede probar **cual
 
 La extendimos hasta esa fecha por la vacancia: los juzgados vuelven el martes 12 de enero, y así alcanza a ver casi tres semanas de reportes con los despachos abiertos.
 
-Tiene hasta el **6 de enero** para activarla: entre a su cuenta y elija el plan: [ENLACE PARA ACTIVAR]
+Tiene hasta el **15 de enero** para activarla: entre a su cuenta y elija el plan: [ENLACE PARA ACTIVAR]
 
 Si paga su plan hasta el 5 de febrero, tiene un 10 % de descuento en el primer mes con el código **NAVIDAD10**. Si decide no seguir, su cuenta vuelve a Starter y no pierde sus procesos.
 
@@ -202,4 +205,4 @@ JustiBot
 
 Cambia [CÓDIGO] y la dirección por el enlace propio del afiliado:
 
-Colega, yo reviso mis procesos con JustiBot: me llega un reporte al correo todos los días, haya o no novedades. Si te registras con mi código [CÓDIGO] hasta el 6 de enero, pruebas cualquier plan gratis hasta el 31 de enero: www.justibot.com.co
+Colega, yo reviso mis procesos con JustiBot: me llega un reporte al correo todos los días, haya o no novedades. Si te registras con mi código [CÓDIGO] hasta el 15 de enero, pruebas cualquier plan gratis hasta el 31 de enero: www.justibot.com.co

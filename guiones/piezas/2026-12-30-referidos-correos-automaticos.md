@@ -31,6 +31,8 @@ La plataforma completa [NOMBRE], [PLAN], [ENLACE AL PANEL] y [ENLACE A PLANES]. 
 >
 > P. D.: ¿sabía que usted también puede ganar el 15 % recomendando JustiBot? Toque «Quiero ser afiliado» en su cuenta.
 
+**Del 12-ene en adelante** se quita el párrafo «Un detalle de la temporada…».
+
 ## 2. Invitación a ser afiliado (3 días después de cargar el primer proceso)
 
 > Dr./Dra. [NOMBRE]:
@@ -39,12 +41,12 @@ La plataforma completa [NOMBRE], [PLAN], [ENLACE AL PANEL] y [ENLACE A PLANES]. 
 >
 > Puede hacerse afiliado desde hoy, aunque esté en prueba: toque «Quiero ser afiliado» y comparta su código. Cuando un colega pague su plan, usted recibe el 15 % cada mes, mientras siga siendo cliente.
 >
-> Si sus colegas se registran hasta el 6 de enero, también prueban cualquier plan gratis hasta el 31.
+> Si sus colegas se registran hasta el 15 de enero, también prueban cualquier plan gratis hasta el 31.
 >
 > Un saludo,
 > El equipo de JustiBot
 
-**Del 7-ene en adelante** se quita el último párrafo («Si sus colegas se registran hasta el 6…»).
+**Del 16-ene en adelante** se quita el último párrafo («Si sus colegas se registran hasta el 15…»).
 
 ## 3. Lunes 25-ene — «Le quedan 6 días»
 

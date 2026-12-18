@@ -2,7 +2,7 @@
 Textos de los guiones aprobados en guiones/piezas/:
   correo     · lun 21 · El correo de los juzgados también entra en vacancia (carrusel 6)
   pasos      · mié 23 · Referidos: cómo funciona en 3 pasos (carrusel 6)
-  historias  · 23-dic, 30-dic y 4-ene · cuenta regresiva de referidos (3)
+  historias  · 1-ene, 8-ene y 13-ene · cuenta regresiva de referidos (3)
   carta      · mié 23 · Carta al Niño Dios (post 1 + reel TikTok con voz)
   objecion   · vie 25 · Objeción ep. 4 (reel con voz)
   cerebro    · dom 27 · Tu cerebro en vacancia (reel con voz)
@@ -43,7 +43,7 @@ PASOS = [
  portada("Referidos", f'Regala JustiBot hasta el 31 de enero. {hl("Y gana el 15 %.")}', folio=(1, M), size=116),
  lamina("Folio 2 · Paso 1", '<div class="big">1</div>' + H(f'{hl("Pide tu código.")}', 104, 30) + P("Entra a www.justibot.com.co y toca «Quiero ser afiliado».", 52), folio=(2, M)),
  lamina("Folio 3 · Paso 2", '<div class="big">2</div>' + H(f'{hl("Compártelo.")}', 104, 30)
-        + P("Tu colega se registra con tu código hasta el 6 de enero y prueba cualquier plan gratis hasta el 31.", 48, 40)
+        + P("Tu colega se registra con tu código hasta el 15 de enero y prueba cualquier plan gratis hasta el 31.", 48, 40)
         + N("¿Por qué el 31? Los juzgados vuelven el 12.", 44, 46), folio=(3, M)),
  lamina("Folio 4 · Paso 3", '<div class="big">3</div>' + H(f'{hl("Gana el 15 %.")}', 104, 30) + P("Cuando tu colega pague, cada mes que siga siendo cliente.", 54), folio=(4, M)),
  lamina("Folio 5 · Letra grande", '<div style="margin-top:30px">' + "".join(
@@ -58,9 +58,9 @@ def hist(k, t, x):
     h = historia("Referidos · " + k, t, x + PIE, size=92, sticker="")
     return h.replace('<div class="kicker">', f'<img class="logo" src="{LOGO}" style="width:260px;margin-bottom:40px"><div class="kicker">', 1)
 HISTORIAS = [
- hist("Faltan 2 semanas", f'Tu colega tiene {hl("hasta el 6 de enero")} para registrarse con tu código.', "Prueba cualquier plan gratis hasta el 31."),
- hist("Falta 1 semana", f'¿Ya compartiste tu código? El registro va {hl("hasta el 6 de enero.")}', "Cuando tu colega pague, ganas el 15 %."),
- hist("Faltan 2 días", f'El miércoles 6 es el {hl("último día para registrarse")} con código.', "La prueba gratis dura hasta el 31."),
+ hist("Faltan 2 semanas", f'Tu colega tiene {hl("hasta el 15 de enero")} para registrarse con tu código.', "Prueba cualquier plan gratis hasta el 31."),
+ hist("Falta 1 semana", f'¿Ya compartiste tu código? El registro va {hl("hasta el 15 de enero.")}', "Cuando tu colega pague, ganas el 15 %."),
+ hist("Faltan 2 días", f'El viernes 15 es el {hl("último día para registrarse")} con código.', "La prueba gratis dura hasta el 31."),
 ]
 
 # ---------- Carta al Niño Dios ----------
@@ -117,7 +117,7 @@ PASOS_REEL = [
  (4200, A(lamina("Paso 1", '<div class="big" style="font-size:330px;margin-top:0">1</div>' + H(hl("Pide tu código."), 120, 40)
     + '<div class="cta" style="font-size:54px;padding:38px 58px;margin-top:60px;align-self:flex-start">Quiero ser afiliado</div>', tall=True))),
  (4600, A(lamina("Paso 2", '<div class="big" style="font-size:330px;margin-top:0">2</div>' + H(hl("Compártelo."), 120, 40)
-    + P("Tu colega se registra hasta el 6 de enero y prueba cualquier plan gratis.", 60), tall=True))),
+    + P("Tu colega se registra hasta el 15 de enero y prueba cualquier plan gratis.", 60), tall=True))),
  (4200, A(lamina("Su prueba", H("Gratis hasta el", 92, 0) + '<div class="big" style="font-size:230px;margin-top:30px">31 de<br>enero</div>'
     + N("Los juzgados vuelven el 12.", 56, 70), tall=True))),
  (4600, A(lamina("Paso 3", '<div class="big" style="font-size:330px;margin-top:0">3</div>' + H(hl("Gana el 15 %."), 120, 40)
