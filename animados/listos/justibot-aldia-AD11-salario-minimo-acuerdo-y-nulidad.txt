@@ -1,0 +1,10 @@
+JUSTIBOT AL DÍA AD11 | Salario mínimo 2027: hubo acuerdo. ¿Y un decreto del mínimo se puede caer?
+Video vertical 1080x1920, 77,5 s, subtítulos incrustados, -14 LUFS. Render en el PC de Carol el 18-dic-2026.
+
+DE QUÉ TRATA
+Acuerdo del 15-dic-2026: el mínimo de 2027 sube 10,1 % ($1.927.746). En 2017 el Consejo de Estado anuló el decreto del mínimo de 2016 por
+motivación insuficiente, con efectos hacia el futuro. En 2026 suspendió en febrero el decreto del año y en julio revocó la suspensión.
+Al 18-dic no se encontró expedido el decreto del mínimo 2027 (Actualícese: «quedarán oficializados mediante el decreto»): el video no lo menciona.
+
+Guion y fuentes: guiones/aldia/AD11-salario-minimo-acuerdo-y-nulidad.md y .json.
+Proyecto: repositorio Justibot, rama videos/aldia, episodio AD11.
