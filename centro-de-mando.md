@@ -51,3 +51,7 @@ tenía cargados los datos de antes de cambiar los borradores (Metricool cambia e
 
 El `aprobado: true` del guion no vale para el diseño. El botón «Aprobar» solo sale con `estado: "por aprobar"`: al terminar un diseño hay que
 crear los borradores en Metricool y dejar la pieza en `aprobado: false`, `estado: "por aprobar"` y con sus `uuids`. Una pieza «diseñada» no tiene botón.
+
+**18-dic-2026, causa de las piezas que quedan en «aprobado» sin programar:** la página usa la lista de Metricool que cargó al abrirse. Si un agente crea los borradores
+después, al aprobar no los encuentra, no avisa y la pieza queda en `aprobado`. Mientras no se corrija `approve()` (volver a leer Metricool antes de programar),
+hay que recargar la página antes de aprobar, y cada sesión revisa en Metricool las piezas en `aprobado`.
