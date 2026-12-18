@@ -109,3 +109,8 @@ carruseles, posts, portadas de reels de marca e historias. Código: `herramienta
 Instagram justibot.notifier · TikTok justibot_oficial · Facebook página 1229850563547585 ·
 YouTube canal UCbw1mUd6ZSShYTGXsbCSj1g · Metricool marca "justibot.notifier", blogId 6544004, America/Bogota ·
 Web https://www.justibot.com.co/ · Soporte soporte@justibot.com.co.
+
+## Horario de mensajes comerciales (Ley 2300 de 2023, arts. 3 y 5)
+
+- Correos, WhatsApp y SMS comerciales: lunes a viernes 7 a. m. a 7 p. m., sábados 8 a. m. a 3 p. m. **Nunca domingos ni festivos.** Máximo un contacto al día. Solo a quien aceptó recibirlos.
+  Fuente: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=213990 (leída el 18-dic-2026; confirmar el alcance con la abogada que revisa las bases).
