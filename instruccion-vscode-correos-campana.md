@@ -9,7 +9,9 @@ Reglas:
 4. Si tus disparadores o tus plantillas no coinciden con esta lista (falta una, sobra una, otra fecha), no inventes texto: dile a Carol cuál es la diferencia.
 5. Comprueba que los correos 3, 4 y 5 no le lleguen a quien ya pagó, y que el correo 6 salga solo a quienes aceptaron promociones.
 6. La prueba termina el 20-ene-2027. Esa fecha ya está dicha en los videos y en estos textos: no la cambies.
-7. Al terminar, envía los 6 correos a la cuenta de prueba de Carol y muéstrale los asuntos.
+7. **Diseño:** los 6 correos usan la misma plantilla base de los correos actuales de JustiBot (logo, colores, botones y pie de página). No crees un diseño nuevo ni los envíes como texto plano: aquí solo cambia el contenido. Los enlaces principales van como el botón de esa plantilla. Si las plantillas de la campaña no heredan la base, corrígelo y dile a Carol qué archivo base usaste.
+8. El correo 6 es promocional: conserva el enlace para dejar de recibir promociones.
+9. Al terminar, envía los 6 correos a la cuenta de prueba de Carol, para que los vea en el celular y en el computador.
 
 ---
 
