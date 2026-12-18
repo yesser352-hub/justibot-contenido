@@ -28,3 +28,7 @@ Publicación propuesta: **miércoles 23-dic, 12:15 p. m.** (a las 6:30 p. m. va 
 
 - Instagram/TikTok: Regalar JustiBot toma 3 pasos 🎁 1. Entra a la página y toca «Quiero ser afiliado». 2. Comparte tu código: tu colega se registra hasta el 6 de enero y prueba cualquier plan gratis hasta el 20, con todo incluido. 3. Cuando pague, ganas el 15 % cada mes, mientras siga siendo cliente. Además, hay premios para los 3 afiliados con más referidos que hayan pagado hasta el 31 de enero (mínimo 1; sujeto a verificación). ¿A qué colega se lo regalas? Etiquétalo 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
 - Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/».
+
+## Versión final: reel con voz (cambio de Carol, 18-dic)
+
+Narración en `herramientas/voz_reels/semana_2026-12-23.json` (7 escenas, mismos datos). Reemplaza al carrusel en todas las redes; Short el jueves 24.

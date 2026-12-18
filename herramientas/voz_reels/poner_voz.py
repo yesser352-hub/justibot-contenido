@@ -8,10 +8,45 @@ El .json trae, por reel: el video sin voz (de este repo), las escenas con su dur
 la canción y el archivo de salida. Por cada escena genera la voz, la pone al inicio de la escena y, si la frase dura
 más que la escena, congela el último fotograma lo necesario (nada se corta). La música queda de fondo, debajo de la voz.
 """
-import json, subprocess, sys, os, pathlib, shutil, math
+import json, subprocess, sys, os, pathlib, shutil, math, urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 VOZ = "es-CO-GonzaloNeural"
+# Voz propia en VoiceStudio (programa abierto en el mismo PC). En el .json del reel: "voz": "yesser" (parte del nombre de la voz guardada).
+# Si VoiceStudio no está abierto, no tiene esa voz o falla, TODO el reel se hace con Gonzalo (nunca se mezclan voces).
+VS = os.environ.get("VOICESTUDIO_URL", "http://127.0.0.1:3900")
+
+def vs_buscar(nombre):
+    """Devuelve el id de la voz guardada en VoiceStudio cuyo nombre contiene `nombre`, o None."""
+    try:
+        with urllib.request.urlopen(VS + "/v1/audio/voices", timeout=15) as r:
+            datos = json.load(r)
+    except Exception as e:
+        print("  VoiceStudio no responde:", e); return None
+    encontrados = []
+    def ver(x):
+        if isinstance(x, dict):
+            ident = next((x[k] for k in ("id", "voice_id", "profile_id", "voice") if isinstance(x.get(k), str)), None)
+            rotulo = " ".join(str(x.get(k, "")) for k in ("name", "display_name", "title", "label", "id", "voice_id"))
+            if ident and nombre.lower() in rotulo.lower(): encontrados.append(ident)
+            for v in x.values(): ver(v)
+        elif isinstance(x, list):
+            for v in x: ver(v)
+        elif isinstance(x, str) and nombre.lower() == x.lower(): encontrados.append(x)
+    ver(datos)
+    if not encontrados: print(f"  VoiceStudio está abierto, pero no encontré la voz «{nombre}»")
+    return encontrados[0] if encontrados else None
+
+def vs_tts(texto, salida, voz, velocidad):
+    cuerpo = json.dumps({"model": "tts-1", "voice": voz, "input": texto, "response_format": "wav"}).encode()
+    pet = urllib.request.Request(VS + "/v1/audio/speech", data=cuerpo, headers={"Content-Type": "application/json"})
+    crudo = salida.with_suffix(".crudo.wav")
+    with urllib.request.urlopen(pet, timeout=600) as r: crudo.write_bytes(r.read())
+    # recorta silencios de los extremos y acelera sin cambiar el tono
+    corte = "silenceremove=start_periods=1:start_threshold=-45dB"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(crudo), "-af",
+                    f"{corte},areverse,{corte},areverse,atempo={velocidad}", "-ar", "24000", "-ac", "1", str(salida)], check=True)
+    if not 0.4 < dur(salida) < 25: raise RuntimeError(f"audio con duración rara ({dur(salida):.1f} s)")
 
 def dur(f):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(f)]).decode().strip())
@@ -35,11 +70,22 @@ def reel(cfg, prueba):
     tmp = ROOT / "herramientas" / "out" / f"_voz_{nombre}"; shutil.rmtree(tmp, ignore_errors=True); tmp.mkdir(parents=True)
     video = ROOT / cfg["video"]; salida = ROOT / cfg["salida"]
     rate = cfg.get("rate", "+6%"); lead = cfg.get("lead_ms", 150) / 1000
+    propia = {}
+    if cfg.get("voz") and not prueba:
+        ident = vs_buscar(cfg["voz"])
+        if ident:
+            try:
+                for i, esc in enumerate(cfg["escenas"]):
+                    f = tmp / f"p{i:02d}.wav"; vs_tts(esc["voz"], f, ident, cfg.get("velocidad", 1.0)); propia[i] = f
+            except Exception as e:
+                print("  VoiceStudio falló:", e); propia = {}
+    print("  VOZ USADA:", cfg["voz"] + " (VoiceStudio)" if propia else "Gonzalo")
     t0 = 0.0; vf = []; voces = []; inicio_nuevo = 0.0
     for i, esc in enumerate(cfg["escenas"]):
         slot = esc["ms"] / 1000
         a, b = t0, t0 + slot; t0 = b
-        clip = tmp / f"v{i:02d}.mp3"; tts(esc["voz"], clip, rate, prueba)
+        if propia: clip = propia[i]
+        else: clip = tmp / f"v{i:02d}.mp3"; tts(esc["voz"], clip, rate, prueba)
         dclip = dur(clip)
         cola = esc.get("cola_ms", 350) / 1000
         extra = max(0.0, lead + dclip + cola - slot)

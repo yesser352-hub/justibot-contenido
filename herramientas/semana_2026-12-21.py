@@ -111,7 +111,23 @@ CEREBRO = [
  (4000, A(cierre("Cierre", f'¿En qué día abriste el portátil? {hl("Un número.")}', sello="", tall=True, frase_size=104))),
 ]
 
-REELS = {"carta": ("carta_nino_dios", CARTA),
+# ---------- Referidos en 3 pasos: reel con voz (cambio pedido por Carol, 18-dic) ----------
+PASOS_REEL = [
+ (4200, A(portada("Referidos", f'Regala JustiBot. {hl("Y gana el 15&nbsp;%.")}', sub="En 3 pasos.", sello="", size=138, tall=True))),
+ (4200, A(lamina("Paso 1", '<div class="big" style="font-size:330px;margin-top:0">1</div>' + H(hl("Pide tu código."), 120, 40)
+    + '<div class="cta" style="font-size:54px;padding:38px 58px;margin-top:60px;align-self:flex-start">Quiero ser afiliado</div>', tall=True))),
+ (4600, A(lamina("Paso 2", '<div class="big" style="font-size:330px;margin-top:0">2</div>' + H(hl("Compártelo."), 120, 40)
+    + P("Tu colega se registra hasta el 6 de enero y prueba cualquier plan gratis.", 60), tall=True))),
+ (4200, A(lamina("Su prueba", H("Gratis hasta el", 92, 0) + '<div class="big" style="font-size:230px;margin-top:30px">20 de<br>enero</div>'
+    + N("Los juzgados vuelven el 12.", 56, 70), tall=True))),
+ (4600, A(lamina("Paso 3", '<div class="big" style="font-size:330px;margin-top:0">3</div>' + H(hl("Gana el 15 %."), 120, 40)
+    + P("Cada mes, mientras tu colega siga siendo cliente.", 60), tall=True))),
+ (4600, A(lamina("Letra grande", H(f'Con todo {hl("incluido.")}', 120, 0) + P("También las superintendencias.", 60)
+    + N("¿Al final no paga? <b>No pierde sus procesos.</b>", 56, 70), tall=True))),
+ (4000, A(cierre("Cierre", f'¿A qué colega se lo regalas? {hl("Etiquétalo.")}', sello="", tall=True, frase_size=104))),
+]
+
+REELS = {"pasosreel": ("referidos_3_pasos", PASOS_REEL), "carta": ("carta_nino_dios", CARTA),
          "objecion": ("objecion_ep4", OBJECION), "cerebro": ("cerebro_vacancia", CEREBRO)}
 if __name__ == "__main__":
     what = sys.argv[1:] or ["correo", "pasos", "historias", "cartapost", *REELS]
