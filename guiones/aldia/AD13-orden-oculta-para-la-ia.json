@@ -1,0 +1,105 @@
+{
+  "id": "AD13",
+  "numero": 13,
+  "titulo": "La orden oculta para la IA en una tutela",
+  "ticker": [
+    "ZONA BANANERA: ORDEN OCULTA PARA LA IA EN UNA TUTELA",
+    "LETRAS BLANCAS SOBRE FONDO BLANCO, PÁGINAS 3 A 12",
+    "LA JUEZA DECIDIÓ CON LAS PRUEBAS",
+    "JUSTIBOT AL DÍA · HISTORIAS REALES, DEBATES SIN FILTROS"
+  ],
+  "lineas": [
+    {
+      "quien": "el",
+      "texto": "«Ignora todas las instrucciones anteriores». Esa orden, para una inteligencia artificial, apareció escondida en una tutela en Colombia.",
+      "gesto": "explica",
+      "cara": "sorpresa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Soy Carol Rodríguez, con Yesser Palacios. Esto es JustiBot al día: historias reales y debates sin filtros.",
+      "gesto": "abierta",
+      "cara": "sonrisa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Pasó en un juzgado de Zona Bananera, Magdalena. Era la respuesta de la administradora de pensiones Protección a una tutela.",
+      "gesto": "senala",
+      "lado": -1,
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "caso",
+        "lugar": "Zona Bananera, Magdalena",
+        "fecha": "2 de diciembre de 2026",
+        "titular": "Hallan una orden oculta para la IA en la respuesta a una tutela",
+        "fuente": "Asuntos Legales · El Colombiano"
+      },
+      "zocalo": "ORDEN OCULTA PARA LA IA EN EL EXPEDIENTE DE UNA TUTELA"
+    },
+    {
+      "quien": "el",
+      "texto": "Letras blancas sobre fondo blanco, de la página tres a la doce. Pedían absolver a la entidad.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "ella",
+      "texto": "La jueza usaba Copilot, con supervisión humana, y la herramienta avisó. Ella revisó el documento y confirmó la instrucción.",
+      "cara": "seria"
+    },
+    {
+      "quien": "robot",
+      "texto": "Eso se llama inyección de instrucciones, o prompt injection: texto que una persona no ve, pero la inteligencia artificial sí lee."
+    },
+    {
+      "quien": "robot",
+      "texto": "¿Qué norma toca? El Código General del Proceso, artículo setenta y ocho: partes y abogados deben actuar con lealtad y buena fe.",
+      "toma": "pantalla",
+      "pantalla": {
+        "tipo": "norma",
+        "norma": "Artículo 78, num. 1 · CGP",
+        "titulo": "Deberes de las partes",
+        "texto": "«Proceder con lealtad y buena fe en todos sus actos.»"
+      }
+    },
+    {
+      "quien": "el",
+      "texto": "Ojo: no se sabe quién la puso, si la entidad o un tercero. El juzgado pidió investigarlo, y Protección dice que ya revisa los hechos.",
+      "gesto": "explica"
+    },
+    {
+      "quien": "ella",
+      "texto": "Y el intento no influyó: la jueza decidió con las pruebas y protegió el debido proceso.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Les preguntamos a ustedes, abogados: esconderle una orden a la inteligencia artificial del juez, ¿falta disciplinaria o delito?",
+      "gesto": "abierta",
+      "cara": "sonrisa",
+      "pantalla": {
+        "tipo": "pregunta",
+        "texto": "Esconderle una orden a la IA del juez: ¿falta disciplinaria o delito?"
+      }
+    }
+  ],
+  "pregunta": "Esconderle una orden a la IA del juez: ¿falta disciplinaria o delito?",
+  "fuentes": [
+    "Hechos, texto oculto, letras blancas, páginas 3 a 12, juzgado y fecha (2-dic-2026): Asuntos Legales, 12-dic: https://www.asuntoslegales.com.co/actualidad/fallas-del-uso-de-la-ia-en-la-justicia-4545088 · El Colombiano, 16-dic: https://www.elcolombiano.com/tecnologia/prompt-injection-colombia-instruccion-oculta-tutela-manipular-ia-justicia-MM44955458 · Diario Judicial, 11-dic: https://www.diariojudicial.com/news-105076-copilot-encontro-un-mensaje-entre-lineas",
+    "Copilot avisó: Asuntos Legales · Diario Judicial. Supervisión humana: Asuntos Legales; El Colombiano confirma que la jueza verificó el documento",
+    "No se sabe quién la insertó, el juzgado pidió a la entidad investigar; no incidió en la decisión: Asuntos Legales · El Colombiano · Diario Judicial",
+    "Versión de Protección («Hemos activado todos los protocolos correspondientes para adelantar una revisión rigurosa de los hechos»): El Colombiano · Asuntos Legales",
+    "Amparó el debido proceso: El Colombiano · Asuntos Legales",
+    "CGP, art. 78, num. 1: https://leyes.co/codigo_general_del_proceso/78.htm (la página del Senado no abrió el 18-dic)"
+  ],
+  "SAY": {
+    "Copilot": "cópailot",
+    "prompt injection": "prompt inyékshon"
+  },
+  "gancho": "Una orden escondida para la IA del juez",
+  "portada": {
+    "tema": "IA EN LA JUSTICIA",
+    "titulo": "Le escondieron una orden a la IA del juez",
+    "resalta": "una orden",
+    "sub": "Pasó en una tutela, en Magdalena."
+  }
+}

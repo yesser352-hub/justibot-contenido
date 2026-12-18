@@ -49,5 +49,138 @@
         "cola_ms": 700
       }
     ]
+  },
+  {
+    "nombre": "carta_nino_dios",
+    "video": "2026-12/carta-nino-dios/carta_nino_dios.mp4",
+    "musica": "musica/zephiramusic-lofi-christmas.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/carta-nino-dios/carta_nino_dios_voz.mp4",
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 3667,
+        "voz": "Querido Niño Dios: me porté bien y radiqué a tiempo.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3800,
+        "voz": "Te pido poquito. Que el captcha me reconozca a la primera.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3400,
+        "voz": "Que nadie más me mande un «procesos final versión tres».",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3400,
+        "voz": "Que lo que está al despacho… salga del despacho.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3400,
+        "voz": "Y que ningún cliente escriba «¿y lo mío?» el veinticuatro.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Posdata: el reporte diario ya lo tengo. ¿Tú qué le pides? Una palabra.",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "objecion_ep4",
+    "video": "2026-12/objecion-ep4/objecion_ep4.mp4",
+    "musica": "musica/yourtunes-motivational-corporate.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/objecion-ep4/objecion_ep4_voz.mp4",
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 3667,
+        "voz": "Objeción número cuatro: «en vacancia no lo necesito».",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4400,
+        "voz": "Buena objeción. Del veinte de diciembre al diez de enero, muchos despachos paran.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3800,
+        "voz": "Pero no todos. Siguen los penales municipales y los de ejecución de penas.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3200,
+        "voz": "Y las tutelas y los hábeas corpus se siguen atendiendo.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Por eso el reporte llega igual. Todos los días, haya o no novedades.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3800,
+        "voz": "Y si no pasó nada, también te lo dice. Cierras el correo y sigues.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "¿Trabajas en vacancia? Sí o no.",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "cerebro_vacancia",
+    "video": "2026-12/cerebro-vacancia/cerebro_vacancia.mp4",
+    "musica": "musica/vaitsez-vlog-vlog-beat.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/cerebro-vacancia/cerebro_vacancia_voz.mp4",
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 3667,
+        "voz": "Día uno de vacancia. Hoy no abro ni un portal.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2600,
+        "voz": "Día dos. ¿Y si salió algo?",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3800,
+        "voz": "Día tres. Es vacancia. Respira. Nadie está pensando en tu proceso.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3000,
+        "voz": "Día cinco. Abres el portátil. «Solo un momentico».",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "Dos horas después: catorce pestañas y el almuerzo frío.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Día ocho. Abres el correo: el reporte del día. Sin novedad. Cierras.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "¿En qué día abriste tú el portátil? Un número.",
+        "cola_ms": 700
+      }
+    ]
   }
 ]

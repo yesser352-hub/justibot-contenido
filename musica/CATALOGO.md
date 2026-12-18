@@ -63,3 +63,9 @@ Regla: no repetir la misma canción en dos piezas seguidas.
 - 2026-12-24 TikTok Sin novedad, doctor ep. 4 (carrusel) → zephiramusic-lofi-christmas
 - 2026-12-18 TikTok Corrección 17 de diciembre → yourtunes-minimal-corporate
 - 2026-12-20 Referidos, lanzamiento → yourtunes-christmas
+
+- 2026-12-21 TikTok El correo también entra en vacancia (carrusel) → yourtunes-documentary
+- 2026-12-23 TikTok Referidos en 3 pasos (carrusel) → yourtunes-christmas
+- 2026-12-23 TikTok Carta al Niño Dios (reel) → zephiramusic-lofi-christmas
+- 2026-12-25 Objeción ep. 4 (reel) → yourtunes-motivational-corporate
+- 2026-12-27 Tu cerebro en vacancia (reel) → vaitsez-vlog-vlog-beat

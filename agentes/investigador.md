@@ -24,6 +24,13 @@
      pregunta para los abogados. Formato `AL DÍA` en la tabla.
 4. Puntúa cada idea: alcance (A/M/B), conversión (A/M/B), urgencia (fecha), esfuerzo. Ordena de mejor a peor.
 
+## Nichos de cada semana (pedido de Carol, 18-dic-2026; a prueba 4 semanas desde enero)
+
+- De los 3 robots y 4 AL DÍA que propones, siempre al menos: **1 de familia o alimentos** (cuota, custodia, divorcio, unión marital) y **1 laboral o de pensiones**.
+- Los demás rotan: disciplinario de abogados, **IA en la justicia**, salud y tutela, arriendo y deudas.
+- Ángulo: qué cambia en el proceso del abogado, no un consejo para el público. En familia, nunca menores ni datos que identifiquen a nadie.
+- Anota el nicho de cada idea; el analista compara vistas y comentarios por nicho a finales de enero. Punto de partida: `ideas/2026-12-18.md`.
+
 ## Formato de `ideas/AAAA-MM-DD.md`
 
 ```

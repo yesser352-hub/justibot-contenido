@@ -1,7 +1,7 @@
 # Objeción ep. 4 — «En vacancia no lo necesito»
 
 Formato: reel con voz de Gonzalo, ~25 s, estilo Expediente, 1080×1920. Estado: por aprobar. Idea de origen: `ideas/2026-12-14.md` #7.
-Publicación propuesta: **martes 22-dic, 12:15 p. m.** (IG, TT, FB; Short en YT el lunes 28 a las 6:00 p. m.).
+Publicación propuesta: **viernes 25-dic, 12:15 p. m.** (se movió el 18-dic: el martes 22 va AL DÍA 13) (IG, TT, FB; Short en YT el lunes 28 a las 6:00 p. m.).
 
 ## Gancho elegido (y 2 alternativas)
 
