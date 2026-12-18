@@ -1,0 +1,18 @@
+JustiBot 21 | Los 5 casos del año
+Video vertical 1080x1920, 63,0 s, voz es-CO (Gonzalo), subtítulos incrustados, -14,0 LUFS.
+
+DE QUÉ TRATA
+Cuenta regresiva de los 5 robots con más vistas, con sus escenas originales:
+5. La tutela que no era suya (robot 12) · 4. El teletrabajo del papá, T-363 de 2026 (robot 10) · 3. Los hijos no son un arma, STC13455-2026
+(robot 04) · 2. El accidente en la puerta, SL852-2026 (robot 06) · 1. El abogado que quiso comprar el silencio de un testigo (robot 01).
+
+PUESTOS
+Suma de TikTok, Instagram, Facebook y YouTube en Metricool, revisada el 18-dic-2026: 01 = 3.665 · 06 = 3.020 · 04 = 1.622 · 10 = 1.319 ·
+12 = 1.076 (el sexto, el 05, tenía 1.041). Las vistas no se dicen ni se muestran.
+
+FUENTES
+Las de cada caso, en guiones/videos/01, 04, 06, 10 y 12. No se agregó ningún dato nuevo.
+
+ARCHIVOS
+Proyecto: repositorio Justibot, rama videos/short-21-los-5-casos-del-ano (composición CincoShort; src/cinco, voice21, audio21).
+Render en el PC de Carol el 18-dic-2026.

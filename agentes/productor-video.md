@@ -65,3 +65,5 @@
 - La palabra de la portada en `videos.conf` debe ir cuando el holograma ya está completo (sale 14 cuadros antes de esa palabra).
 - AL DÍA: cuando habla el robot, la cita de la norma no se alcanza a leer en el tablero (así es su encuadre desde el AD08). Pendiente de que
   Carol decida si se cambia.
+- **Clips de otros robots (video 21):** no hace falta cortar los .mp4 (traen subtítulos). `src/abogado/bare.ts` vuelve a pintar las escenas
+  originales sin títulos ni subtítulos; mira `SEGS` en `src/cinco/clips.tsx` (rama del 21). En la nube, saca los cuadros de prueba de a una tanda.
