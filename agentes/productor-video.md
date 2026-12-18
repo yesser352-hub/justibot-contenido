@@ -55,3 +55,13 @@
   pídele a Carol que dé doble clic a `videos\out\render-NN.bat`; si no hay .bat, que corra en Git Bash:
   `cd ~/Justibot && git fetch && git checkout videos/short-NN-slug && cd videos && bash producir-video.sh NN`.
 - Nada de render en la nube ni en GitHub Actions (decisión de Carol).
+
+## Notas del 18-dic-2026 (robots 17 y 18, AD11)
+
+- El Explorador se puede manejar en segundo plano con `computer_app_*` (sin tomar la pantalla): clic en «listos» del panel izquierdo → botón
+  «Subir» → doble clic (`count: 2`) en la fila `render-NN`. Al abrirse la ventana negra del render, el control puede soltarse unos segundos.
+- En `src/<slug>/story.ts` las cámaras de las tomas 3, 4, 6 y 7 ya están más altas (desde el 17): antes el subtítulo tapaba la cara de JustiBot.
+  Para un video nuevo copia `src/sordera/` (18), no el 16.
+- La palabra de la portada en `videos.conf` debe ir cuando el holograma ya está completo (sale 14 cuadros antes de esa palabra).
+- AL DÍA: cuando habla el robot, la cita de la norma no se alcanza a leer en el tablero (así es su encuadre desde el AD08). Pendiente de que
+  Carol decida si se cambia.
