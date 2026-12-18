@@ -1,0 +1,19 @@
+JustiBot 18 | La sordera era laboral. La depresión, también (SL684-2026)
+Video vertical 1080x1920, 64,7 s, voz es-CO (Gonzalo), subtítulos incrustados, -14 LUFS.
+
+DE QUÉ CASO TRATA
+Sentencia SL684-2026, Corte Suprema, Sala de Casación Laboral. Operador de hornos por más de 28 años en una cementera, con pérdida de
+audición y después ansiedad y depresión; la junta calculó 58,62 % y dijo «origen común». La Sala dijo que la enfermedad mental que nace de una
+laboral conserva ese origen y casó la sentencia del Tribunal de Barranquilla.
+- Todavía no hay orden de pago: antes de decidir pidió los ingresos con los que cotizaba. No toda depresión es laboral.
+
+FUENTES
+- Corte Suprema (comunicado): https://cortesuprema.gov.co/sala-de-casacion-laboral-precisa-que-enfermedad-mental-derivada-de-una-patologia-laboral-conserva-su-origen-profesional-para-la-pension-de-invalidez/
+- La FM, 5-dic-2026: https://www.lafm.com.co/sociedad/corte-suprema-aclara-si-la-pension-de-invalidez-se-activa-por-enfermedades-mentales-419375
+- Blu Radio, 5-dic-2026: https://www.bluradio.com/economia/corte-suprema-fija-regla-sobre-pensiones-por-secuelas-psicologicas-de-enfermedades-laborales-rg10
+
+ARCHIVOS
+- justibot-18-la-sordera-y-la-depresion.mp4  (video final)
+- justibot-18-la-sordera-y-la-depresion.jpg  (portada vertical, sin subtítulos)
+Proyecto: repositorio Justibot, rama videos/short-18-la-sordera-y-la-depresion, carpeta videos/ (composición SorderaShort).
+Render en el PC de Carol el 18-dic-2026.
