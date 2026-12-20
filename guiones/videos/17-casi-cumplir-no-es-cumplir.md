@@ -39,6 +39,10 @@ Datos que NO se usan:
   política. No van.
 - Ponente y magistrados: no hacen falta.
 
+**CORRECCIÓN (20-dic-2026, community manager):** la sentencia anuló **solo la elección** (Acuerdo 011 del 9-mar-2026). El acto de admisión (Acuerdo 009)
+sirvió de argumento, pero no se anuló. Radio Guatapurí: «La parte resolutiva solo declara la nulidad del Acuerdo 011». Diario del Cesar dice lo mismo
+(https://www.diariodelcesar.com/archivos/351633/anulada-eleccion-de-guillermo-echavarria-como-rector-de-la-upc/). La escena 4 salió del video: usar la versión v2 (55 s).
+
 ## Gancho elegido (y 2 alternativas)
 
 - **Elegido:** «Le exigían cinco años de experiencia. Tenía cuatro años, nueve meses y once días. Le anularon la elección.»
@@ -65,7 +69,7 @@ Persona como silueta abstracta; sin nombre ni rostro.
 
 ## Captions
 
-- Instagram/TikTok: El estatuto de la Universidad Popular del Cesar exigía cinco años de experiencia académica en educación superior para ser rector, acreditados al inscribirse. El Consejo de Estado (Sección Quinta, 12-nov-2026) contó 4 años, 9 meses y 11 días, aun con la regla de la universidad de que dos periodos académicos valen un año; el certificado de una entidad de educación para el trabajo no sirvió. Anuló la elección y el acto que lo había admitido con seis años sin explicar de dónde salían. Ojo: es la nulidad de una elección, no una sanción. ¿Requisito: casi cumplir es cumplir? 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #consejodeestado #derechoadministrativo
+- Instagram/TikTok: El estatuto de la Universidad Popular del Cesar exigía cinco años de experiencia académica en educación superior para ser rector, acreditados al inscribirse. El Consejo de Estado (Sección Quinta, 12-nov-2026) contó 4 años, 9 meses y 11 días, aun con la regla de la universidad de que dos periodos académicos valen un año; el certificado de una entidad de educación para el trabajo no sirvió. Anuló la elección. Ojo: es la nulidad de una elección, no una sanción. ¿Requisito: casi cumplir es cumplir? 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #consejodeestado #derechoadministrativo
 - Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/».
 - YouTube Short: «Le faltaron menos de 3 meses de experiencia: el Consejo de Estado anuló su elección #Shorts» (etiquetas: Consejo de Estado, nulidad electoral, requisitos, universidad pública, abogados Colombia; no es para niños).
 

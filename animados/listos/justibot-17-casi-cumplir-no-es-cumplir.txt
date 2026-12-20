@@ -18,3 +18,6 @@ ARCHIVOS
 - justibot-17-casi-cumplir-no-es-cumplir.jpg  (portada vertical, sin subtítulos)
 Proyecto: repositorio Justibot, rama videos/short-17-casi-cumplir-no-es-cumplir, carpeta videos/ (composición RectorShort).
 Render en el PC de Carol el 18-dic-2026.
+
+CORRECCION DEL 20-DIC-2026 (version v2, 55 s): se quito la escena "Que se anulo" (30 a 38 s). Decia que tambien se anulo el acto de admision,
+y la sentencia solo anulo la eleccion (Acuerdo 011). Usar solo justibot-17-casi-cumplir-no-es-cumplir-v2.mp4. Fuente: Radio Guatapuri, 13-nov-2026.
