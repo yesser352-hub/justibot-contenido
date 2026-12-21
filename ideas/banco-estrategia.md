@@ -63,3 +63,5 @@ Antes de usar una idea sobre el producto, revisa `marca.md` (por ejemplo, el rep
   Objeción ep. 2 «¿Sirve para SAMAI?» · Traductor ep. 2 · Cuál es cuál (carrusel).
   Propuestas el 30-nov: Traductor ep. 2 (Fijación en estado, Constancia secretarial, Agréguese) · Sin novedad «El parte
   después del festivo» · Objeción ep. 3 «Eso ya existe» · carrusel «La vacancia no suspende todo».
+- Propuestas el 21-dic: Sin novedad ep. 5 «El doctor que no cree y entra a revisar» · Traductor ep. 4 · Objeción ep. 5 «¿Y si se cae la página?» (falta
+  confirmar con Carol qué hace JustiBot) · carrusel «12 de enero: lo primero que revisas al volver» · Reto #4 con voz (9-ene).
