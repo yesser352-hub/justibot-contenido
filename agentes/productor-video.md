@@ -67,3 +67,11 @@
   Carol decida si se cambia.
 - **Clips de otros robots (video 21):** no hace falta cortar los .mp4 (traen subtítulos). `src/abogado/bare.ts` vuelve a pintar las escenas
   originales sin títulos ni subtítulos; mira `SEGS` en `src/cinco/clips.tsx` (rama del 21). En la nube, saca los cuadros de prueba de a una tanda.
+
+## Notas del 21-dic-2026 (robots 19 y 20, AD13)
+
+- Ejecución sin acceso al PC: código de los robots 19 (`src/pension/`) y 20 (`src/lealtad/`) en sus ramas (la del 20 sale de la del 19) y AD13 ya
+  estaba en `videos/aldia`. Render pendiente en el PC.
+- `wf()` busca por el **inicio** de la palabra: «contra» también encuentra «contratos». Revisa que cada palabra clave sea única en su escena
+  (o usa el tercer argumento, `wf(2, "contra", 2)`), en `story.ts` y en `scoreNN.py`.
+- Tiempos estimados sin voz: crea mp3 en silencio de la duración de cada escena (ffmpeg `anullsrc`) para correr `assemble.py` y `subs.py`; bórralos después.
