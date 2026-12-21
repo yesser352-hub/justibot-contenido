@@ -6,6 +6,23 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-21 · Avance de la meta (Metricool, datos del 1 al 20-dic): alcance 13.644 (IG 697 cuentas IGEV06 · TT 7.085 vistas TKPO07 de
+  los 26 videos de diciembre · FB 3.230 FBEV49 · YT 2.632 YTEV02 del 1 al 18-dic), seguidores +31 (TT 39 → 62, IG 55 → 60, YT 18 → 21,
+  FB 1), web pendiente de conectar (Metricool web marca 0) → **13.675 personas** frente a ~645 que debería llevar. Suscripciones: sin dato
+  (debería ~19-20). → A 10 días del cierre, la parte de personas está cumplida de sobra; las 30 suscripciones siguen sin poder medirse.
+- 2026-12-21 · La noticia grande del momento rinde el doble: AL DÍA 10 (ruptura con Cuba y Nicaragua, mié 16-dic 6:30 p. m.) pasó de 138 a
+  747 vistas en TikTok y 373 como Short, el AL DÍA más visto en las dos redes (los otros 4: 398-434 en TikTok y 35-103 en YouTube) (TKPO07,
+  YTVP06). Un dato: pista fuerte. → En vacancia, AL DÍA solo con la noticia que todo el país comenta esa semana (hoy: salario mínimo).
+- 2026-12-21 · «Vacaciones con el portátil» (reel con voz, sáb 19-dic 11:00 a. m.) lleva 427 vistas en TikTok en menos de 2 días y 37
+  personas en Instagram; el Traductor ep. 3 (también con voz, jue 6:30 p. m.) se quedó en 153. Los 4 reels con voz promedian 339 frente a
+  121 de carruseles e imágenes (TKPO07). → La voz sola no basta: ganan los que hablan de un momento que el abogado está viviendo (vacancia, términos).
+  Es la mejor pieza de marca para pautar: dice qué hace JustiBot (el reporte llega todos los días, también en vacancia).
+- 2026-12-21 · Instagram: el robot 16 (T-286, medicamentos, vie 18-dic) llegó a 116 personas (IGRE11), el segundo reel de diciembre que sale
+  del círculo de seguidores después del robot 12 (259). Los dos tratan una tutela con algo que el público reconoce (Epa Colombia, la EPS que
+  no entrega). → Los robots de salud y tutela, primero en Instagram.
+- 2026-12-21 · Comentarios: ninguno nuevo del 17 al 20-dic (7 en diciembre). Las 20 publicaciones programadas del 21 al 27-dic siguen con el
+  «primer comentario» vacío: quinto corte seguido.
+
 - 2026-12-17 · Avance de la meta (Metricool, datos del 1 al 16-dic): alcance 10.436 (IG 501 cuentas IGEV06 · TT 5.379 vistas TKPO07 de
   los 21 videos de diciembre · FB 2.495 FBEV49 · YT 2.061 YTEV02 del 1 al 14-dic), seguidores +26 (TT 39 → 58, IG 55 → 59, YT 18 → 21,
   FB 1), web pendiente de conectar (Metricool web sin dato) → **10.462 personas** frente a ~516 que debería llevar. Suscripciones: sin dato
