@@ -1,7 +1,7 @@
 # Calendario judicial 2027: los 19 festivos (y el nuevo)
 
 Formato: **carrusel** 1080×1350, 7 láminas (IG y FB) + video con voz de Gonzalo para TikTok. Estado: por aprobar. Idea de origen: `ideas/2026-12-14.md` #9.
-Publicación propuesta: **miércoles 30-dic, 12:15 p. m.** Es el carrusel de esa semana.
+Publicación propuesta: **jueves 31-dic, 12:15 p. m.** (Carol la movió del 30 al 31 el 22-dic) Es el carrusel de esa semana.
 
 ## Gancho elegido (y 2 alternativas)
 
