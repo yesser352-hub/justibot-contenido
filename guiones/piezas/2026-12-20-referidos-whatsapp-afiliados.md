@@ -7,7 +7,7 @@ Envío propuesto: **lunes 21-dic, 9:00 a. m.** (no en domingo: Ley 2300 de 2023,
 
 > Dr./Dra. [NOMBRE], ¿cómo está? Soy Carol, de JustiBot. Le escribo a usted primero porque ya es de nuestros afiliados 🎄
 >
-> Ayer arrancó algo especial: los colegas que se registren con su enlace hasta el 15 de enero prueban cualquier plan gratis hasta el 31 de enero, con todo incluido, también las superintendencias.
+> Hoy arrancó algo especial: los colegas que se registren con su enlace hasta el 15 de enero prueban cualquier plan gratis hasta el 31 de enero, con todo incluido, también las superintendencias.
 >
 > Cuando paguen, usted recibe su 15 % cada mes, mientras sigan siendo clientes. Y esta vez hay premios y meses gratis para los tres afiliados con más referidos que hayan pagado; las reglas y fechas están en su panel.
 >
