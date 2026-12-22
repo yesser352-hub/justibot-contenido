@@ -1,0 +1,8 @@
+JUSTIBOT AL DÍA AD13 · Le escondieron una orden a la IA del juez
+Video: 73,8 s, 1080x1920, -14 LUFS. Renderizado en el PC de Carol el 22-dic-2026 (rama videos/aldia).
+Guion: guiones/aldia/AD13-orden-oculta-para-la-ia.md
+Caso: en un juzgado de Zona Bananera (Magdalena), la respuesta de Protección a una tutela traía una instrucción oculta para la IA (letras blancas, págs. 3 a 12). Copilot avisó, la jueza lo verificó; no influyó. No se sabe quién la puso.
+Norma: CGP, art. 78 (lealtad y buena fe).
+Fuentes: Asuntos Legales (12-dic) · El Colombiano (16-dic) · Diario Judicial (11-dic).
+Publicación: jueves 24-dic 12:15 p. m. (IG, TikTok, FB) y Short 1:15 p. m. Ventana de 15 días: hasta el 25-dic.
+Nota: durante el robot, la tarjeta de la norma queda casi fuera de cuadro (falla conocida, como en AD06 y AD08); la voz y los subtítulos sí la dicen.
