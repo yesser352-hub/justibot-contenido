@@ -1,0 +1,12 @@
+# Referidos de Navidad · Volvieron los juzgados
+- Estado: diseñada · 24-dic, diseñador (estilo expediente)
+- Formato: Reel con voz · ~26 s sin voz + Short el miércoles 13 a las 6:00 p. m.
+- Día y hora: Martes 12-ene, 12:15 p. m. · IG, TikTok, FB, YouTube Shorts
+- Archivos: 2027-01/referidos-volvieron-los-juzgados/volvieron_los_juzgados.mp4 (sin voz) → volvieron_los_juzgados_voz.mp4
+- Música: zephiramusic-lofi-reel (va en la voz)
+- Voz: herramientas/voz_reels/semana_2026-12-24.json (se genera en tu PC con poner-voz-reels.bat)
+- Script: herramientas/semana_2026-12-24.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/2027-01-12-referidos-volvieron-los-juzgados.md
+- Caption IG/TikTok: Volvieron los juzgados 📂 Los despachos vuelven a registrar actuaciones y tu reporte de JustiBot te trae la fecha y la descripción de cada una, todos los días, haya o no novedades. ¿Estás en prueba? La tienes hasta el 31 de enero: carga tus procesos o importa tu Excel. ¿Cuántos procesos revisas hoy? Un número 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #vacanciajudicial
+- Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/»
+- Título YouTube Short: «Volvieron los juzgados: así se ve tu primer reporte del año #Shorts»
+- Nota: Reporte de la escena 3: ejemplo ficticio.

@@ -1,0 +1,174 @@
+[
+  {
+    "nombre": "cuota_alimentos_2027",
+    "video": "2026-12/cuota-alimentos-2027/cuota_alimentos_2027_tiktok.mp4",
+    "musica": "musica/velariomusic-lofi-relax.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/cuota-alimentos-2027/cuota_alimentos_2027_tiktok_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4300,
+        "voz": "El primero de enero sube la cuota de alimentos. ¿Cuánto? Depende de una línea.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Si tu documento dice «salario mínimo», sube con el mínimo: diez coma uno por ciento.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Si no dice nada, sube con el IPC. Así lo ordena el artículo ciento veintinueve.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3800,
+        "voz": "Y si hay otra fórmula, del juez o de las partes, manda esa.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "¿Tu caso: mínimo, IPC u otra fórmula?",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "calendario_2027",
+    "video": "2026-12/calendario-2027/calendario_2027_tiktok.mp4",
+    "musica": "musica/twisterium-beautiful-uplifting-music.mp3",
+    "musica_desde": 1.0,
+    "salida": "2026-12/calendario-2027/calendario_2027_tiktok_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4300,
+        "voz": "Dos mil veintisiete trae diecinueve festivos. ¿Ya tienes el nuevo?",
+        "cola_ms": 180
+      },
+      {
+        "ms": 5200,
+        "voz": "De enero a marzo, cinco. Los despachos vuelven el doce de enero.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3800,
+        "voz": "De abril a junio, cuatro. Abril no tiene ninguno.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4200,
+        "voz": "Julio tiene tres: el cinco, el doce y el veinte.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3800,
+        "voz": "El nuevo es el doce: la Virgen de Chiquinquirá.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 5000,
+        "voz": "Agosto, dos. De octubre a diciembre, cinco.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "Guárdalo. ¿Qué puente ya apartaste?",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "divorcio_sola_voluntad",
+    "video": "2027-01/divorcio-sola-voluntad/divorcio_sola_voluntad.mp4",
+    "musica": "musica/yourtunes-piano-and-strings.mp3",
+    "musica_desde": 1.0,
+    "salida": "2027-01/divorcio-sola-voluntad/divorcio_sola_voluntad_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4500,
+        "voz": "Desde diciembre de dos mil veinticuatro, para divorciarse basta con que uno de los dos quiera.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4000,
+        "voz": "Es la causal diez del Código Civil. No hay que probar culpa.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 5600,
+        "voz": "Pero la demanda va con una propuesta: alimentos, liquidación de la sociedad conyugal y, si hay hijos, custodia y visitas.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "El otro cónyuge no puede oponerse al divorcio. Solo a la propuesta, y proponiendo otra.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4400,
+        "voz": "¿Y en notaría? Solo si los dos se ponen de acuerdo y pasan a la causal nueve.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3800,
+        "voz": "¿Ya llevaste un divorcio por causal diez? Sí o no.",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "volvieron_los_juzgados",
+    "video": "2027-01/referidos-volvieron-los-juzgados/volvieron_los_juzgados.mp4",
+    "musica": "musica/zephiramusic-lofi-reel.mp3",
+    "musica_desde": 1.0,
+    "salida": "2027-01/referidos-volvieron-los-juzgados/volvieron_los_juzgados_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4100,
+        "voz": "Volvieron los juzgados. Y tu reporte vuelve a tener qué contar.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4400,
+        "voz": "Tres semanas de vacancia. Muchos reportes decían lo mismo: sin novedad, doctor.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 5400,
+        "voz": "Ahora los despachos vuelven a registrar actuaciones. Y el reporte te trae la fecha y la descripción de cada una.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "Si estás en prueba, la tienes hasta el treinta y uno de enero. Estas son las semanas para verla trabajar.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "¿Te falta cargar procesos? Importa tu Excel y listo.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3600,
+        "voz": "¿Cuántos procesos revisas hoy? Un número.",
+        "cola_ms": 700
+      }
+    ]
+  }
+]

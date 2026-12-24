@@ -1,0 +1,11 @@
+# Divorcio por la sola voluntad: lo que la Ley 2442 sí dice
+- Estado: diseñada · 24-dic, diseñador (estilo expediente)
+- Formato: Reel con voz · ~27 s sin voz + Short el martes 12 a las 6:00 p. m.
+- Día y hora: Lunes 11-ene, 12:15 p. m. · IG, TikTok, FB, YouTube Shorts
+- Archivos: 2027-01/divorcio-sola-voluntad/divorcio_sola_voluntad.mp4 (sin voz) → divorcio_sola_voluntad_voz.mp4
+- Música: yourtunes-piano-and-strings (va en la voz)
+- Voz: herramientas/voz_reels/semana_2026-12-24.json (se genera en tu PC con poner-voz-reels.bat)
+- Script: herramientas/semana_2026-12-24.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/2027-01-11-divorcio-por-la-sola-voluntad.md
+- Caption IG/TikTok: Desde el 27 de diciembre de 2024, para divorciarse basta con que uno de los dos quiera 📄 Es la causal 10 del art. 154 del Código Civil (Ley 2442 de 2024). Tres cosas que la ley sí dice: la demanda va con una propuesta (alimentos, liquidación de la sociedad conyugal y, si hay hijos, custodia y visitas); el otro cónyuge no puede oponerse al divorcio, solo a la propuesta, proponiendo otra; y en notaría solo se puede si los dos se ponen de acuerdo, por la causal 9. ¿Ya llevaste un divorcio por causal 10? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #derechodefamilia #divorcio
+- Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/»
+- Título YouTube Short: «Divorcio por la sola voluntad: 3 cosas que dice la Ley 2442 #Shorts»

@@ -1,0 +1,11 @@
+# ¿Cuánto sube la cuota de alimentos en 2027?
+- Estado: diseñada · 24-dic, diseñador (estilo expediente)
+- Formato: Carrusel · 5 láminas (IG y FB) + reel con voz para TikTok
+- Día y hora: Martes 29-dic, 12:15 p. m. · IG, FB, TikTok
+- Archivos: 2026-12/cuota-alimentos-2027/cuota_alimentos_2027_1.png … _5.png · TikTok: cuota_alimentos_2027_tiktok.mp4 (sin voz) → cuota_alimentos_2027_tiktok_voz.mp4 (cuando la generes en tu PC)
+- Música: velariomusic-lofi-relax (va en la voz)
+- Voz: herramientas/voz_reels/semana_2026-12-24.json (se genera en tu PC con poner-voz-reels.bat)
+- Script: herramientas/semana_2026-12-24.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/2026-12-29-cuota-de-alimentos-2027.md
+- Caption IG/TikTok: ¿Cuánto sube la cuota de alimentos en 2027? Depende de lo que diga tu documento 📄 Si la cuota se pactó atada al salario mínimo, sube con el mínimo: 10,1 % para 2027, según el acuerdo del 15 de diciembre. Si no dice nada, el 1 de enero sube con el IPC (Código de la Infancia y la Adolescencia, art. 129). Y si el juez o las partes pusieron otra fórmula, manda esa. Guárdalo: enero es el mes de esa pregunta. ¿Tu caso: mínimo, IPC u otra fórmula? 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #derechodefamilia #cuotaalimentaria
+- Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/»
+- Nota: Revisado el 24-dic: el 10,1 % sigue siendo el del acuerdo del 15-dic (Portafolio, Diario del Sur). El caption habla del acuerdo, no del decreto. El IPC no se da en cifra.

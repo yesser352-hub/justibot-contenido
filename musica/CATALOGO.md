@@ -69,3 +69,9 @@ Regla: no repetir la misma canción en dos piezas seguidas.
 - 2026-12-23 TikTok Carta al Niño Dios (reel) → zephiramusic-lofi-christmas
 - 2026-12-25 Objeción ep. 4 (reel) → yourtunes-motivational-corporate
 - 2026-12-27 Tu cerebro en vacancia (reel) → vaitsez-vlog-vlog-beat
+- 2026-12-29 TikTok Cuota de alimentos 2027 (carrusel con voz) → velariomusic-lofi-relax
+- 2026-12-31 TikTok Calendario judicial 2027 (carrusel con voz) → twisterium-beautiful-uplifting-music
+- 2027-01-07 TikTok Tutelas en 2026 (carrusel) → yourtunes-cinematic-inspiration
+- 2027-01-11 Divorcio por la sola voluntad (reel con voz) → yourtunes-piano-and-strings
+- 2027-01-12 Volvieron los juzgados (reel con voz) → zephiramusic-lofi-reel
+- 2027-01-14 TikTok Referidos: última oportunidad (post) → yourtunes-world-of-possibilities

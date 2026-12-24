@@ -1,0 +1,11 @@
+# Referidos de Navidad · Última oportunidad
+- Estado: diseñada · 24-dic, diseñador (estilo expediente)
+- Formato: Post de una imagen (IG y FB) + reel con música para TikTok
+- Día y hora: Jueves 14-ene, 12:15 p. m. · IG, FB, TikTok
+- Archivos: 2027-01/referidos-ultima-oportunidad/ultima_oportunidad_1.png · TikTok: ultima_oportunidad_tiktok.mp4
+- Música: yourtunes-world-of-possibilities
+- Voz: no lleva
+- Script: herramientas/semana_2026-12-24.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/2027-01-05-referidos-ultima-oportunidad.md
+- Caption IG/TikTok: Mañana, 15 de enero, es el último día para registrarse en JustiBot con el código de un colega ⏳ La prueba dura hasta el 31 de enero: cualquier plan, gratis y con todo incluido, también las superintendencias. ¿Eres afiliado? Cuando tu colega pague, ganas el 15 % cada mes, mientras siga siendo cliente. ¿Ya le avisaste? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
+- Caption Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/»
+- Nota: Se publica solo con la campaña en línea (ya está activa desde el 22-dic).
