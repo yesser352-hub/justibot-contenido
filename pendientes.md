@@ -13,8 +13,8 @@ Rescatado del tablero viejo y del resumen del 13-nov-2026. Los de contenido vive
 - [ ] **Campaña de referidos (antes del domingo 20-dic):** dejar en línea la mecánica final (registro hasta el 15-ene, prueba hasta el 31-ene, NAVIDAD10; ver `marca.md` y el tablero) y
       montar los correos automáticos. Avisar cuando esté activa. Definir el regalo del primer puesto antes del 26-dic.
 - [ ] **Revisar el 17 de diciembre en la calculadora de términos y en la web** (instrucción lista para pegar: `instruccion-vscode-17-diciembre.md`).
-- [ ] Aclarar la prueba del Starter: la web dice 90 días y `marca.md` dice 1 mes.
-- [ ] Conectar Google Analytics (GA4 G-PJ9LZYFDRN) para ver registros y pagos en el Centro de mando. 14-dic: Carol no ha podido conectarlo; necesita ayuda paso a paso.
+- [x] Aclarar la prueba del Starter: son 90 días (Carol, 23-dic; ya corregido en `marca.md`).
+- [ ] Conectar Google Analytics (GA4 G-PJ9LZYFDRN) para ver registros y pagos en el Centro de mando. 14-dic: Carol no ha podido conectarlo. 23-dic: Carol pide que Claude lo revise; propuesta: conectar un conector de analítica que lea GA4 (o hacerlo con Claude en Chrome desde su PC).
 - [ ] Del plan SEO: quitar API y webhooks de las landings y corregir las promesas falsas («sin ruido», «tiempo real»).
 
 ## Ventas y embajadores (área aparte) — EN PAUSA por decisión de Carol (14-dic-2026)
