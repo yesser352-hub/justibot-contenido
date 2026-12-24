@@ -6,6 +6,18 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-24 · Avance de la meta (Metricool, datos del 1 al 23-dic): alcance 15.827 (IG 919 cuentas IGEV06 · TT 8.214 vistas TKPO07 de
+  los 32 videos de diciembre · FB 3.862 FBEV49 · YT 2.832 YTEV02 del 1 al 21-dic), seguidores +33 (TT 39 → 64, IG 55 → 60, YT 18 → 21,
+  FB 1), web pendiente de conectar (Metricool web marca 0) → **15.860 personas** frente a ~742 que debería llevar. Suscripciones: sin dato
+  (debería ~23). → La campaña de referidos está activa desde el 22-dic: es la primera vez que hay una forma directa de sumar registros, y nadie los está contando todavía.
+- 2026-12-24 · AL DÍA con la noticia del país, segundo dato: AL DÍA 11 (salario mínimo, lun 21-dic 12:15 p. m.) 439 vistas en TikTok en 2,5 días y 48 personas en
+  Instagram; con el AL DÍA 10 (747) son los dos AL DÍA más vistos de diciembre (TKPO07, IGRE11). Dos datos: ya es regla para la vacancia.
+  → AL DÍA solo cuando hay noticia grande (próxima: el decreto del mínimo, si sale antes del 30-dic).
+- 2026-12-24 · Referidos: el reel de lanzamiento (mar 22-dic) llegó a 124 personas en Instagram, el tercer reel de diciembre fuera del círculo de seguidores, pero
+  el 88 % lo salta en 3 s y en TikTok se quedó en 95 (IGRE11, IGRE30, TKPO07). El de «3 pasos» lleva 7 en Instagram y 84 en TikTok en menos de un día. Hipótesis: la
+  campaña interesa, el arranque no engancha. → Si se pauta, que sea el de lanzamiento en Instagram, donde ya salió solo; y que el robot de referidos del 4-ene abra con el caso, no con la pregunta.
+- 2026-12-24 · Comentarios: 1 nuevo (AL DÍA 11), 8 en diciembre. Las 20 publicaciones programadas del 24 al 30-dic siguen con el «primer comentario» vacío: sexto corte seguido.
+
 - 2026-12-21 · Avance de la meta (Metricool, datos del 1 al 20-dic): alcance 13.644 (IG 697 cuentas IGEV06 · TT 7.085 vistas TKPO07 de
   los 26 videos de diciembre · FB 3.230 FBEV49 · YT 2.632 YTEV02 del 1 al 18-dic), seguidores +31 (TT 39 → 62, IG 55 → 60, YT 18 → 21,
   FB 1), web pendiente de conectar (Metricool web marca 0) → **13.675 personas** frente a ~645 que debería llevar. Suscripciones: sin dato
