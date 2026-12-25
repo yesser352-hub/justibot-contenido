@@ -75,3 +75,12 @@
 - `wf()` busca por el **inicio** de la palabra: «contra» también encuentra «contratos». Revisa que cada palabra clave sea única en su escena
   (o usa el tercer argumento, `wf(2, "contra", 2)`), en `story.ts` y en `scoreNN.py`.
 - Tiempos estimados sin voz: crea mp3 en silencio de la duración de cada escena (ffmpeg `anullsrc`) para correr `assemble.py` y `subs.py`; bórralos después.
+
+## Notas del 25-dic-2026 (robots 22 y 23)
+
+- Código de los robots 22 (`src/cuota/`, CuotaShort) y 23 (`src/vitalicia/`, VitaliciaShort) en sus ramas (la del 23 sale de la del 22, que sale
+  de la del 20). Se copió el 20 (`src/lealtad/`) cambiando hologramas, palabras clave (`K`), títulos y `score`. Render pendiente: la pantalla del
+  PC estaba bloqueada (el acceso al Explorador se aprobó, pero Windows rechaza los clics con la sesión bloqueada). `render-22.bat` y
+  `render-23.bat` quedaron escritos en `videos\out`.
+- El robot 24 (guion aprobado) queda para la próxima semana (tope de 2 por semana).
+- Portada: elegir una palabra de la escena 1 cuando el holograma del gancho ya está completo (22: `palabra:pleito`, 23: `palabra:acab`).
