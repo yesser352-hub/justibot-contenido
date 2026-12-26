@@ -1,5 +1,5 @@
 # Referidos de Navidad · Estos son los premios (1.º, 2.º y 3.º)
-- Estado: diseñada · 26-dic, diseñador (estilo expediente). Reemplaza la versión del 28-dic (cancelada por Carol el 26-dic).
+- Estado: por aprobar · borradores en Metricool (26-dic): IG -7584357967517891609 · FB -5792337729079197035 · TikTok 1213836993903021328 (video con música; si llega la versión con voz antes del 30, se cambia). Diseñada el 26-dic (estilo expediente). Reemplaza la versión del 28-dic (cancelada por Carol el 26-dic).
 - Formato: Post de una imagen 1080×1350 (IG y FB) + video 1080×1920 para TikTok con voz y música (unos 30 s; pedido de Carol del 26-dic)
 - Día y hora: miércoles 30-dic, 12:15 p. m. · Instagram, Facebook, TikTok
 - Archivos: 2026-12/referidos-premios/premios_referidos_1.png · TikTok: premios_referidos_tiktok_voz.mp4 (sale cuando Carol corra poner-voz-reels.bat; mientras tanto, premios_referidos_tiktok_musica.mp4 es la versión solo con música) · base sin audio: premios_referidos_tiktok.mp4 · portada: premios_referidos_tiktok_portada.png
