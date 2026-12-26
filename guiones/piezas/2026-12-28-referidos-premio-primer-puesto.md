@@ -2,8 +2,8 @@
 
 Formato: post de una imagen 1080×1350 (IG y FB) + video con música para TikTok, estilo Expediente. Estado: guion actualizado, falta rediseñar.
 **26-dic: Carol canceló la salida del lunes 28-dic** y pidió rediseñarla con los premios reales (`2026-12-26-referidos-premios-definidos.md`).
-Fecha nueva propuesta: **sábado 2-ene, 12:15 p. m.** (el robot 19 sale ese día a las 6:30 p. m.). La confirma Carol.
-Lo diseña el diseñador el jueves 31-dic.
+Fecha nueva (Carol, 26-dic): **miércoles 30-dic, 12:15 p. m.** (Instagram, Facebook, TikTok).
+Diseñador lanzado el sábado 26-dic para tenerlo antes del 30.
 
 Nota adhesiva: sin cifra de Carol sobre cómo va la carrera, va la versión B.
 
