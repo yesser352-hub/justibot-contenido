@@ -1,0 +1,93 @@
+"""Diseño del sábado 26-dic-2026 (diseñador). ESTILO EXPEDIENTE. Texto del guion aprobado y actualizado por Carol el 26-dic:
+  premios · mié 30-dic 12:15 p. m. · Referidos de Navidad: estos son los premios (post 1 + video TikTok con música)
+Guion: guiones/piezas/2026-12-28-referidos-premio-primer-puesto.md · premios: guiones/piezas/2026-12-26-referidos-premios-definidos.md
+Uso: python3 semana_2026-12-26.py [premios] [premiostt] [prueba]
+"""
+import re, sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).parent))
+from estilo_expediente import portada, lamina, cierre, shoot, render_reel, LOGO, HEAD, OUT, ANIM_JS
+from playwright.sync_api import sync_playwright
+
+def A(html):
+    html = re.sub(r'class="(kicker|h|p|note|lbl|big|cta|logo|small|row|ilu)"', r'class="\1 a"', html)
+    return html.replace('class="stamp"', 'class="stamp s"')
+def H(t, s=104, mt=60): return f'<div class="h" style="font-size:{s}px;margin-top:{mt}px">{t}</div>'
+def P(t, s=50, mt=50): return f'<div class="p" style="font-size:{s}px;margin-top:{mt}px">{t}</div>'
+def N(t, s=50, mt=60, extra=""): return f'<div class="note" style="font-size:{s}px;margin-top:{mt}px;{extra}">{t}</div>'
+def S(t, s=34, mt=30): return f'<div class="small" style="font-size:{s}px;margin-top:{mt}px">{t}</div>'
+def BIG(t, s=200, mt=50): return f'<div class="big" style="font-size:{s}px;margin-top:{mt}px">{t}</div>'
+def hl(t): return f'<span class="hl">{t}</span>'
+
+# Ilustración propia (sin marcas ajenas): termo, bolígrafo y libreta 2027.
+def ILU(w=300):
+    return (f'<svg class="ilu" width="{w}" viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg">'
+      # libreta
+      '<g transform="rotate(-6 120 130)"><rect x="40" y="60" width="150" height="150" rx="10" fill="#1d4ed8"/>'
+      '<rect x="40" y="60" width="18" height="150" fill="#0a1525" opacity=".35"/>'
+      + "".join(f'<circle cx="49" cy="{75+i*20}" r="4" fill="#f6f1e4"/>' for i in range(7)) +
+      '<text x="122" y="128" text-anchor="middle" font-family="Inter Display,Inter,sans-serif" font-weight="900" font-size="38" fill="#f6f1e4">2027</text>'
+      '<rect x="80" y="145" width="84" height="6" rx="3" fill="#fde047"/></g>'
+      # bolígrafo
+      '<g transform="rotate(32 210 150)"><rect x="200" y="70" width="16" height="140" rx="8" fill="#0a1525"/>'
+      '<rect x="200" y="70" width="16" height="30" rx="8" fill="#64748b"/><polygon points="200,206 216,206 208,224" fill="#94a3b8"/></g>'
+      # termo
+      '<rect x="232" y="22" width="56" height="190" rx="22" fill="#0a1525"/><rect x="236" y="8" width="48" height="26" rx="8" fill="#64748b"/>'
+      '<rect x="232" y="96" width="56" height="34" fill="#3b82f6"/></svg>')
+
+PREMIOS = [
+ ("1.º", "6 meses del plan que escojas", "+ termo con logo, bolígrafo grabado y libreta judicial 2027 + 1 mes del plan Municipal para tu socio o judicante"),
+ ("2.º", "3 meses del plan que escojas", "+ mug y bolígrafo"),
+ ("3.º", "1 mes del plan que escojas", "+ mug y bolígrafo"),
+]
+def podio(d=58, t=34, s=27, pad=13):
+    return '<div style="margin-top:20px">' + "".join(
+        f'<div class="row" style="padding:{pad}px 0;align-items:flex-start"><div style="font-weight:900;font-size:{d}px;color:#1d4ed8;min-width:110px;line-height:1">{a}</div>'
+        f'<div style="max-width:560px"><div style="font-weight:900;font-size:{t}px;line-height:1.15">{b}</div>'
+        f'<div style="font-weight:600;font-size:{s}px;line-height:1.3;color:#334155;margin-top:4px">{c}</div></div></div>' for a, b, c in PREMIOS) + '</div>'
+
+PIE_TXT = "El ranking cierra el 11 de febrero. Mínimo 1 referido que haya pagado. Sujeto a verificación. Reglas y fechas en tu panel de afiliado."
+
+POST = [lamina("Expediente · Premios",
+   H(f'El afiliado número uno se&nbsp;lleva {hl("6 meses de JustiBot gratis.")}', 66, 18)
+   + '<div style="position:relative">' + podio(d=54, t=33, s=26, pad=11)
+   + '<div style="position:absolute;right:-10px;bottom:6px">' + ILU(170) + '</div></div>'
+   + '<div style="display:flex;align-items:center;justify-content:space-between;margin-top:22px">'
+   + N("La carrera sigue abierta.", 34, 0, "padding:20px 26px;white-space:nowrap")
+   + '<div class="stamp" style="position:relative!important;right:auto;bottom:auto;font-size:24px;border-width:5px;padding:8px 14px;margin-right:10px">REGISTRO: HASTA EL 15 ENE</div></div>'
+   + S(PIE_TXT, 22, 18)
+   + f'<div style="position:absolute;left:80px;right:80px;bottom:36px;display:flex;align-items:center;gap:26px"><img src="{LOGO}" style="width:170px;filter:invert(1) brightness(.2)">'
+     '<span class="cta" style="font-size:30px;padding:22px 34px;margin-top:0">Pruébalo gratis · www.justibot.com.co</span></div>',
+  ) + '<div class="clip"></div>']
+
+def puesto(n, a, b, extra=""):
+    return A(lamina("Premios · " + n + " puesto", BIG(n, 300, 0) + H(hl(a), 104, 40) + P(b, 58, 40) + extra, tall=True))
+
+POST_TT = [
+ (4200, A(portada("Premios", f'El afiliado número uno se&nbsp;lleva {hl("6&nbsp;meses de JustiBot gratis.")}', sub="Estos son los premios del top 3.", sello="", size=112, tall=True))),
+ (6000, A(lamina("Premios · 1.º puesto", BIG("1.º", 260, 0) + H(hl("6 meses del plan que escojas"), 92, 30)
+        + P("+ termo con logo, bolígrafo grabado y libreta judicial 2027", 48, 34)
+        + N("+ 1 mes del plan Municipal para tu socio o judicante", 46, 40)
+        + '<div style="margin-top:40px">' + ILU(340) + '</div>', tall=True))),
+ (4000, puesto("2.º", "3 meses del plan que escojas", "+ mug y bolígrafo")),
+ (4000, puesto("3.º", "1 mes del plan que escojas", "+ mug y bolígrafo")),
+ (5200, A(lamina("Las reglas", H(f'La carrera {hl("sigue abierta.")}', 112, 0)
+        + P("Registro con tu código: hasta el 15 de enero.", 52, 50)
+        + S(PIE_TXT, 40, 50), tall=True))),
+ (4000, A(cierre("Cierre", f'¿Vas por el primer puesto? {hl("Sí o no.")}', sello="", tall=True, frase_size=108)[:-6]
+        + '<div class="stamp s" style="position:relative!important;display:inline-block;align-self:flex-start;right:auto;bottom:auto;margin:80px 0 0 20px;font-size:44px;border-width:7px">REGISTRO: HASTA EL 15 ENE</div></div>')),
+]
+
+if __name__ == "__main__":
+    what = sys.argv[1:] or ["premios", "premiostt"]
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        if "prueba" in what:
+            pg = b.new_page(viewport={"width": 1080, "height": 1920})
+            for i, (_, h) in enumerate(POST_TT, 1):
+                f = OUT / "_p_premiostt.html"; f.parent.mkdir(exist_ok=True); f.write_text(HEAD(1080, 1920) + h + f"<script>{ANIM_JS}</script></body></html>")
+                pg.goto(f.as_uri()); pg.wait_for_timeout(300); pg.evaluate("setT(9000)"); pg.screenshot(path=str(OUT / f"p_premiostt_{i}.png"))
+            pg.close()
+        if "premios" in what: shoot(b, "premios_referidos", POST)
+        if "premiostt" in what: render_reel(b, "premios_referidos_tiktok", POST_TT)
+        b.close()
+    print("listo", what)

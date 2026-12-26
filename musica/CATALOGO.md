@@ -75,3 +75,4 @@ Regla: no repetir la misma canción en dos piezas seguidas.
 - 2027-01-11 Divorcio por la sola voluntad (reel con voz) → yourtunes-piano-and-strings
 - 2027-01-12 Volvieron los juzgados (reel con voz) → zephiramusic-lofi-reel
 - 2027-01-14 TikTok Referidos: última oportunidad (post) → yourtunes-world-of-possibilities
+- 2026-12-30 TikTok Referidos: estos son los premios (post) → yourtunes-inspiring-energetic-and-uplifting-sports
