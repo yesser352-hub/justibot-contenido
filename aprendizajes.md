@@ -6,6 +6,21 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-26 · **Cierre de diciembre** (Metricool, 1 al 25-dic): alcance 17.433 (IG 1.092 IGEV06 · TT 9.107 de 35 videos TKPO07 · FB 4.350 FBEV49 ·
+  YT 2.884 YTEV02 hasta el 23-dic) + 38 seguidores (TT 39 → 67, IG 55 → 62, YT 18 → 21, FB 1) = **17.471 personas** frente a la meta de 1.000.
+  Suscripciones: sin dato en todo el mes (ni Google Analytics ni registros anotados en el Centro de mando). → La meta de «personas» se cumple sola desde la primera semana:
+  para enero la meta tiene que ser de seguidores, comentarios y registros, que son los que no se cumplen solos.
+- 2026-12-26 · Lo que ganó el mes en TikTok (TKPO07): AL DÍA 453 vistas promedio (7 episodios), reels de marca con voz 340 (4), robots 321 (7), carruseles e
+  imágenes 121, referidos 96 y 87. Los robots bajaron frente a noviembre (649 de promedio; 357 sin el robot 01) y no llegaron a la meta de 400. Los dos mejores
+  robots son laborales (robot 10, teletrabajo y cuidado: 792; robot 15, moratoria: 471). → En enero, robots laborales y de familia primero; AL DÍA se queda
+  como el formato más fuerte, pero solo con la noticia que todo el país comenta.
+- 2026-12-26 · Seguidores: +38 en diciembre (noviembre +29), y 28 de ellos en TikTok. Instagram +7 y YouTube +3 se quedaron lejos de la meta (65 y 35). YouTube creció
+  en noviembre con los Shorts de robots (+12) y en diciembre casi nada, aunque 5 Shorts pasaron de 260 vistas (YTEV01, YTVP06). → Hipótesis: el Short trae
+  vistas, pero sin una razón para suscribirse (serie con día fijo) no trae suscriptores. Probar en enero decir «cada martes y viernes, un caso real» en el cierre del Short.
+- 2026-12-26 · Comentarios: 8 en todo diciembre, todos de AL DÍA y robots; ninguno de piezas de marca (TKPO09, IGRE07). El «primer comentario» fijado con la pregunta
+  se propuso en 7 cortes y no se ha probado. → Es la meta más floja del mes y el paso más barato: en enero, que el community manager llene el primer comentario
+  en todas las piezas antes de programarlas.
+
 - 2026-12-24 · Avance de la meta (Metricool, datos del 1 al 23-dic): alcance 15.827 (IG 919 cuentas IGEV06 · TT 8.214 vistas TKPO07 de
   los 32 videos de diciembre · FB 3.862 FBEV49 · YT 2.832 YTEV02 del 1 al 21-dic), seguidores +33 (TT 39 → 64, IG 55 → 60, YT 18 → 21,
   FB 1), web pendiente de conectar (Metricool web marca 0) → **15.860 personas** frente a ~742 que debería llevar. Suscripciones: sin dato
