@@ -1,31 +1,36 @@
-# Referidos de Navidad — «Este es el premio del primer puesto»
+# Referidos de Navidad — «Estos son los premios»
 
-Formato: post de una imagen 1080×1350 (IG y FB) + video con música para TikTok, estilo Expediente. Estado: por aprobar.
-Publicación propuesta: **lunes 28-dic, 12:15 p. m.** Ese día no hay otra publicación en IG, TikTok ni Facebook.
+Formato: post de una imagen 1080×1350 (IG y FB) + video con música para TikTok, estilo Expediente. Estado: guion actualizado, falta rediseñar.
+**26-dic: Carol canceló la salida del lunes 28-dic** y pidió rediseñarla con los premios reales (`2026-12-26-referidos-premios-definidos.md`).
+Fecha nueva propuesta: **sábado 2-ene, 12:15 p. m.** (el robot 19 sale ese día a las 6:30 p. m.). La confirma Carol.
+Lo diseña el diseñador el jueves 31-dic.
 
-**⚠ Antes de diseñar faltan 2 datos de Carol:** [REGALO 1.º PUESTO] (definirlo antes del 26-dic, ideal con una foto propia) y cómo va la carrera
-([DATO DE CAROL]). Sin el regalo, no sale. Sin la cifra, se usa la versión B.
+Nota adhesiva: sin cifra de Carol sobre cómo va la carrera, va la versión B.
 
 ## Gancho elegido (y 2 alternativas)
 
-- **Elegido:** «El afiliado número uno se lleva [REGALO 1.º PUESTO].»
-- Alt. 1: «Ya sabemos qué se gana el primer puesto.»
-- Alt. 2: «Un código. Tres puestos. Este es el premio mayor.»
+- **Elegido:** «El afiliado número uno se lleva 6 meses de JustiBot gratis.»
+- Alt. 1: «Ya sabemos qué se ganan los 3 primeros.»
+- Alt. 2: «Un código. Tres puestos. Estos son los premios.»
 
 ## Texto exacto en pantalla
 
 - Etiqueta: «EXPEDIENTE · PREMIOS»
-- Título: «El afiliado número uno se lleva **[REGALO 1.º PUESTO]**.»
-- Podio: «1.º [REGALO 1.º PUESTO] + 1 mes gratis» · «2.º Regalo de JustiBot + 1 mes gratis» · «3.º 15 días gratis»
+- Título: «El afiliado número uno se lleva **6 meses de JustiBot gratis**.»
+- Podio:
+  - «1.º 6 meses del plan que escojas + termo con logo, bolígrafo grabado y libreta judicial 2027 + 1 mes del plan Municipal para tu socio o judicante»
+  - «2.º 3 meses del plan que escojas + mug y bolígrafo»
+  - «3.º 1 mes del plan que escojas + mug y bolígrafo»
 - Nota adhesiva, versión A: «Así va la carrera: el primero lleva [DATO DE CAROL] referidos registrados.» · versión B: «La carrera sigue abierta.»
 - Pie: «El ranking cierra el 11 de febrero. Mínimo 1 referido que haya pagado. Sujeto a verificación. Reglas y fechas en tu panel de afiliado.»
 - Sello: «REGISTRO: HASTA EL 15 ENE» · logo · botón «Pruébalo gratis · www.justibot.com.co»
+- Imagen: termo, bolígrafo y libreta (foto propia de Carol si la tiene; si no, ilustración sin marcas ajenas).
 
 ## Captions
 
-- Instagram/TikTok: Ya hay premio para el afiliado número uno 🏆 [REGALO 1.º PUESTO] y 1 mes gratis. El segundo se lleva un regalo de JustiBot y 1 mes gratis; el tercero, 15 días gratis. Cuentan los referidos que se registren con tu código hasta el 15 de enero y paguen antes del cierre del ranking, el 11 de febrero (mínimo 1; sujeto a verificación; reglas y fechas en tu panel de afiliado). ¿Todavía no tienes código? Entra a la página y toca «Quiero ser afiliado». ¿Vas por el primer puesto? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
+- Instagram/TikTok: Estos son los premios para los 3 afiliados con más referidos 🏆 1.º: 6 meses del plan que escojas, un termo con logo, un bolígrafo grabado, la libreta judicial 2027 con festivos y vacancia, y 1 mes del plan Municipal para tu socio o judicante. 2.º: 3 meses del plan que escojas, mug y bolígrafo. 3.º: 1 mes del plan que escojas, mug y bolígrafo. Cuentan los referidos que se registren con tu código hasta el 15 de enero y paguen antes del cierre del ranking, el 11 de febrero (mínimo 1; sujeto a verificación; reglas y fechas en tu panel de afiliado). ¿Todavía no tienes código? Entra a la página y toca «Quiero ser afiliado». ¿Vas por el primer puesto? Sí o no 👇 Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #referidos
 - Facebook: igual, con «Pruébalo gratis 👉 https://www.justibot.com.co/».
 
 ## Datos y fuentes
 
-- Premios y reglas: pedido final de Carol del 17-dic y tablero de la campaña. No se nombra a ningún afiliado sin su permiso.
+- Premios: definidos por Carol en el chat el 26-dic (`2026-12-26-referidos-premios-definidos.md`). Reglas: pedido final de Carol del 17-dic y tablero de la campaña. No se nombra a ningún afiliado sin su permiso.

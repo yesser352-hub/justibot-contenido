@@ -10,4 +10,5 @@ Dato confirmado por Carol en el chat el 26-dic. Es la fuente para cualquier piez
 
 Condiciones que siguen igual: cuentan los referidos que pagaron; mínimo 1; sujeto a verificación; el ranking cierra el 11-feb-2027.
 
-Instrucción de Carol: **no actualizar el post del lunes 28-dic** (`2026-12-28-referidos-premio-primer-puesto.md`); se deja como está.
+26-dic (después): Carol canceló la salida del lunes 28-dic y pidió rediseñar ese post con estos premios
+(`2026-12-28-referidos-premio-primer-puesto.md`, ya actualizado). Lo diseña el diseñador el jueves 31-dic.
