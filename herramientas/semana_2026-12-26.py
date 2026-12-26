@@ -1,5 +1,5 @@
 """Diseño del sábado 26-dic-2026 (diseñador). ESTILO EXPEDIENTE. Texto del guion aprobado y actualizado por Carol el 26-dic:
-  premios · mié 30-dic 12:15 p. m. · Referidos de Navidad: estos son los premios (post 1 + video TikTok con música)
+  premios · mié 30-dic 12:15 p. m. · Referidos de Navidad: estos son los premios (post 1 + video TikTok con voz y música)
 Guion: guiones/piezas/2026-12-28-referidos-premio-primer-puesto.md · premios: guiones/piezas/2026-12-26-referidos-premios-definidos.md
 Uso: python3 semana_2026-12-26.py [premios] [premiostt] [prueba]
 """
@@ -59,21 +59,23 @@ POST = [lamina("Expediente · Premios",
      '<span class="cta" style="font-size:30px;padding:22px 34px;margin-top:0">Pruébalo gratis · www.justibot.com.co</span></div>',
   ) + '<div class="clip"></div>']
 
-def puesto(n, a, b, extra=""):
-    return A(lamina("Premios · " + n + " puesto", BIG(n, 300, 0) + H(hl(a), 104, 40) + P(b, 58, 40) + extra, tall=True))
+def fila(n, a, b):
+    return (f'<div class="row" style="padding:30px 0;align-items:flex-start"><div style="font-weight:900;font-size:130px;color:#1d4ed8;min-width:200px;line-height:.9">{n}</div>'
+            f'<div><div style="font-weight:900;font-size:66px;line-height:1.1">{hl(a)}</div><div style="font-weight:600;font-size:50px;color:#334155;margin-top:14px">{b}</div></div></div>')
 
+# Video de TikTok CON VOZ (pedido de Carol, 26-dic). Una escena por frase de la narración del guion.
+# La voz se pone en el PC de Carol: herramientas/voz_reels/semana_2026-12-26.json (escenas con los mismos ms; la primera +100 ms por la portada).
 POST_TT = [
- (4200, A(portada("Premios", f'El afiliado número uno se&nbsp;lleva {hl("6&nbsp;meses de JustiBot gratis.")}', sub="Estos son los premios del top 3.", sello="", size=112, tall=True))),
- (6000, A(lamina("Premios · 1.º puesto", BIG("1.º", 260, 0) + H(hl("6 meses del plan que escojas"), 92, 30)
+ (3600, A(portada("Premios", f'El afiliado número uno se&nbsp;lleva {hl("6&nbsp;meses de JustiBot gratis.")}', sub="Estos son los premios del top 3.", sello="", size=112, tall=True))),
+ (7000, A(lamina("Premios · 1.º puesto", BIG("1.º", 260, 0) + H(hl("6 meses del plan que escojas"), 92, 30)
         + P("+ termo con logo, bolígrafo grabado y libreta judicial 2027", 48, 34)
         + N("+ 1 mes del plan Municipal para tu socio o judicante", 46, 40)
         + '<div style="margin-top:40px">' + ILU(340) + '</div>', tall=True))),
- (4000, puesto("2.º", "3 meses del plan que escojas", "+ mug y bolígrafo")),
- (4000, puesto("3.º", "1 mes del plan que escojas", "+ mug y bolígrafo")),
- (5200, A(lamina("Las reglas", H(f'La carrera {hl("sigue abierta.")}', 112, 0)
-        + P("Registro con tu código: hasta el 15 de enero.", 52, 50)
-        + S(PIE_TXT, 40, 50), tall=True))),
- (4000, A(cierre("Cierre", f'¿Vas por el primer puesto? {hl("Sí o no.")}', sello="", tall=True, frase_size=108)[:-6]
+ (5600, A(lamina("Premios · 2.º y 3.º puesto", '<div class="a">' + fila("2.º", "3 meses del plan que escojas", "+ mug y bolígrafo") + '</div>'
+        + '<div class="a">' + fila("3.º", "1 mes del plan que escojas", "+ mug y bolígrafo") + '</div>', tall=True))),
+ (4800, A(lamina("Las reglas", H(f'Registro con tu código: {hl("hasta el 15 de enero.")}', 100, 0)
+        + N("Mínimo 1 referido que haya pagado · Sujeto a verificación · Ranking hasta el 11 de febrero", 46, 60), tall=True))),
+ (4600, A(cierre("Cierre", '¿Vas por el primer puesto?', sub=f'Toca {hl("«Quiero ser afiliado».")}', sello="", tall=True, frase_size=108, sub_size=60)[:-6]
         + '<div class="stamp s" style="position:relative!important;display:inline-block;align-self:flex-start;right:auto;bottom:auto;margin:80px 0 0 20px;font-size:44px;border-width:7px">REGISTRO: HASTA EL 15 ENE</div></div>')),
 ]
 
