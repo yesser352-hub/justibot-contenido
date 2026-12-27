@@ -76,3 +76,6 @@ Regla: no repetir la misma canción en dos piezas seguidas.
 - 2027-01-12 Volvieron los juzgados (reel con voz) → zephiramusic-lofi-reel
 - 2027-01-14 TikTok Referidos: última oportunidad (post) → yourtunes-world-of-possibilities
 - 2026-12-30 TikTok Referidos: estos son los premios (post) → yourtunes-inspiring-energetic-and-uplifting-sports
+- 2026-12-28 TikTok Inocentadas del litigante (carrusel) → bluelike_u-3-switch-up-anime-instrumental-theme-song-free
+- 2026-12-30 TikTok Propósitos 2027 (post) → grumpynora-lay-back
+- 2027-01-01 TikTok Feliz 2027 (post) → yourtunes-feel-the-touch
