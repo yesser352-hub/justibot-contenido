@@ -7,6 +7,7 @@ import re, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from estilo_expediente import portada, lamina, cierre, shoot, render_reel, LOGO, HEAD, OUT, ANIM_JS
 from playwright.sync_api import sync_playwright
+from ilu_premios import REGALOS
 
 def A(html):
     html = re.sub(r'class="(kicker|h|p|note|lbl|big|cta|logo|small|row|ilu)"', r'class="\1 a"', html)
@@ -107,15 +108,15 @@ def HERO(ilu=260, stamp=56, h=200, registro=True, rs=24):
 
 def HERO2(w=820, h=470, st=64):
     return (f'<div style="position:relative;height:{h}px;margin-top:30px">'
-            f'<div style="position:absolute;left:-20px;top:0">{ILU2(w)}</div>'
-            f'<div class="stamp" style="position:absolute!important;left:40px;right:auto;top:-6px;bottom:auto;font-size:{st}px;border-width:9px;padding:12px 24px;transform:rotate(-10deg);white-space:nowrap;line-height:1;text-align:center;background:rgba(246,241,228,.92)">6 MESES<br>GRATIS</div></div>')
+            f'<div style="position:absolute;left:-10px;top:-10px">{REGALOS(w)}</div>'
+            f'<div class="stamp" style="position:absolute!important;left:30px;right:auto;top:0px;bottom:auto;font-size:{st}px;border-width:7px;padding:10px 20px;transform:rotate(-8deg);white-space:nowrap;line-height:1;text-align:center;background:rgba(246,241,228,.92)">6 MESES GRATIS</div></div>')
 
 # Pedido de Carol (26-dic, 3.ª vuelta): «mucha letra y no se entiende». Solo gancho + regalos + para quién + botón.
 # El podio completo y las reglas van en el texto de la publicación (caption) y en el video de TikTok.
 POST = [lamina("Expediente · Premios",
    H(f'Te regalamos {hl("6&nbsp;meses de JustiBot.")}', 80, 14)
    + H("Pero solo a uno.", 66, 14)
-   + HERO2(700, 400, 54)
+   + HERO2(700, 410, 40)
    + P(f'Para el afiliado con <b>más referidos</b>. Registro con tu código hasta el 15 de enero.', 36, 10)
    + S("Mínimo 1 referido que haya pagado · Sujeto a verificación", 22, 16)
    + f'<div style="position:absolute;left:80px;right:80px;bottom:34px;display:flex;align-items:center;gap:26px"><img src="{LOGO}" style="width:170px;filter:invert(1) brightness(.2)">'
@@ -130,12 +131,12 @@ def fila(n, a, b):
 # La voz se pone en el PC de Carol: herramientas/voz_reels/semana_2026-12-26.json (escenas con los mismos ms; la primera +100 ms por la portada). 26-dic noche: portada y frase 1 con el gancho nuevo de Carol.
 POST_TT = [
  (4300, A(lamina("Expediente · Premios", H(f'Te regalamos {hl("6&nbsp;meses de JustiBot.")}', 118, 0) + H("Pero solo a uno.", 96, 30)
-        + f'<div style="margin-top:70px;display:flex;flex-direction:column;align-items:center">{ILU(380)}'
+        + f'<div style="margin-top:60px;display:flex;flex-direction:column;align-items:center">{REGALOS(760)}'
         + '<div class="stamp" style="position:relative!important;right:auto;bottom:auto;display:inline-block;font-size:84px;border-width:10px;padding:14px 32px;transform:rotate(-8deg);white-space:nowrap;margin-top:-30px;background:rgba(246,241,228,.85)">6 MESES GRATIS</div></div>', tall=True)) + '<div class="clip"></div>'),
  (7000, A(lamina("Premios · 1.º puesto", BIG("1.º", 260, 0) + H(hl("6 meses del plan que escojas"), 92, 30)
         + P("+ termo con logo, bolígrafo grabado y libreta judicial 2027", 48, 34)
         + N("+ 1 mes del plan Municipal para tu socio o judicante", 46, 40)
-        + '<div style="margin-top:40px">' + ILU(340) + '</div>', tall=True))),
+        + '<div style="margin-top:30px">' + REGALOS(600) + '</div>', tall=True))),
  (5600, A(lamina("Premios · 2.º y 3.º puesto", '<div class="a">' + fila("2.º", "3 meses del plan que escojas", "+ mug y bolígrafo") + '</div>'
         + '<div class="a">' + fila("3.º", "1 mes del plan que escojas", "+ mug y bolígrafo") + '</div>', tall=True))),
  (4800, A(lamina("Las reglas", H(f'Registro con tu código: {hl("hasta el 15 de enero.")}', 100, 0)
