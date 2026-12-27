@@ -1,6 +1,6 @@
 # Referidos de Navidad — «Estos son los premios»
 
-Formato: post de una imagen 1080×1350 (IG y FB) + video con música para TikTok, estilo Expediente. Estado: diseñado el 26-dic (piezas/2026-12-30-referidos-premios.md).
+Formato: post de una imagen 1080×1350 (IG y FB) + video con música para TikTok, estilo Expediente. Estado: diseñado el 26-dic y rediseñado esa misma noche con el gancho nuevo (piezas/2026-12-30-referidos-premios.md).
 **26-dic: Carol canceló la salida del lunes 28-dic** y pidió rediseñarla con los premios reales (`2026-12-26-referidos-premios-definidos.md`).
 Fecha nueva (Carol, 26-dic): **miércoles 30-dic, 12:15 p. m.** (Instagram, Facebook, TikTok).
 Diseñador lanzado el sábado 26-dic para tenerlo antes del 30.

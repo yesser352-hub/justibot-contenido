@@ -39,23 +39,29 @@ PREMIOS = [
  ("2.º", "3 meses del plan que escojas", "+ mug y bolígrafo"),
  ("3.º", "1 mes del plan que escojas", "+ mug y bolígrafo"),
 ]
-def podio(d=58, t=34, s=27, pad=13):
+def podio(d=58, t=34, s=27, pad=13, mw=560):
     return '<div style="margin-top:20px">' + "".join(
         f'<div class="row" style="padding:{pad}px 0;align-items:flex-start"><div style="font-weight:900;font-size:{d}px;color:#1d4ed8;min-width:110px;line-height:1">{a}</div>'
-        f'<div style="max-width:560px"><div style="font-weight:900;font-size:{t}px;line-height:1.15">{b}</div>'
+        f'<div style="max-width:{mw}px"><div style="font-weight:900;font-size:{t}px;line-height:1.15">{b}</div>'
         f'<div style="font-weight:600;font-size:{s}px;line-height:1.3;color:#334155;margin-top:4px">{c}</div></div></div>' for a, b, c in PREMIOS) + '</div>'
 
 PIE_TXT = "El ranking cierra el 11 de febrero. Mínimo 1 referido que haya pagado. Sujeto a verificación. Reglas y fechas en tu panel de afiliado."
 
+# 26-dic (noche): gancho nuevo elegido por Carol. Sello rojo enorme «6 MESES GRATIS» y el premio en primer plano.
+def HERO(ilu=260, stamp=56, h=200, registro=True, rs=24):
+    reg = (f'<div class="stamp" style="position:relative!important;right:auto;bottom:auto;display:inline-block;font-size:{rs}px;border-width:5px;padding:8px 14px;margin-top:26px;transform:rotate(-4deg)">REGISTRO: HASTA EL 15 ENE</div>') if registro else ""
+    return (f'<div style="display:flex;align-items:center;justify-content:space-between;height:{h}px;margin-top:10px">'
+            f'<div style="flex:none">{ILU(ilu)}</div>'
+            f'<div style="text-align:right;padding-right:6px"><div class="stamp" style="position:relative!important;right:auto;bottom:auto;display:inline-block;font-size:{stamp}px;border-width:9px;padding:12px 26px;transform:rotate(-8deg);white-space:nowrap">6 MESES GRATIS</div><br>{reg}</div></div>')
+
 POST = [lamina("Expediente · Premios",
-   H(f'El afiliado número uno se&nbsp;lleva {hl("6 meses de JustiBot gratis.")}', 66, 18)
-   + '<div style="position:relative">' + podio(d=54, t=33, s=26, pad=11)
-   + '<div style="position:absolute;right:-10px;bottom:6px">' + ILU(170) + '</div></div>'
-   + '<div style="display:flex;align-items:center;justify-content:space-between;margin-top:22px">'
-   + N("La carrera sigue abierta.", 34, 0, "padding:20px 26px;white-space:nowrap")
-   + '<div class="stamp" style="position:relative!important;right:auto;bottom:auto;font-size:24px;border-width:5px;padding:8px 14px;margin-right:10px">REGISTRO: HASTA EL 15 ENE</div></div>'
-   + S(PIE_TXT, 22, 18)
-   + f'<div style="position:absolute;left:80px;right:80px;bottom:36px;display:flex;align-items:center;gap:26px"><img src="{LOGO}" style="width:170px;filter:invert(1) brightness(.2)">'
+   H(f'Te regalamos {hl("6&nbsp;meses de&nbsp;JustiBot.")} Pero&nbsp;solo&nbsp;a&nbsp;uno.', 72, 14)
+   + HERO(230, 54, 180)
+   + podio(d=44, t=30, s=22, pad=6, mw=680)
+   + '<div style="display:flex;align-items:center;gap:28px;margin-top:14px">'
+   + N("La carrera sigue abierta.", 28, 0, "padding:14px 20px;white-space:nowrap;flex:none")
+   + S(PIE_TXT, 20, 0) + '</div>'
+   + f'<div style="position:absolute;left:80px;right:80px;bottom:34px;display:flex;align-items:center;gap:26px"><img src="{LOGO}" style="width:170px;filter:invert(1) brightness(.2)">'
      '<span class="cta" style="font-size:30px;padding:22px 34px;margin-top:0">Pruébalo gratis · www.justibot.com.co</span></div>',
   ) + '<div class="clip"></div>']
 
@@ -64,9 +70,11 @@ def fila(n, a, b):
             f'<div><div style="font-weight:900;font-size:66px;line-height:1.1">{hl(a)}</div><div style="font-weight:600;font-size:50px;color:#334155;margin-top:14px">{b}</div></div></div>')
 
 # Video de TikTok CON VOZ (pedido de Carol, 26-dic). Una escena por frase de la narración del guion.
-# La voz se pone en el PC de Carol: herramientas/voz_reels/semana_2026-12-26.json (escenas con los mismos ms; la primera +100 ms por la portada).
+# La voz se pone en el PC de Carol: herramientas/voz_reels/semana_2026-12-26.json (escenas con los mismos ms; la primera +100 ms por la portada). 26-dic noche: portada y frase 1 con el gancho nuevo de Carol.
 POST_TT = [
- (3600, A(portada("Premios", f'El afiliado número uno se&nbsp;lleva {hl("6&nbsp;meses de JustiBot gratis.")}', sub="Estos son los premios del top 3.", sello="", size=112, tall=True))),
+ (4300, A(lamina("Expediente · Premios", H(f'Te regalamos {hl("6&nbsp;meses de JustiBot.")}', 118, 0) + H("Pero solo a uno.", 96, 30)
+        + f'<div style="margin-top:70px;display:flex;flex-direction:column;align-items:center">{ILU(380)}'
+        + '<div class="stamp" style="position:relative!important;right:auto;bottom:auto;display:inline-block;font-size:84px;border-width:10px;padding:14px 32px;transform:rotate(-8deg);white-space:nowrap;margin-top:-30px;background:rgba(246,241,228,.85)">6 MESES GRATIS</div></div>', tall=True)) + '<div class="clip"></div>'),
  (7000, A(lamina("Premios · 1.º puesto", BIG("1.º", 260, 0) + H(hl("6 meses del plan que escojas"), 92, 30)
         + P("+ termo con logo, bolígrafo grabado y libreta judicial 2027", 48, 34)
         + N("+ 1 mes del plan Municipal para tu socio o judicante", 46, 40)

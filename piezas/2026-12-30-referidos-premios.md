@@ -1,5 +1,5 @@
 # Referidos de Navidad · Estos son los premios (1.º, 2.º y 3.º)
-- Estado: por aprobar · borradores en Metricool (26-dic): IG -7584357967517891609 · FB -5792337729079197035 · TikTok 1213836993903021328 (video con música; si llega la versión con voz antes del 30, se cambia). Diseñada el 26-dic (estilo expediente). Reemplaza la versión del 28-dic (cancelada por Carol el 26-dic).
+- Estado: por aprobar · borradores en Metricool (26-dic): IG -7584357967517891609 · FB -5792337729079197035 · TikTok 1213836993903021328 (video con música; si llega la versión con voz antes del 30, se cambia). Diseñada el 26-dic (estilo expediente). **Rediseñada el 26-dic en la noche con el gancho nuevo de Carol** («Te regalamos 6 meses de JustiBot. Pero solo a uno.», sello rojo enorme «6 MESES GRATIS» y termo, bolígrafo y libreta en primer plano); borradores de Metricool actualizados con la imagen y el video nuevos. Reemplaza la versión del 28-dic (cancelada por Carol el 26-dic).
 - Formato: Post de una imagen 1080×1350 (IG y FB) + video 1080×1920 para TikTok con voz y música (unos 30 s; pedido de Carol del 26-dic)
 - Día y hora: miércoles 30-dic, 12:15 p. m. · Instagram, Facebook, TikTok
 - Archivos: 2026-12/referidos-premios/premios_referidos_1.png · TikTok: premios_referidos_tiktok_voz.mp4 (sale cuando Carol corra poner-voz-reels.bat; mientras tanto, premios_referidos_tiktok_musica.mp4 es la versión solo con música) · base sin audio: premios_referidos_tiktok.mp4 · portada: premios_referidos_tiktok_portada.png
@@ -8,7 +8,7 @@
 - Imagen: ilustración propia (libreta 2027, bolígrafo y termo), sin marcas ajenas. Nota adhesiva: versión B «La carrera sigue abierta» (no hay cifra de Carol).
 - Script: herramientas/semana_2026-12-26.py · Guion: guiones/piezas/2026-12-28-referidos-premio-primer-puesto.md · Premios: guiones/piezas/2026-12-26-referidos-premios-definidos.md
 - Narración por escena (texto del guion):
-  1. Portada «El afiliado número uno se lleva 6 meses de JustiBot gratis» → «¿Ya sabes qué se gana el afiliado número uno de JustiBot?»
+  1. Portada «Te regalamos 6 meses de JustiBot. Pero solo a uno.» + sello «6 MESES GRATIS» → «Te regalamos seis meses de JustiBot. Pero solo a uno. El afiliado número uno.»
   2. 1.º puesto → «Seis meses gratis del plan que escoja, un termo con logo, un bolígrafo grabado, la libreta judicial dos mil veintisiete con festivos y vacancia, y un mes del plan Municipal para su socio o judicante.»
   3. 2.º y 3.º → «El segundo: tres meses gratis, mug y bolígrafo. El tercero: un mes gratis, mug y bolígrafo.»
   4. Reglas (en pantalla: mínimo 1 referido que haya pagado · sujeto a verificación · ranking hasta el 11 de febrero) → «Cuentan los referidos que se registren con tu código hasta el quince de enero y paguen.»
