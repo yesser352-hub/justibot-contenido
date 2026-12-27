@@ -34,6 +34,57 @@ def ILU(w=300):
       '<rect x="232" y="22" width="56" height="190" rx="22" fill="#0a1525"/><rect x="236" y="8" width="48" height="26" rx="8" fill="#64748b"/>'
       '<rect x="232" y="96" width="56" height="34" fill="#3b82f6"/></svg>')
 
+# 26-dic (2.ª vuelta): Carol dice que los regalos se ven pobres. Ilustración propia más rica (vector, sin IA ni marcas ajenas):
+# libreta de tapa dura con moño, termo de acero con el logo y bolígrafo metálico grabado.
+def ILU2(w=620):
+    logo = LOGO
+    return (f'<svg class="ilu" width="{w}" viewBox="0 0 620 360" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">'
+      '<defs>'
+      '<linearGradient id="cov" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset=".55" stop-color="#1d4ed8"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient>'
+      '<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1f2937"/><stop offset=".18" stop-color="#4b5563"/><stop offset=".32" stop-color="#e5e7eb"/><stop offset=".42" stop-color="#9ca3af"/><stop offset=".75" stop-color="#374151"/><stop offset="1" stop-color="#111827"/></linearGradient>'
+      '<linearGradient id="cap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0f172a"/><stop offset=".35" stop-color="#475569"/><stop offset=".5" stop-color="#cbd5e1"/><stop offset="1" stop-color="#0f172a"/></linearGradient>'
+      '<linearGradient id="pen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset=".35" stop-color="#64748b"/><stop offset=".5" stop-color="#e2e8f0"/><stop offset=".7" stop-color="#334155"/><stop offset="1" stop-color="#0f172a"/></linearGradient>'
+      '<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset=".5" stop-color="#d97706"/><stop offset="1" stop-color="#fcd34d"/></linearGradient>'
+      '<linearGradient id="rib" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ef4444"/><stop offset="1" stop-color="#b91c1c"/></linearGradient>'
+      '<radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0a1525" stop-opacity=".35"/><stop offset="1" stop-color="#0a1525" stop-opacity="0"/></radialGradient>'
+      '</defs>'
+      '<ellipse cx="300" cy="338" rx="290" ry="22" fill="url(#sh)"/>'
+      # libreta de tapa dura
+      '<g transform="rotate(-7 190 220)">'
+      '<rect x="62" y="96" width="250" height="232" rx="10" fill="#e7dcc3"/>'
+      '<rect x="66" y="100" width="242" height="226" rx="9" fill="#f8f4ea"/>'
+      + "".join(f'<line x1="70" y1="{104+i*4}" x2="306" y2="{104+i*4}" stroke="#d6cbb2" stroke-width="1"/>' for i in range(0)) +
+      '<rect x="50" y="84" width="252" height="236" rx="12" fill="url(#cov)"/>'
+      '<rect x="50" y="84" width="26" height="236" rx="10" fill="#0a1525" opacity=".35"/>'
+      '<rect x="88" y="104" width="196" height="196" rx="8" fill="none" stroke="url(#gold)" stroke-width="3"/>'
+      '<text x="192" y="158" text-anchor="middle" font-family="IBM Plex Mono,monospace" font-weight="500" font-size="13" letter-spacing="2" fill="#fde68a">LIBRETA JUDICIAL</text>'
+      '<text x="192" y="222" text-anchor="middle" font-family="Inter Display,Inter,sans-serif" font-weight="900" font-size="64" fill="url(#gold)">2027</text>'
+      '<text x="192" y="254" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="14" fill="#bfdbfe">Festivos y vacancia</text>'
+      '<rect x="270" y="84" width="12" height="236" fill="#0a1525" opacity=".55"/>'
+      # moño rojo
+      '<rect x="50" y="272" width="252" height="20" fill="url(#rib)"/><rect x="80" y="84" width="18" height="236" fill="url(#rib)"/>'
+      '<g transform="translate(-71 96)"><path d="M160 186 C120 140 92 150 104 176 C112 194 140 192 160 186Z" fill="#dc2626"/><path d="M160 186 C200 140 228 150 216 176 C208 194 180 192 160 186Z" fill="#dc2626"/>'
+      '<path d="M160 186 C150 214 138 232 126 246" stroke="#b91c1c" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M160 186 C170 214 184 232 196 246" stroke="#b91c1c" stroke-width="12" fill="none" stroke-linecap="round"/>'
+      '<circle cx="160" cy="186" r="15" fill="#ef4444"/><path d="M110 168 C122 160 138 166 150 178" stroke="#fca5a5" stroke-width="3" fill="none" opacity=".7"/></g>'
+      '</g>'
+      # bolígrafo metálico grabado
+      '<g transform="rotate(-24 360 300)">'
+      '<rect x="250" y="288" width="250" height="20" rx="10" fill="url(#pen)"/>'
+      '<rect x="300" y="286" width="56" height="24" rx="4" fill="url(#gold)"/>'
+      '<polygon points="500,290 530,298 500,306" fill="#94a3b8"/><rect x="250" y="288" width="40" height="20" rx="10" fill="#0f172a"/>'
+      '<rect x="262" y="281" width="70" height="7" rx="3" fill="url(#gold)"/>'
+      '<text x="430" y="302" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="11" letter-spacing="1" fill="#e2e8f0" opacity=".9">JustiBot</text>'
+      '</g>'
+      # termo de acero con logo
+      '<rect x="420" y="70" width="124" height="262" rx="40" fill="url(#steel)"/>'
+      '<rect x="426" y="20" width="112" height="66" rx="18" fill="url(#cap)"/>'
+      '<rect x="420" y="80" width="124" height="10" fill="#0f172a" opacity=".6"/>'
+      '<rect x="420" y="250" width="124" height="14" fill="#1d4ed8"/>'
+      '<rect x="448" y="96" width="10" height="220" rx="5" fill="#fff" opacity=".35"/>'
+      '<circle cx="482" cy="170" r="40" fill="#0a1525" opacity=".85"/>'
+      f'<image href="{logo}" xlink:href="{logo}" x="452" y="142" width="60" height="56" preserveAspectRatio="xMidYMid meet"/>'
+      '</svg>')
+
 PREMIOS = [
  ("1.º", "6 meses del plan que escojas", "+ termo con logo, bolígrafo grabado y libreta judicial 2027 + 1 mes del plan Municipal para tu socio o judicante"),
  ("2.º", "3 meses del plan que escojas", "+ mug y bolígrafo"),
@@ -54,13 +105,19 @@ def HERO(ilu=260, stamp=56, h=200, registro=True, rs=24):
             f'<div style="flex:none">{ILU(ilu)}</div>'
             f'<div style="text-align:right;padding-right:6px"><div class="stamp" style="position:relative!important;right:auto;bottom:auto;display:inline-block;font-size:{stamp}px;border-width:9px;padding:12px 26px;transform:rotate(-8deg);white-space:nowrap">6 MESES GRATIS</div><br>{reg}</div></div>')
 
+def HERO2(w=820, h=470, st=64):
+    return (f'<div style="position:relative;height:{h}px;margin-top:30px">'
+            f'<div style="position:absolute;left:-20px;top:0">{ILU2(w)}</div>'
+            f'<div class="stamp" style="position:absolute!important;left:40px;right:auto;top:-6px;bottom:auto;font-size:{st}px;border-width:9px;padding:12px 24px;transform:rotate(-10deg);white-space:nowrap;line-height:1;text-align:center;background:rgba(246,241,228,.92)">6 MESES<br>GRATIS</div></div>')
+
+# Pedido de Carol (26-dic, 3.ª vuelta): «mucha letra y no se entiende». Solo gancho + regalos + para quién + botón.
+# El podio completo y las reglas van en el texto de la publicación (caption) y en el video de TikTok.
 POST = [lamina("Expediente · Premios",
-   H(f'Te regalamos {hl("6&nbsp;meses de&nbsp;JustiBot.")} Pero&nbsp;solo&nbsp;a&nbsp;uno.', 72, 14)
-   + HERO(230, 54, 180)
-   + podio(d=44, t=30, s=22, pad=6, mw=680)
-   + '<div style="display:flex;align-items:center;gap:28px;margin-top:14px">'
-   + N("La carrera sigue abierta.", 28, 0, "padding:14px 20px;white-space:nowrap;flex:none")
-   + S(PIE_TXT, 20, 0) + '</div>'
+   H(f'Te regalamos {hl("6&nbsp;meses de JustiBot.")}', 80, 14)
+   + H("Pero solo a uno.", 66, 14)
+   + HERO2(700, 400, 54)
+   + P(f'Para el afiliado con <b>más referidos</b>. Registro con tu código hasta el 15 de enero.', 36, 10)
+   + S("Mínimo 1 referido que haya pagado · Sujeto a verificación", 22, 16)
    + f'<div style="position:absolute;left:80px;right:80px;bottom:34px;display:flex;align-items:center;gap:26px"><img src="{LOGO}" style="width:170px;filter:invert(1) brightness(.2)">'
      '<span class="cta" style="font-size:30px;padding:22px 34px;margin-top:0">Pruébalo gratis · www.justibot.com.co</span></div>',
   ) + '<div class="clip"></div>']
