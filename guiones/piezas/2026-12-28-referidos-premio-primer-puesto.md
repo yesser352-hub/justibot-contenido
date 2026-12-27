@@ -9,14 +9,16 @@ Nota adhesiva: sin cifra de Carol sobre cómo va la carrera, va la versión B.
 
 ## Gancho elegido (y 2 alternativas)
 
-- **Elegido:** «El afiliado número uno se lleva 6 meses de JustiBot gratis.»
+- **Elegido (Carol, 26-dic):** «Te regalamos 6 meses de JustiBot. Pero solo a uno.»
+- Antes: «El afiliado número uno se lleva 6 meses de JustiBot gratis.» (Carol: no llamaba la atención)
 - Alt. 1: «Ya sabemos qué se ganan los 3 primeros.»
 - Alt. 2: «Un código. Tres puestos. Estos son los premios.»
 
 ## Texto exacto en pantalla
 
 - Etiqueta: «EXPEDIENTE · PREMIOS»
-- Título: «El afiliado número uno se lleva **6 meses de JustiBot gratis**.»
+- Título: «Te regalamos **6 meses de JustiBot**. Pero solo a uno.»
+- Sello rojo enorme, girado: «6 MESES GRATIS». Termo, bolígrafo y libreta en primer plano (que se vea el premio; que llame la atención en el feed)
 - Podio:
   - «1.º 6 meses del plan que escojas + termo con logo, bolígrafo grabado y libreta judicial 2027 + 1 mes del plan Municipal para tu socio o judicante»
   - «2.º 3 meses del plan que escojas + mug y bolígrafo»
@@ -31,7 +33,7 @@ Nota adhesiva: sin cifra de Carol sobre cómo va la carrera, va la versión B.
 El video de TikTok no va solo con música: lleva narración (voz de Gonzalo, se genera en el PC de Carol con poner-voz-reels.bat) y música suave de fondo.
 Unos 28 s. Cada frase con su lámina o texto en pantalla, en estilo expediente.
 
-1. (gancho, lámina «EXPEDIENTE · PREMIOS») ¿Ya sabes qué se gana el afiliado número uno de JustiBot?
+1. (gancho, título grande y sello «6 MESES GRATIS») Te regalamos seis meses de JustiBot. Pero solo a uno. El afiliado número uno.
 2. (1.º puesto) Seis meses gratis del plan que escoja, un termo con logo, un bolígrafo grabado, la libreta judicial dos mil veintisiete con festivos y vacancia, y un mes del plan Municipal para su socio o judicante.
 3. (2.º y 3.º) El segundo: tres meses gratis, mug y bolígrafo. El tercero: un mes gratis, mug y bolígrafo.
 4. (reglas; en pantalla: «Mínimo 1 referido que haya pagado · Sujeto a verificación · Ranking hasta el 11 de febrero») Cuentan los referidos que se registren con tu código hasta el quince de enero y paguen.
