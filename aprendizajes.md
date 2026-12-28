@@ -6,6 +6,17 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-28 · Avance de la meta (Metricool, datos del 1 al 27-dic): alcance 19.091 (IG 1.254 cuentas IGEV06 · TT 10.093 vistas TKPO07 de 37 videos ·
+  FB 4.766 FBEV49 · YT 2.978 YTEV02 del 1 al 25-dic) + 40 seguidores (TT 39 → 68, IG 55 → 62, YT 18 → 21, FB 1 → 2), web pendiente de conectar →
+  **19.131 personas** frente a ~871 que debería llevar. Suscripciones: sin dato (debería ~26). → Personas cumplida; las suscripciones solo se pueden saber si Carol anota los registros.
+- 2026-12-28 · Los reels con voz sobre la vacancia sostienen ~400 en TikTok: Objeción ep. 4 398, Sin novedad ep. 4 388, Vacaciones con el portátil 430; el Traductor ep. 3,
+  que no habla de un momento del abogado, 154. Los carruseles e imágenes siguen en ~120 (TKPO07). Tres datos: ya es regla. → Las piezas guardables de la semana (cuota de alimentos,
+  calendario 2027) salen con voz en TikTok, no solo con música.
+- 2026-12-28 · Robot 18 (laboral, SL684-2026): en Instagram 119 personas en 1,5 días y solo el 43 % lo salta en 3 s, la mejor retención de diciembre (resto 48-88 %, IGRE11 e IGRE30);
+  352 en TikTok. Los 3 mejores robots del mes son laborales (792, 471, 352). → Es el candidato para la pauta de $50.000 mientras está fresco; el próximo robot laboral, primero en Instagram.
+- 2026-12-28 · Primer comentario: las 15 publicaciones nuevas de la semana ya lo llevan (primera vez); robots 21 y 19 y los Shorts no. Comentarios: ninguno nuevo (8 en diciembre). → Se puede medir
+  desde esta semana si el primer comentario trae respuestas: comparar comentarios del 28-dic al 3-ene con los 8 de diciembre.
+
 - 2026-12-26 · **Cierre de diciembre** (Metricool, 1 al 25-dic): alcance 17.433 (IG 1.092 IGEV06 · TT 9.107 de 35 videos TKPO07 · FB 4.350 FBEV49 ·
   YT 2.884 YTEV02 hasta el 23-dic) + 38 seguidores (TT 39 → 67, IG 55 → 62, YT 18 → 21, FB 1) = **17.471 personas** frente a la meta de 1.000.
   Suscripciones: sin dato en todo el mes (ni Google Analytics ni registros anotados en el Centro de mando). → La meta de «personas» se cumple sola desde la primera semana:
