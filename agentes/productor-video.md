@@ -84,3 +84,14 @@
   `render-23.bat` quedaron escritos en `videos\out`.
 - El robot 24 (guion aprobado) queda para la próxima semana (tope de 2 por semana).
 - Portada: elegir una palabra de la escena 1 cuando el holograma del gancho ya está completo (22: `palabra:pleito`, 23: `palabra:acab`).
+
+## Notas del 29-dic-2026 (robots 25 y 26, AD14 y AD15)
+
+- Ejecución sin acceso al PC (la tarea corrió en la nube sin la computadora): código en ramas y render pendiente. No se pudieron escribir .bat.
+  Comando único de la semana para Git Bash: `herramientas/video/render-semana-2026-12-29.sh` (robots 22, 23, 25 y 26 desde la rama del 26, que
+  trae a los otros; AD14 y AD15 desde `videos/aldia`; repite la unión).
+- Robots de campaña (no son casos): 25 (`src/referidos/`, ReferidosShort) y 26 (`src/premios/`, PremiosShort), copiados del 23. La escena 6 no
+  es el cierre de siempre, así que la interfaz de la app de las tomas 9-10 se cambió por un holograma propio (`drawPlazo`) y las claves `K` de la
+  escena 6 apuntan a otras palabras. En el 25 se quitó el zumbido de «error» del score.
+- Elegidos por fecha (campaña con registro hasta el 15-ene): 25 (lun 4-ene) y 26 (jue 7-ene). El robot 24 (15-ene) pasa a la próxima tanda.
+- Estimador de tiempos sin voz (palabras por letras + pausas, mp3 en silencio) usado para cuadros de prueba: ~55 s; la voz real los reemplaza.
