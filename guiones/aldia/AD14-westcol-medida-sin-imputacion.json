@@ -1,0 +1,118 @@
+{
+  "id": "AD14",
+  "numero": 14,
+  "titulo": "Westcol: el juez negó la medida de aseguramiento",
+  "ticker": [
+    "IBAGUÉ: JUEZ NIEGA MEDIDA DE ASEGURAMIENTO CONTRA WESTCOL",
+    "SIGUE LA INDAGACIÓN POR DISCRIMINACIÓN Y HOSTIGAMIENTO",
+    "NO HA SIDO IMPUTADO: SE PRESUME INOCENTE",
+    "JUSTIBOT AL DÍA · HISTORIAS REALES, DEBATES SIN FILTROS"
+  ],
+  "lineas": [
+    {
+      "quien": "ella",
+      "texto": "Buenas noches. Esto es JustiBot al día: historias reales y debates sin filtros. Soy Carol Rodríguez.",
+      "gesto": "abierta",
+      "cara": "sonrisa"
+    },
+    {
+      "quien": "el",
+      "texto": "Y yo soy Yesser Palacios. Hoy: pidieron brazalete electrónico para Westcol, y el juez dijo que no.",
+      "gesto": "explica",
+      "cara": "sorpresa"
+    },
+    {
+      "quien": "ella",
+      "texto": "Pasó el veintitrés de diciembre en Ibagué, ante el Juzgado diecisiete con función de control de garantías.",
+      "gesto": "senala",
+      "lado": -1,
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "caso",
+        "lugar": "Ibagué, Tolima",
+        "fecha": "23 de diciembre de 2026",
+        "titular": "Juez niega medida de aseguramiento contra Westcol",
+        "fuente": "Minuto60 · El Universal · IFM"
+      },
+      "zocalo": "JUEZ NIEGA MEDIDA DE ASEGURAMIENTO CONTRA WESTCOL"
+    },
+    {
+      "quien": "el",
+      "texto": "La pidió el abogado que lo denunció: una medida no privativa de la libertad, con brazalete electrónico y presentaciones periódicas.",
+      "gesto": "mesa"
+    },
+    {
+      "quien": "ella",
+      "texto": "La Fiscalía lo investiga por presuntos actos de discriminación y hostigamiento. Está en indagación: no ha sido imputado.",
+      "cara": "seria",
+      "pantalla": {
+        "tipo": "estado",
+        "etapa": "investigado",
+        "nota": "Indagación · sin imputación"
+      }
+    },
+    {
+      "quien": "robot",
+      "texto": "Y no ha sido imputado ni condenado: se presume inocente."
+    },
+    {
+      "quien": "robot",
+      "texto": "La norma: la medida la pide el fiscal; y si no la pide, la víctima o su apoderado pueden pedirla al juez de garantías.",
+      "toma": "pantalla",
+      "pantalla": {
+        "tipo": "norma",
+        "norma": "Artículo 306 · Ley 906 de 2004",
+        "titulo": "Solicitud de medida de aseguramiento",
+        "texto": "«La víctima o su apoderado podrán solicitar al Juez de Control de Garantías…»"
+      }
+    },
+    {
+      "quien": "el",
+      "texto": "La defensa dijo que la petición era improcedente: que una medida va después de la imputación, y que las restricciones eran excesivas.",
+      "gesto": "explica"
+    },
+    {
+      "quien": "ella",
+      "texto": "Ojo: las notas no cuentan los motivos del juez. Y negar la medida no es absolverlo: la investigación sigue.",
+      "gesto": "mesa",
+      "cara": "seria"
+    },
+    {
+      "quien": "el",
+      "texto": "La decisión se puede apelar. Y la Fiscalía decidirá si lo llama a imputación.",
+      "gesto": "abierta"
+    },
+    {
+      "quien": "ella",
+      "texto": "Les preguntamos a ustedes, abogados: ¿se puede pedir medida de aseguramiento antes de la imputación? Sí o no.",
+      "gesto": "abierta",
+      "cara": "sonrisa",
+      "pantalla": {
+        "tipo": "pregunta",
+        "texto": "¿Medida de aseguramiento antes de la imputación? Sí o no"
+      }
+    }
+  ],
+  "pregunta": "¿Medida de aseguramiento antes de la imputación? Sí o no",
+  "fuentes": [
+    "Fecha (23-dic), Juzgado 17 de Garantías de Ibagué, medida negada: Minuto60 https://www.minuto60.com/judicial/westcol-no-perdera-su-libertad-cuales-son-las-razones/21541 · El Universal https://www.eluniversal.com.co/farandula/2026/12/23/westcol-ira-ante-la-justicia-por-comentarios-sobre-la-comunidad-lgbtiq-estoy-tan-triste/ · IFM (27-dic) https://ifmnoticias.com/judicial/juez-de-ibague-nego-medida-contra-westcol-en-la-investigacion-por-presunta-discr/ · Top Estéreo https://topestereo.com/westcol-ante-la-justicia-juez-rechaza-el-uso-de-brazalete-electronico-pero-la-investigacion-continua/",
+    "La pidió el denunciante (abogado), no la Fiscalía; medida no privativa de la libertad con brazalete y presentaciones: Minuto60 · El Universal · IFM",
+    "Fiscalía 61 Seccional de Ibagué; indagación, sin imputación; discriminación y hostigamiento (arts. 134A y 134B CP: El Universal · IFM): Minuto60 · El Universal · IFM",
+    "Defensa: improcedente porque la medida va después de la imputación; restricciones excesivas: Minuto60 · El Universal · IFM",
+    "Los motivos del juez no se divulgaron (IFM); no significa absolución (El Universal; IFM: la investigación continúa)",
+    "Apelable: Minuto60 · IFM (eventual recurso). Nadie confirma que se haya apelado: no se dice que se apeló.",
+    "Ley 906 de 2004, art. 306 (modificado por la Ley 1453 de 2011, art. 59): https://leyonline.co/laws/codigo-de-procedimiento-penal-2004/articulo-306-solicitud-de-imposicion · https://leyonline.co/laws/ley-1453-de-2011/articulo-59-solicitud-de-imposicion"
+  ],
+  "SAY": {
+    "Westcol,": "Güéstcol,",
+    "Westcol.": "Güéstcol.",
+    "Westcol:": "Güéstcol:"
+  },
+  "gancho": "Pidieron brazalete para Westcol. El juez dijo que no",
+  "portada": {
+    "tema": "PENAL · REDES",
+    "titulo": "Pidieron brazalete para Westcol. El juez dijo que no",
+    "resalta": "El juez dijo que no",
+    "sub": "Ibagué, 23 de diciembre. Está en indagación."
+  }
+}
