@@ -21,3 +21,8 @@
 - «Los regalos se ven pobres» y «mucha letra y no se entiende bien»: el post queda solo con el gancho, los regalos grandes (dibujo nuevo y más detallado: `herramientas/ilu_premios.py`), el sello «6 MESES GRATIS», una línea («Para el afiliado con más referidos. Registro con tu código hasta el 15 de enero.»), la letra pequeña (mínimo 1 referido que haya pagado · sujeto a verificación) y el botón. El podio y las reglas van en el caption y en el video de TikTok.
 - Fecha nueva: martes 5-ene, 12:15 p. m. Los 3 borradores de Metricool siguen en borrador, con la imagen y el video nuevos.
 - Carol pidió también un video aparte del robot presentando los premios (pedido en el Centro de mando; fecha por definir con Carol).
+
+## 29-dic: carrusel con todos los regalos (pedido de Carol)
+- Instagram y Facebook pasan de una imagen a **carrusel de 5 láminas**: 2026-12/referidos-premios/premios_carrusel_1…5.png (script herramientas/semana_2026-12-29.py).
+  1. Portada «Te regalamos 6 meses de JustiBot. Pero solo a uno.» · 2. 1.º puesto con termo, bolígrafo grabado, libreta 2027 y 1 mes Municipal para el socio · 3. 2.º y 3.º con mug y bolígrafo · 4. Cómo se gana (registro hasta el 15-ene, ranking hasta el 11-feb, mínimo 1 pago, sujeto a verificación) · 5. Cierre.
+- Borradores de IG y FB actualizados en Metricool (draft) para el mar 5-ene 12:15 p. m., con primer comentario. TikTok sin cambios. Pieza otra vez «por aprobar».
