@@ -1,0 +1,11 @@
+# Unión marital o sociedad de hecho: no es lo mismo
+- Estado: diseñada · 29-dic, diseñador (estilo expediente)
+- Formato: Carrusel 7 láminas 1080×1350 + video para TikTok con música
+- Día y hora: Miércoles 27-ene, 6:30 p. m. · Instagram, Facebook (carrusel), TikTok (video)
+- Archivos: 2027-01/union-marital-sociedad-hecho/union_marital_sociedad_hecho_1.png … union_marital_sociedad_hecho_7.png · TikTok: union_marital_sociedad_hecho_tiktok.mp4 (con música)
+- Música: mickeyscat-moment-of-peace-mickeyscat
+- Voz: no (TikTok con música, como dice el guion)
+- Script: herramientas/semana_2026-12-29-enero.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/2027-01-27-union-marital-o-sociedad-de-hecho.md
+- Caption IG/TikTok: Unión marital o sociedad de hecho: no es lo mismo 👫⚖️ 1) La unión marital es una comunidad de vida permanente y singular, sin estar casados (Ley 54 de 1990, art. 1). 2) De ella puede nacer la sociedad patrimonial, que se presume con 2 años de unión (art. 2). 3) La sociedad de hecho exige aportes, actividad económica común y ánimo de asociarse: convivir es indicio, no basta (SC056-2026). 4) Disolver y liquidar la sociedad patrimonial prescribe en 1 año desde la separación, el matrimonio con un tercero o la muerte (art. 8). ¿Cuál se confunde más en tu práctica? 👇 Guárdalo. Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #derechodefamilia #unionmarital
+- Caption Facebook: Unión marital o sociedad de hecho: no es lo mismo 👫⚖️ 1) La unión marital es una comunidad de vida permanente y singular, sin estar casados (Ley 54 de 1990, art. 1). 2) De ella puede nacer la sociedad patrimonial, que se presume con 2 años de unión (art. 2). 3) La sociedad de hecho exige aportes, actividad económica común y ánimo de asociarse: convivir es indicio, no basta (SC056-2026). 4) Disolver y liquidar la sociedad patrimonial prescribe en 1 año desde la separación, el matrimonio con un tercero o la muerte (art. 8). ¿Cuál se confunde más en tu práctica? 👇 Guárdalo. Pruébalo gratis 👉 https://www.justibot.com.co/ #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #derechodefamilia #unionmarital
+- TikTok title: Unión marital o sociedad de hecho: no es lo mismo

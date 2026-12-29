@@ -76,6 +76,7 @@ def reel(cfg, prueba):
         if ident:
             try:
                 for i, esc in enumerate(cfg["escenas"]):
+                    if not esc["voz"].strip(): continue  # escena sin voz (cuenta regresiva, música)
                     f = tmp / f"p{i:02d}.wav"; vs_tts(esc["voz"], f, ident, cfg.get("velocidad", 1.0)); propia[i] = f
             except Exception as e:
                 print("  VoiceStudio falló:", e); propia = {}
@@ -84,6 +85,9 @@ def reel(cfg, prueba):
     for i, esc in enumerate(cfg["escenas"]):
         slot = esc["ms"] / 1000
         a, b = t0, t0 + slot; t0 = b
+        if not esc["voz"].strip():  # escena sin voz: solo imagen y música
+            vf.append(f"[0:v]trim=start={a:.3f}:end={b:.3f},setpts=PTS-STARTPTS[s{i}]")
+            print(f"  escena {i+1}: {slot:.1f}s, sin voz"); inicio_nuevo += slot; continue
         if propia: clip = propia[i]
         else: clip = tmp / f"v{i:02d}.mp3"; tts(esc["voz"], clip, rate, prueba)
         dclip = dur(clip)

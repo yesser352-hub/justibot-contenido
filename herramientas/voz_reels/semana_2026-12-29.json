@@ -1,0 +1,333 @@
+[
+  {
+    "nombre": "faltan_9_dias",
+    "video": "2027-01/faltan-9-dias/faltan_9_dias.mp4",
+    "musica": "musica/bluelike_u-4-magic-keys-cute-bgm.mp3",
+    "musica_desde": 1.0,
+    "salida": "2027-01/faltan-9-dias/faltan_9_dias_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 6300,
+        "voz": "Domingo tres de enero. Faltan nueve días para que vuelvan los juzgados. Tu cerebro ya empezó.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3200,
+        "voz": "Lunes: sigues de vacaciones. Oficialmente.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3400,
+        "voz": "Miércoles: abres el portátil. Solo para mirar.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2800,
+        "voz": "Viernes: ordenas el Excel heredado.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4100,
+        "voz": "Lunes once: festivo de Reyes. Tú ya tienes el café listo.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 6300,
+        "voz": "Martes doce: vuelven los juzgados. Y el reporte, que llegó todos los días, te dice qué se movió.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2600,
+        "voz": "¿Cuántos días te faltan a ti?",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "reto_4_vence_12_enero",
+    "video": "2027-01/reto-4-vence-12-enero/reto_4_vence_12_enero.mp4",
+    "musica": "musica/businessstar-draupadix27s-challenge.mp3",
+    "musica_desde": 1.0,
+    "salida": "2027-01/reto-4-vence-12-enero/reto_4_vence_12_enero_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 7200,
+        "voz": "Volvieron los juzgados. Te notifican por estado el martes doce de enero. Término de tres días. ¿Cuándo vence?",
+        "cola_ms": 180
+      },
+      {
+        "ms": 5500,
+        "voz": "¿A, jueves catorce; B, viernes quince; o C, lunes dieciocho? Tienes tres segundos.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 1000,
+        "voz": "",
+        "cola_ms": 180
+      },
+      {
+        "ms": 1000,
+        "voz": "",
+        "cola_ms": 180
+      },
+      {
+        "ms": 1000,
+        "voz": "",
+        "cola_ms": 180
+      },
+      {
+        "ms": 5100,
+        "voz": "Viernes quince. Corre desde el día siguiente: miércoles, jueves y viernes.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 5500,
+        "voz": "Y la calculadora de términos de JustiBot ya descuenta la vacancia y los festivos.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2600,
+        "voz": "¿Acertaste? A, B o C.",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "sin_novedad_ep5",
+    "video": "2027-01/sin-novedad-ep5/sin_novedad_ep5.mp4",
+    "musica": "musica/zephiramusic-tokyo-lofi.mp3",
+    "musica_desde": 1.0,
+    "salida": "2027-01/sin-novedad-ep5/sin_novedad_ep5_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4900,
+        "voz": "Martes doce. Vuelven los juzgados. Parte del día: sin novedad, doctor.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2600,
+        "voz": "Y el doctor… no se lo cree.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4800,
+        "voz": "Abre Consulta de Procesos. Luego SAMAI. Luego SIUGJ. Un captcha. Otro.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3800,
+        "voz": "Dos horas después: nada. Todo coincide con el parte.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 5500,
+        "voz": "Sin novedad era sin novedad. El reporte llega todos los días, haya o no novedades.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2600,
+        "voz": "¿Tú también revisas igual?",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "traductor_rama_ep4",
+    "video": "2027-01/traductor-rama-ep4/traductor_rama_ep4.mp4",
+    "musica": "musica/bluelike_u-7-sunshine-pop-rock-instrumental.mp3",
+    "musica_desde": 1.0,
+    "salida": "2027-01/traductor-rama-ep4/traductor_rama_ep4_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4700,
+        "voz": "Traductor de la Rama, episodio cuatro. Versión vuelta de vacancia.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 7600,
+        "voz": "Ejecutoria: nadie fue ejecutado. La providencia quedó en firme: tres días después de notificada, si nadie la recurre.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 7900,
+        "voz": "Conducta concluyente: no es que te portaste bien. Si mencionas el auto en un escrito firmado, quedaste notificado ese día.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 6500,
+        "voz": "Desglose: te devuelven el documento original, por orden del juez. En el expediente queda la copia.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3300,
+        "voz": "¿Cuál te confundió primero? Uno, dos o tres.",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "sin_novedad_ep6",
+    "video": "2027-01/sin-novedad-ep6/sin_novedad_ep6.mp4",
+    "musica": "musica/apalonbeats-lofi-lofi-music-2.mp3",
+    "musica_desde": 1.0,
+    "salida": "2027-01/sin-novedad-ep6/sin_novedad_ep6_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4600,
+        "voz": "Tres semanas de vacancia. Tres semanas de «sin novedad, doctor».",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2600,
+        "voz": "Todos los días, el mismo parte.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3200,
+        "voz": "Y un día de enero: siete novedades, doctor.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4500,
+        "voz": "Cada una con su fecha y su descripción. Sin abrir un solo portal.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4400,
+        "voz": "Y para saber cuándo vence cada una, la calculadora de términos.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3100,
+        "voz": "¿Cuántas novedades te llegaron al volver?",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "reto_23_digitos",
+    "video": "2027-01/reto-23-digitos/reto_23_digitos.mp4",
+    "musica": "musica/audioknap-the-hip-hop.mp3",
+    "musica_desde": 1.0,
+    "salida": "2027-01/reto-23-digitos/reto_23_digitos_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4000,
+        "voz": "Nadie escribe un radicado bien a la primera. Pruébalo.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3900,
+        "voz": "Tres radicados. Solo uno está bien escrito. ¿A, B o C?",
+        "cola_ms": 180
+      },
+      {
+        "ms": 1000,
+        "voz": "",
+        "cola_ms": 180
+      },
+      {
+        "ms": 1000,
+        "voz": "",
+        "cola_ms": 180
+      },
+      {
+        "ms": 1000,
+        "voz": "",
+        "cola_ms": 180
+      },
+      {
+        "ms": 1000,
+        "voz": "",
+        "cola_ms": 180
+      },
+      {
+        "ms": 1000,
+        "voz": "",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4800,
+        "voz": "Es la B. A la A le falta un cero. Y la C… es de dos mil setenta y dos.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 5800,
+        "voz": "Con JustiBot lo cargas una vez, o importas tu Excel, y el reporte llega todos los días.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 2600,
+        "voz": "¿A, B o C?",
+        "cola_ms": 700
+      }
+    ]
+  },
+  {
+    "nombre": "pestanas_anonimas_ep1",
+    "video": "2027-01/pestanas-anonimas-ep1/pestanas_anonimas_ep1.mp4",
+    "musica": "musica/sigmamusicart-no-copyright-music.mp3",
+    "musica_desde": 1.0,
+    "salida": "2027-01/pestanas-anonimas-ep1/pestanas_anonimas_ep1_voz.mp4",
+    "voz": "yesser",
+    "velocidad": 1.12,
+    "rate": "+28%",
+    "lead_ms": 80,
+    "escenas": [
+      {
+        "ms": 4000,
+        "voz": "Bienvenidas a Pestañas Anónimas. ¿Quién quiere empezar?",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4200,
+        "voz": "Hola, soy la pestaña de SAMAI. Llevo veintiún días abierta.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 4600,
+        "voz": "A mí me recargan cada diez minutos. Y siempre me piden el captcha.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3100,
+        "voz": "A mí me abrieron una vez… y me olvidaron.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 6300,
+        "voz": "Tranquilas. Ahora el doctor recibe un correo cada día con lo que se movió. Ya pueden descansar.",
+        "cola_ms": 180
+      },
+      {
+        "ms": 3100,
+        "voz": "¿Cuántas pestañas tienes abiertas ahora?",
+        "cola_ms": 700
+      }
+    ]
+  }
+]

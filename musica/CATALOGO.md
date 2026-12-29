@@ -79,3 +79,12 @@ Regla: no repetir la misma canción en dos piezas seguidas.
 - 2026-12-28 TikTok Inocentadas del litigante (carrusel) → bluelike_u-3-switch-up-anime-instrumental-theme-song-free
 - 2026-12-30 TikTok Propósitos 2027 (post) → grumpynora-lay-back
 - 2027-01-01 TikTok Feliz 2027 (post) → yourtunes-feel-the-touch
+- 2027-01-03 Faltan 9 días (reel con voz) → bluelike_u-4-magic-keys-cute-bgm
+- 2027-01-09 Reto del sábado #4 (reel con voz) → businessstar-draupadix27s-challenge
+- 2027-01-11 TikTok Lo primero que revisas al volver (carrusel) → yourtunes-upbeat-inspiring-technology-corporate-motivational
+- 2027-01-13 Sin novedad, doctor ep. 5 (reel con voz) → zephiramusic-tokyo-lofi
+- 2027-01-16 Traductor de la Rama ep. 4 (reel con voz) → bluelike_u-7-sunshine-pop-rock-instrumental
+- 2027-01-20 Sin novedad, doctor ep. 6 (reel con voz) → apalonbeats-lofi-lofi-music-2
+- 2027-01-23 Reto: los 23 dígitos (reel con voz) → audioknap-the-hip-hop
+- 2027-01-27 TikTok Unión marital o sociedad de hecho (carrusel) → mickeyscat-moment-of-peace-mickeyscat
+- 2027-01-30 Pestañas anónimas ep. 1 (reel con voz) → sigmamusicart-no-copyright-music

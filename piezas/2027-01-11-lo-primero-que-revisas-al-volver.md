@@ -1,0 +1,11 @@
+# 12 de enero: lo primero que revisas al volver
+- Estado: diseñada · 29-dic, diseñador (estilo expediente)
+- Formato: Carrusel 7 láminas 1080×1350 + video para TikTok con música
+- Día y hora: Lunes 11-ene, 6:30 p. m. · Instagram, Facebook (carrusel), TikTok (video)
+- Archivos: 2027-01/lo-primero-al-volver/lo_primero_al_volver_1.png … lo_primero_al_volver_7.png · TikTok: lo_primero_al_volver_tiktok.mp4 (con música)
+- Música: yourtunes-upbeat-inspiring-technology-corporate-motivational
+- Voz: no (TikTok con música, como dice el guion)
+- Script: herramientas/semana_2026-12-29-enero.py (estilo: herramientas/estilo_expediente.py) · Guion y fuentes: guiones/piezas/2027-01-11-lo-primero-que-revisas-al-volver.md
+- Caption IG/TikTok: Tres semanas sin juzgados. Esta es la lista del martes 12 📋 1) Vacancia del 20-dic al 10-ene; el lunes 11 es festivo; el martes 12 vuelven los despachos. 2) Los días de vacancia no se cuentan en los términos (CGP, art. 118). 3) El correo de los juzgados no recibió ni envió hasta el 11-ene a las 23:59 (Circular PCSJC26-51): si mandaste algo, reenvíalo. 4) Tutelas, hábeas corpus y despachos de turno siguieron trabajando. ¿Qué es lo primero que revisas el 12? 👇 Guárdalo y mándaselo a tu colega. Pruébalo gratis 👉 enlace en el perfil #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #vacanciajudicial
+- Caption Facebook: Tres semanas sin juzgados. Esta es la lista del martes 12 📋 1) Vacancia del 20-dic al 10-ene; el lunes 11 es festivo; el martes 12 vuelven los despachos. 2) Los días de vacancia no se cuentan en los términos (CGP, art. 118). 3) El correo de los juzgados no recibió ni envió hasta el 11-ene a las 23:59 (Circular PCSJC26-51): si mandaste algo, reenvíalo. 4) Tutelas, hábeas corpus y despachos de turno siguieron trabajando. ¿Qué es lo primero que revisas el 12? 👇 Guárdalo y mándaselo a tu colega. Pruébalo gratis 👉 https://www.justibot.com.co/ #abogadoscolombia #litigio #ramajudicial #derechocolombia #justibot #vacanciajudicial
+- TikTok title: 12 de enero: lo primero que revisas al volver
