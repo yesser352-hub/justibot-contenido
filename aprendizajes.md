@@ -6,6 +6,14 @@ Separa siempre lo **comprobado con números** de lo que es **impresión o hipót
 
 ## Comprobado (con datos)
 
+- 2026-12-31 · Avance de la meta (Metricool, datos del 1 al 30-dic): alcance 20.390 (IG 1.298 cuentas IGEV06 · TT 10.993 vistas TKPO07 de 41 videos ·
+  FB 4.984 FBEV49 · YT 3.115 YTEV02 del 1 al 28-dic) + 41 seguidores (TT 39 → 69, IG 55 → 62, YT 18 → 21, FB 1 → 2), web pendiente de conectar →
+  **20.431 personas** frente a ~968 que debería llevar. Suscripciones: sin dato (debería ~29). → Personas cumplida 20 veces; diciembre cierra sin saber si llegó a 30 suscripciones.
+- 2026-12-31 · Los robots crecen días después de salir: robot 17 de 300 a 478 y robot 18 de 352 a 445 en TikTok en 3-4 días (TKPO07). Promedio de los 9 robots de diciembre: 341.
+  El resumen «Los 5 casos del año», sin caso nuevo, se quedó en 194 en TikTok y 6 personas en Instagram (IGRE11). → Los robots se evalúan a los 4-5 días, no a las 24 horas; y en vez de resúmenes, casos nuevos.
+- 2026-12-31 · Carruseles e imágenes con solo música, cuarto corte en ~120: inocentadas 109, cuota de alimentos 139, propósitos 75 (TKPO07); los reels con voz, 346 de promedio.
+  → Lo que vaya a TikTok con música sola rinde un tercio; si no hay voz, mejor repostear un reel con voz que ya funcionó.
+
 - 2026-12-28 · Avance de la meta (Metricool, datos del 1 al 27-dic): alcance 19.091 (IG 1.254 cuentas IGEV06 · TT 10.093 vistas TKPO07 de 37 videos ·
   FB 4.766 FBEV49 · YT 2.978 YTEV02 del 1 al 25-dic) + 40 seguidores (TT 39 → 68, IG 55 → 62, YT 18 → 21, FB 1 → 2), web pendiente de conectar →
   **19.131 personas** frente a ~871 que debería llevar. Suscripciones: sin dato (debería ~26). → Personas cumplida; las suscripciones solo se pueden saber si Carol anota los registros.
