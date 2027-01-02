@@ -1,0 +1,14 @@
+JustiBot 26 | Y el premio es para… (premios de referidos)
+Video vertical 1080x1920, 49,2 s, voz es-CO (Gonzalo), subtítulos incrustados, -14,1 LUFS.
+
+DE QUÉ TRATA
+No es un caso: entrega de premios de la campaña de referidos. 3.º: 1 mes del plan que escoja + mug y bolígrafo. 2.º: 3 meses +
+mug y bolígrafo. 1.º: 6 meses + termo con logo, bolígrafo grabado, libreta judicial 2027 y 1 mes del plan Municipal para su socio
+o judicante. Registro con código hasta el 15 de enero; mínimo 1 referido que haya pagado; sujeto a verificación.
+
+FUENTES
+Pedido de Carol 2026-12-26-robot-presenta-premios. Guion: guiones/videos/26-y-el-premio-es-para.md
+
+ARCHIVOS
+Repositorio Justibot, rama videos/short-26-y-el-premio-es-para (PremiosShort; src/premios, voice26, audio26).
+Render en el PC de Carol el 29-dic-2026.

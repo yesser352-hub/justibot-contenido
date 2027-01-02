@@ -1,0 +1,19 @@
+JustiBot 23 | La cuota no muere con quien paga
+Video vertical 1080x1920, 67,6 s, voz es-CO (Gonzalo), subtítulos incrustados, -14,1 LUFS.
+
+CASO
+T-242 de 2026, Corte Constitucional, Sala Primera de Revisión (10-ago-2026). Cuota vitalicia de una mujer de 82 años que se
+descontaba de la pensión del exesposo; él murió en 2020 y la pensión pasó a su compañera. La Corte ordenó a Colpensiones
+restablecer la cuota sobre la pensión sustituida, sin los atrasados. No es automático: decisión judicial previa, necesidad
+vigente y sin afectar de forma desproporcionada a quien hoy recibe la pensión.
+
+FUENTES
+- Oficial: https://www.corteconstitucional.gov.co/relatoria/2026/T-242-26.htm
+- Copia oficial: https://www.alcaldiabogota.gov.co/sisjur/normas/Norma1.jsp?i=194268&dt=S
+- El Tiempo (misma regla, otro fallo de 2026): https://www.eltiempo.com/economia/finanzas-personales/muerte-del-pensionado-no-extingue-automaticamente-las-obligaciones-alimentarias-segun-corte-constitucional-3566656
+Advertencia: no hay nota de prensa legible que nombre la T-242 (ver el guion).
+Guion: guiones/videos/23-la-cuota-no-muere-con-quien-paga.md
+
+ARCHIVOS
+Repositorio Justibot, rama videos/short-23-la-cuota-no-muere-con-quien-paga (VitaliciaShort; src/vitalicia, voice23, audio23).
+Render en el PC de Carol el 29-dic-2026.

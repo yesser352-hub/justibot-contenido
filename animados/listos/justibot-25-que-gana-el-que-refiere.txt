@@ -1,0 +1,14 @@
+JustiBot 25 | ¿Qué gana el que refiere? (campaña de referidos)
+Video vertical 1080x1920, 49,9 s, voz es-CO (Gonzalo), subtítulos incrustados, -14,1 LUFS.
+
+DE QUÉ TRATA
+No es un caso: la mecánica confirmada de la campaña de referidos. El que refiere: 15 % de lo que pague su colega, cada mes,
+mientras siga siendo cliente, y premios para los 3 afiliados con más referidos que paguen (1.º: 6 meses gratis). El colega:
+cualquier plan completo, con superintendencias, hasta el 31 de enero, si se registra con código hasta el 15 de enero.
+
+FUENTES
+Pedido de Carol 2026-12-22-robot-referidos y mecánica de la campaña (dashboard/campana.py). Guion: guiones/videos/25-que-gana-el-que-refiere.md
+
+ARCHIVOS
+Repositorio Justibot, rama videos/short-25-que-gana-el-que-refiere (ReferidosShort; src/referidos, voice25, audio25).
+Render en el PC de Carol el 29-dic-2026.

@@ -1,0 +1,17 @@
+JustiBot 22 | La cuota del mes no espera
+Video vertical 1080x1920, 60,5 s, voz es-CO (Gonzalo), subtítulos incrustados, -14,0 LUFS.
+
+CASO
+STC11915-2026, Corte Suprema, Sala de Casación Civil, Agraria y Rural (3-jul-2026). En un ejecutivo de alimentos, la cuota
+corriente se entrega a medida que se causa, sin esperar la liquidación en firme; la deuda vieja sí espera. Vale aunque el
+beneficiario sea mayor de edad. Confirmó la tutela solo para las mesadas corrientes. No se dice «5 días» en voz.
+
+FUENTES
+- Oficial: https://archivodigitalapi.cortesuprema.gov.co/share/2026/7/Sentencias/STC11915-2026.pdf
+- Más Colombia: https://mascolombia.com/corte-suprema-cuota-alimentaria-corriente-cinco-dias-universitarios-stc11915-2026/amp/
+- Pulzo: https://www.pulzo.com/economia/nuevo-fallo-sobre-cuota-alimentaria-cambia-tiempos-pago-5-dias-PP5298826A
+Guion: guiones/videos/22-la-cuota-del-mes-no-espera.md
+
+ARCHIVOS
+Repositorio Justibot, rama videos/short-22-la-cuota-del-mes-no-espera (CuotaShort; src/cuota, voice22, audio22).
+Render en el PC de Carol el 29-dic-2026.
