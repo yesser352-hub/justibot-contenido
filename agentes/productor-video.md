@@ -95,3 +95,11 @@
   escena 6 apuntan a otras palabras. En el 25 se quitó el zumbido de «error» del score.
 - Elegidos por fecha (campaña con registro hasta el 15-ene): 25 (lun 4-ene) y 26 (jue 7-ene). El robot 24 (15-ene) pasa a la próxima tanda.
 - Estimador de tiempos sin voz (palabras por letras + pausas, mp3 en silencio) usado para cuadros de prueba: ~55 s; la voz real los reemplaza.
+
+## Notas del 1-ene-2027
+
+- Carol corrió el 29-dic el comando de la semana en su PC: robots 22, 23, 25, 26 y AL DÍA 14 y 15 quedaron en `videos\out\listos` (todos a -14 LUFS).
+  Esta sesión no tuvo que renderizar: los revisó, los subió a `animados/listos/` y los dejó como borradores en Metricool (18 publicaciones).
+  Antes de renderizar, mira siempre si `out/listos/` ya tiene el video (por fecha) y si su `render-NN.estado` o `qaNN/report.md` es reciente.
+- Short del 23 a las 7:00 p. m. del mié 13-ene: a las 6:00 p. m. va el Short de «Volvieron los juzgados».
+- Próxima tanda (vie 8-ene): robots 24 (sale 15-ene) y 27 (19-ene), con guion aprobado.
